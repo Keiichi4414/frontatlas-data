@@ -1,0 +1,13 @@
+{
+  "name": "front-atlas",
+  "owner": { "name": "FRONT ATLAS", "url": "https://frontatlas.com/" },
+  "metadata": { "description": "FRONT ATLAS: a daily-checked list of front-end references, as a skill and an MCP server." },
+  "plugins": [
+    {
+      "name": "front-atlas",
+      "source": "./plugin",
+      "description": "Find front-end resources that are alive today, with license and install command.",
+      "category": "development"
+    }
+  ]
+}

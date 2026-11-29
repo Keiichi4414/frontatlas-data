@@ -8,6 +8,25 @@ Browse with filters (license, tech, AI): https://frontatlas.com/
 - `items.json` — all entries. Descriptions (`what`, `note`) are in Japanese, written by FRONT ATLAS.
 - The `License` of an entry is the license of the listed project, not of this data.
 
+## Use it from your AI
+
+Claude Code (skill + MCP server):
+
+```
+/plugin marketplace add Keiichi4414/frontatlas-data
+/plugin install front-atlas@front-atlas
+```
+
+Any MCP client (Cursor, VS Code, Claude Desktop, ...). Node 18 or later, no dependencies, no account:
+
+```json
+{ "mcpServers": { "front-atlas": { "command": "npx", "args": ["-y", "--package=github:Keiichi4414/frontatlas-data", "frontatlas-mcp"] } } }
+```
+
+Command line: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-find carousel --tech react --permissive`
+
+Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is sent except that request.
+
 ## Contents
 
 - [AI skills](#ai-skills) (21)
@@ -491,4 +510,6 @@ Browse with filters (license, tech, AI): https://frontatlas.com/
 
 ## License
 
-The data in this repository is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "FRONT ATLAS" with a link to https://frontatlas.com/
+The data (`items.json`, this list) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "FRONT ATLAS" with a link to https://frontatlas.com/
+
+The code in `plugin/` and `package.json` is MIT (see `plugin/LICENSE`).
