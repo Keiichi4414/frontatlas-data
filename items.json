@@ -1,7 +1,7 @@
 {
  "name": "FRONT ATLAS",
  "url": "https://frontatlas.com/",
- "count": 414,
+ "count": 462,
  "checked_on": "2026-11-29",
  "data_license": "CC-BY-4.0",
  "data_license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -31,7 +31,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "12ft-lab",
@@ -58,7 +58,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "1guu",
@@ -83,7 +83,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "21st-dev",
@@ -114,7 +114,7 @@
    "install": "npx @21st-dev/cli@latest init --client claude",
    "repo": "",
    "npm": "@21st-dev/cli",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "21st-dev-magic-mcp",
@@ -150,7 +150,7 @@
    "install": "npx @21st-dev/cli@latest init --client claude",
    "repo": "21st-dev/magic-mcp",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "81-web",
@@ -177,7 +177,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "8bitcn",
@@ -205,7 +205,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "a-fresh",
@@ -228,7 +228,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "priyankark-a11y-mcp",
@@ -254,7 +254,7 @@
    "install": "npm install -g a11y-mcp",
    "repo": "priyankark/a11y-mcp",
    "npm": "a11y-mcp",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "community-access-accessibility-agents",
@@ -295,7 +295,7 @@
    "install": "/plugin marketplace add Community-Access/accessibility-agents",
    "repo": "Community-Access/accessibility-agents",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "aceternity-ui",
@@ -328,7 +328,7 @@
    "install": "npx shadcn@latest add @aceternity/<部品>",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "adam-argyle",
@@ -352,7 +352,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "admire-the-web",
@@ -377,7 +377,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "adobe-color",
@@ -400,7 +400,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "adobe-fonts",
@@ -423,7 +423,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "panniantong-agent-reach",
@@ -450,7 +450,7 @@
    "install": "",
    "repo": "Panniantong/Agent-Reach",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vercel-labs-agent-browser",
@@ -488,7 +488,7 @@
    "install": "npm install -g agent-browser",
    "repo": "vercel-labs/agent-browser",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "agt-smartphone-design-gallery",
@@ -515,7 +515,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ahmad-shadeed",
@@ -539,7 +539,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "animata",
@@ -567,7 +567,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "animate-ui",
@@ -596,7 +596,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "animate-css",
@@ -621,7 +621,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anime-js",
@@ -646,7 +646,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "animista",
@@ -670,7 +670,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-claude-plugins-official",
@@ -696,7 +696,7 @@
    "install": "",
    "repo": "anthropics/claude-plugins-official",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-skills",
@@ -722,7 +722,7 @@
    "install": "",
    "repo": "anthropics/skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "aos",
@@ -747,7 +747,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "arena",
@@ -770,7 +770,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "arena-explore",
@@ -794,7 +794,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "meta-astryx",
@@ -836,7 +836,7 @@
    "install": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
    "repo": "meta/astryx",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "atropos",
@@ -867,7 +867,7 @@
    "install": "npm i atropos",
    "repo": "nolimits4web/atropos",
    "npm": "atropos",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hesreallyhim-awesome-claude-code",
@@ -894,7 +894,7 @@
    "install": "",
    "repo": "hesreallyhim/awesome-claude-code",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "composiohq-awesome-claude-skills",
@@ -920,7 +920,7 @@
    "install": "",
    "repo": "ComposioHQ/awesome-claude-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "voltagent-awesome-design-md",
@@ -946,7 +946,7 @@
    "install": "",
    "repo": "VoltAgent/awesome-design-md",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "awwwards",
@@ -969,7 +969,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "awwwards-animation",
@@ -993,7 +993,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "awwwards-websites",
@@ -1017,7 +1017,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dequelabs-axe-mcp-server-public",
@@ -1045,7 +1045,7 @@
    "install": "",
    "repo": "dequelabs/axe-mcp-server-public",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "icjia-axecap-mcp",
@@ -1071,7 +1071,7 @@
    "install": "claude mcp add axecap -s user -- npx -y @icjia/axecap",
    "repo": "ICJIA/axecap-mcp",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "babylon-js",
@@ -1094,7 +1094,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "baguettebox-js",
@@ -1122,7 +1122,7 @@
    "install": "npm i baguettebox.js",
    "repo": "feimosi/baguetteBox.js",
    "npm": "baguettebox.js",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "banner-library",
@@ -1147,7 +1147,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "bannnner-com",
@@ -1172,7 +1172,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "barba-js",
@@ -1197,7 +1197,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "beerslider",
@@ -1225,7 +1225,7 @@
    "install": "npm i beerslider",
    "repo": "pehaa/beerslider",
    "npm": "beerslider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "behance",
@@ -1252,7 +1252,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "bento-grids",
@@ -1275,7 +1275,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "best-website-gallery",
@@ -1302,7 +1302,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "blobmaker",
@@ -1325,7 +1325,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "blocks-so",
@@ -1355,7 +1355,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "blurhash",
@@ -1382,7 +1382,7 @@
    "install": "npm i blurhash",
    "repo": "woltapp/blurhash",
    "npm": "blurhash",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "bolt",
@@ -1405,7 +1405,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "boring-avatars",
+   "name": "Boring Avatars",
+   "url": "https://boringavatars.com/",
+   "page": "https://frontatlas.com/items/boring-avatars/",
+   "what": "名前から SVG のアバターを作る React の部品",
+   "note": "色の組と形の種類を選べる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i boring-avatars",
+   "repo": "boringdesigners/boring-avatars",
+   "npm": "boring-avatars",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "brad-frost",
@@ -1429,7 +1454,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "bramus",
@@ -1453,7 +1478,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "brik-gallery",
@@ -1478,7 +1503,34 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "browser-image-compression",
+   "name": "browser-image-compression",
+   "url": "https://github.com/Donaldcwl/browser-image-compression",
+   "page": "https://frontatlas.com/items/browser-image-compression/",
+   "what": "ブラウザの中で、送る前の画像を軽くする部品",
+   "note": "重い処理を裏で動かして、画面を止めずに縮められる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i browser-image-compression",
+   "repo": "Donaldcwl/browser-image-compression",
+   "npm": "browser-image-compression",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "browsing-mode",
@@ -1502,7 +1554,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "brutalist-websites",
@@ -1525,7 +1577,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "openai-plugins-build-web-apps",
@@ -1560,7 +1612,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "openai-plugins-build-web-data-visualization",
@@ -1593,7 +1645,57 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "caesium",
+   "name": "Caesium Image Compressor",
+   "url": "https://saerasoft.com/caesium/",
+   "page": "https://frontatlas.com/items/caesium/",
+   "what": "Windows・Mac・Linux で画像をまとめて軽くするアプリ",
+   "note": "JPEG・PNG・WebP・TIFF に対応。縮める大きさも一緒に決められる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-3.0",
+   "install": "",
+   "repo": "Lymphatus/caesium-image-compressor",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "carbon",
+   "name": "Carbon",
+   "url": "https://carbon.now.sh/",
+   "page": "https://frontatlas.com/items/carbon/",
+   "what": "ソースコードを、きれいな画像にして共有する道具",
+   "note": "ブラウザで開いて、コードを貼るだけで使える。",
+   "kind": [
+    "generator"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "carbon-app/carbon",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cargo-in-use",
@@ -1616,7 +1718,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "chakra-ui",
@@ -1643,7 +1745,7 @@
    "install": "claude mcp add chakra-ui -- npx -y @chakra-ui/react-mcp",
    "repo": "",
    "npm": "@chakra-ui/react",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "chanhdai-components",
@@ -1671,7 +1773,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -1714,7 +1816,7 @@
    "install": "",
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "npm": "chrome-devtools-mcp",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "chrome-for-developers-blog",
@@ -1738,7 +1840,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "claude-design",
@@ -1763,7 +1865,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cms-design",
@@ -1788,7 +1890,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cocoen",
@@ -1817,7 +1919,7 @@
    "install": "npm i cocoen",
    "repo": "koenoe/cocoen",
    "npm": "cocoen",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "codepen",
@@ -1845,7 +1947,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "wjb127-codex-image",
@@ -1871,7 +1973,7 @@
    "install": "",
    "repo": "wjb127/codex-image",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "codrops",
@@ -1898,7 +2000,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "collect-ui",
@@ -1921,7 +2023,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "color-hunt",
@@ -1944,7 +2046,59 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "color-thief",
+   "name": "Color Thief",
+   "url": "https://lokeshdhakar.com/projects/color-thief/",
+   "page": "https://frontatlas.com/items/color-thief/",
+   "what": "画像から、主な色と色の組を取り出す部品",
+   "note": "ブラウザでも Node でも動く。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i colorthief",
+   "repo": "lokesh/color-thief",
+   "npm": "colorthief",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "compressorjs",
+   "name": "Compressor.js",
+   "url": "https://github.com/fengyuanchen/compressorjs",
+   "page": "https://frontatlas.com/items/compressorjs/",
+   "what": "ブラウザの中で、画像を軽くする小さな部品",
+   "note": "ブラウザの canvas を使って縮める。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i compressorjs",
+   "repo": "fengyuanchen/compressorjs",
+   "npm": "compressorjs",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "coolors",
@@ -1967,7 +2121,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cosmos",
@@ -1992,7 +2146,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "coss-ui",
@@ -2021,7 +2175,57 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "cropperjs",
+   "name": "Cropper.js",
+   "url": "https://fengyuanchen.github.io/cropperjs/",
+   "page": "https://frontatlas.com/items/cropperjs/",
+   "what": "画像の切り抜きの範囲を、画面の上で選ばせる部品",
+   "note": "",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i cropperjs",
+   "repo": "fengyuanchen/cropperjs",
+   "npm": "cropperjs",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "croppie",
+   "name": "Croppie",
+   "url": "https://github.com/Foliotek/Croppie",
+   "page": "https://frontatlas.com/items/croppie/",
+   "what": "画像の切り抜きを、画面の上でさせる JavaScript の部品",
+   "note": "",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i croppie",
+   "repo": "Foliotek/Croppie",
+   "npm": "croppie",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-design-awards",
@@ -2046,7 +2250,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-gradient",
@@ -2069,7 +2273,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-light",
@@ -2094,7 +2298,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-mania",
@@ -2117,7 +2321,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-nectar",
@@ -2144,7 +2348,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-weekly",
@@ -2168,7 +2372,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-doodle",
@@ -2191,7 +2395,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "css-tricks",
@@ -2215,7 +2419,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cubic-bezier-com",
@@ -2239,7 +2443,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cult-ui",
@@ -2267,7 +2471,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "curated-design",
@@ -2290,7 +2494,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "cursorup",
@@ -2313,7 +2517,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "daisyui",
@@ -2341,7 +2545,7 @@
    "install": "claude mcp add daisyui-blueprint ...",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dark-design",
@@ -2364,7 +2568,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dark-mode-design",
@@ -2387,7 +2591,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dembrandt-dembrandt-skills",
@@ -2425,7 +2629,7 @@
    "install": "npx skills add dembrandt/dembrandt-skills --all",
    "repo": "dembrandt/dembrandt-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dense-discovery",
@@ -2449,7 +2653,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "design-spells",
@@ -2475,7 +2679,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "designer-news",
@@ -2498,7 +2702,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "designmunk",
@@ -2521,7 +2725,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "dicebear",
+   "name": "DiceBear",
+   "url": "https://www.dicebear.com/",
+   "page": "https://frontatlas.com/items/dicebear/",
+   "what": "名前などの文字から、決まった絵柄のアバターを作る部品",
+   "note": "同じ文字からは、いつも同じ絵が出る。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @dicebear/core",
+   "repo": "dicebear/dicebear",
+   "npm": "@dicebear/core",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "patchorbit-domscribe",
@@ -2562,7 +2791,7 @@
    "install": "npx domscribe init",
    "repo": "patchorbit/domscribe",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pmndrs-drei",
@@ -2586,7 +2815,7 @@
    "install": "npm install @react-three/drei",
    "repo": "pmndrs/drei",
    "npm": "@react-three/drei",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dribbble",
@@ -2611,7 +2840,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "dribbble-popular",
@@ -2635,7 +2864,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "drift-zoom",
@@ -2663,7 +2892,32 @@
    "install": "npm i drift-zoom",
    "repo": "strawdynamics/drift",
    "npm": "drift-zoom",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "dssim",
+   "name": "DSSIM",
+   "url": "https://github.com/kornelski/dssim",
+   "page": "https://frontatlas.com/items/dssim/",
+   "what": "2枚の画像が人の目にどれだけ違って見えるかを数で出すコマンド",
+   "note": "軽くした画像と元を比べる物差しに使う。AGPL なので配り方に注意。",
+   "kind": [
+    "cli"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "AGPL-3.0",
+   "install": "",
+   "repo": "kornelski/dssim",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "easings-net",
@@ -2687,7 +2941,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "easyzoom",
@@ -2715,7 +2969,7 @@
    "install": "npm i easyzoom",
    "repo": "i-like-robots/EasyZoom",
    "npm": "easyzoom",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ecomm-design",
@@ -2738,7 +2992,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "eldora-ui",
@@ -2766,7 +3020,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "embla-carousel",
@@ -2798,7 +3052,7 @@
    "install": "npm i embla-carousel",
    "repo": "davidjerleke/embla-carousel",
    "npm": "embla-carousel",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "entertainment-web-site",
@@ -2823,7 +3077,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "eyecandy",
@@ -2847,7 +3101,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "fancy-border-radius",
+   "name": "Fancy Border Radius",
+   "url": "https://9elements.github.io/fancy-border-radius/",
+   "page": "https://frontatlas.com/items/fancy-border-radius/",
+   "what": "border-radius の8つの値で、有機的な形を作る道具",
+   "note": "作った形の CSS をそのまま写せる。",
+   "kind": [
+    "generator"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "9elements/fancy-border-radius",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fancy-components",
@@ -2875,7 +3154,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "fast-average-color",
+   "name": "Fast Average Color",
+   "url": "https://github.com/fast-average-color/fast-average-color",
+   "page": "https://frontatlas.com/items/fast-average-color/",
+   "what": "画像や動画の平均の色を、すばやく取り出す部品",
+   "note": "",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i fast-average-color",
+   "repo": "fast-average-color/fast-average-color",
+   "npm": "fast-average-color",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "featherlight",
@@ -2903,7 +3207,7 @@
    "install": "npm i featherlight",
    "repo": "noelboss/featherlight",
    "npm": "featherlight",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fffuel",
@@ -2926,7 +3230,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "figma-mcp",
@@ -2965,7 +3269,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "filerobot-image-editor",
+   "name": "Filerobot Image Editor",
+   "url": "https://github.com/scaleflex/filerobot-image-editor",
+   "page": "https://frontatlas.com/items/filerobot-image-editor/",
+   "what": "画像の切り抜き・大きさ変え・フィルターを、画面に組み込める編集の部品",
+   "note": "React 用の版（react-filerobot-image-editor）もある。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i filerobot-image-editor",
+   "repo": "scaleflex/filerobot-image-editor",
+   "npm": "filerobot-image-editor",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mozilla-firefox-mcp",
@@ -2999,7 +3328,7 @@
    "install": "",
    "repo": "mozilla/firefox-mcp",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "flowbite",
@@ -3031,7 +3360,7 @@
    "install": "npx flowbite-mcp",
    "repo": "",
    "npm": "flowbite",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fontesk",
@@ -3054,7 +3383,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fontpair",
@@ -3077,7 +3406,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fontplus",
@@ -3100,7 +3429,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fonts-in-use",
@@ -3125,7 +3454,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fontshare",
@@ -3148,7 +3477,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fontsource",
@@ -3171,7 +3500,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "footer-design",
@@ -3196,7 +3525,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "glips-figma-context-mcp",
@@ -3222,7 +3551,7 @@
    "install": "",
    "repo": "GLips/Figma-Context-MCP",
    "npm": "figma-developer-mcp",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "framer-gallery-sites",
@@ -3246,7 +3575,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "framer-gallery",
@@ -3271,7 +3600,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "framer-ai",
@@ -3294,7 +3623,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "franken-ui",
@@ -3321,7 +3650,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "freefrontend",
@@ -3348,7 +3677,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "frontend-focus",
@@ -3372,7 +3701,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-skills-frontend-design",
@@ -3410,7 +3739,7 @@
    "install": "/plugin install frontend-design@claude-plugins-official",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "github-awesome-copilot-frontend-web-dev",
@@ -3443,7 +3772,7 @@
    "install": "copilot plugin install frontend-web-dev@awesome-copilot",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "fslightbox",
@@ -3473,7 +3802,57 @@
    "install": "npm i fslightbox",
    "repo": "banthagroup/fslightbox",
    "npm": "fslightbox",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "geopattern",
+   "name": "GeoPattern",
+   "url": "https://btmills.github.io/geopattern/",
+   "page": "https://frontatlas.com/items/geopattern/",
+   "what": "文字から、幾何学模様の SVG を作る部品",
+   "note": "同じ文字からは、いつも同じ模様が出る。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i geopattern",
+   "repo": "btmills/geopattern",
+   "npm": "geopattern",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "gifsicle",
+   "name": "Gifsicle",
+   "url": "https://github.com/kohler/gifsicle",
+   "page": "https://frontatlas.com/items/gifsicle/",
+   "what": "動く GIF を作る・直す・軽くするコマンド",
+   "note": "長く使われている定番。色の数を減らして軽くすることもできる。",
+   "kind": [
+    "cli"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-2.0",
+   "install": "",
+   "repo": "kohler/gifsicle",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "glide-js",
@@ -3501,7 +3880,7 @@
    "install": "npm i @glidejs/glide",
    "repo": "glidejs/glide",
    "npm": "@glidejs/glide",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "glightbox",
@@ -3529,7 +3908,7 @@
    "install": "npm i glightbox",
    "repo": "biati-digital/glightbox",
    "npm": "glightbox",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "google-fonts",
@@ -3552,7 +3931,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "google-fonts-knowledge",
@@ -3575,7 +3954,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "google-stitch",
@@ -3598,7 +3977,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gradient-page",
@@ -3621,7 +4000,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "grainient",
@@ -3644,7 +4023,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gsap",
@@ -3669,7 +4048,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gsap-showcase",
@@ -3694,7 +4073,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "show-hn",
@@ -3718,7 +4097,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "haikei",
@@ -3741,7 +4120,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "happy-hues",
@@ -3764,7 +4143,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hero-patterns",
@@ -3787,7 +4166,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "heroicons",
@@ -3810,7 +4189,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "heroui",
@@ -3838,7 +4217,7 @@
    "install": "claude mcp add heroui-react -- npx -y @heroui/react-mcp@latest",
    "repo": "",
    "npm": "@heroui/react",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hover-effect",
@@ -3867,7 +4246,7 @@
    "install": "npm i hover-effect",
    "repo": "robin-dela/hover-effect",
    "npm": "hover-effect",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hover-css",
@@ -3892,7 +4271,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hoverstat-es",
@@ -3915,7 +4294,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "html-inspiration",
@@ -3940,7 +4319,57 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "html-to-image",
+   "name": "html-to-image",
+   "url": "https://github.com/bubkoo/html-to-image",
+   "page": "https://frontatlas.com/items/html-to-image/",
+   "what": "画面の一部（DOM）を、canvas と SVG で画像にする部品",
+   "note": "PNG・JPEG・SVG などで書き出せる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i html-to-image",
+   "repo": "bubkoo/html-to-image",
+   "npm": "html-to-image",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "html2canvas",
+   "name": "html2canvas",
+   "url": "https://html2canvas.hertzen.com/",
+   "page": "https://frontatlas.com/items/html2canvas/",
+   "what": "JavaScript で、画面の見た目を canvas に描き写す部品",
+   "note": "ページの DOM を読み、canvas に描き直す方式。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i html2canvas",
+   "repo": "niklasvh/html2canvas",
+   "npm": "html2canvas",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "httpster",
@@ -3967,7 +4396,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "huemint",
@@ -3990,7 +4419,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "hyperui",
@@ -4018,7 +4447,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "io3000",
@@ -4043,7 +4472,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "iconify",
@@ -4066,7 +4495,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ics-media",
@@ -4090,7 +4519,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "imageflow",
+   "name": "Imageflow",
+   "url": "https://github.com/imazen/imageflow",
+   "page": "https://frontatlas.com/items/imageflow/",
+   "what": "サーバーで画像を速く加工するための部品とサーバー",
+   "note": "部品・コマンド・サーバーの3つの形で使える。AGPL なので配り方に注意。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "AGPL-3.0",
+   "install": "",
+   "repo": "imazen/imageflow",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "leonxlnx-imagegen-skills",
@@ -4130,7 +4584,82 @@
    "install": "npx skills add https://github.com/Leonxlnx/imagegen-skills --skill \"imagegen-frontend-web\"",
    "repo": "Leonxlnx/imagegen-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "imagemin",
+   "name": "imagemin",
+   "url": "https://github.com/imagemin/imagemin",
+   "page": "https://frontatlas.com/items/imagemin/",
+   "what": "画像をまとめて軽くする Node の部品",
+   "note": "形式ごとの圧縮は別の部品を足して使う形。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i imagemin",
+   "repo": "imagemin/imagemin",
+   "npm": "imagemin",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "imageoptim",
+   "name": "ImageOptim",
+   "url": "https://imageoptim.com/mac",
+   "page": "https://frontatlas.com/items/imageoptim/",
+   "what": "Mac で画像をまとめて軽くするアプリ",
+   "note": "ファイルを窓に入れるだけで動く。写真の撮影情報なども取り除ける。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-2.0",
+   "install": "",
+   "repo": "ImageOptim/ImageOptim",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "imaginary",
+   "name": "imaginary",
+   "url": "https://github.com/h2non/imaginary",
+   "page": "https://frontatlas.com/items/imaginary/",
+   "what": "HTTP で頼むと画像を加工して返す、小さなサーバー",
+   "note": "Go で動き、中身は libvips。Docker で置ける。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "h2non/imaginary",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "img-comparison-slider",
@@ -4160,7 +4689,32 @@
    "install": "npm i img-comparison-slider",
    "repo": "sneas/img-comparison-slider",
    "npm": "img-comparison-slider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "imgproxy",
+   "name": "imgproxy",
+   "url": "https://imgproxy.net/",
+   "page": "https://frontatlas.com/items/imgproxy/",
+   "what": "URL で指示して、その場で画像を縮小・変換する自前のサーバー",
+   "note": "Go で動く。URL に署名を付けて、勝手な変換を防げる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "",
+   "repo": "imgproxy/imgproxy",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pbakaus-impeccable",
@@ -4203,7 +4757,7 @@
    "install": "npx impeccable install",
    "repo": "pbakaus/impeccable",
    "npm": "impeccable",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "instantgradient",
@@ -4226,7 +4780,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "ipx",
+   "name": "IPX",
+   "url": "https://github.com/unjs/ipx",
+   "page": "https://frontatlas.com/items/ipx/",
+   "what": "URL で指示して、画像を縮小・変換する Node の部品",
+   "note": "中身は sharp。Nuxt Image の自前の変換にも使われる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i ipx",
+   "repo": "unjs/ipx",
+   "npm": "ipx",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "jarallax",
@@ -4255,7 +4834,34 @@
    "install": "npm i jarallax",
    "repo": "nk-o/jarallax",
    "npm": "jarallax",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "jimp",
+   "name": "Jimp",
+   "url": "https://github.com/jimp-dev/jimp",
+   "page": "https://frontatlas.com/items/jimp/",
+   "what": "JavaScript だけで動く画像処理の部品",
+   "note": "ほかの部品に頼らない。速さより入れやすさを取りたいときに。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i jimp",
+   "repo": "jimp-dev/jimp",
+   "npm": "jimp",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "josh-comeau",
@@ -4279,7 +4885,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "jpegoptim",
+   "name": "jpegoptim",
+   "url": "https://github.com/tjko/jpegoptim",
+   "page": "https://frontatlas.com/items/jpegoptim/",
+   "what": "JPEG を軽くするコマンド",
+   "note": "見た目を変えない軽量化と、画質を決めた軽量化の両方ができる。",
+   "kind": [
+    "cli"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-3.0",
+   "install": "",
+   "repo": "tjko/jpegoptim",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "justified-gallery",
@@ -4307,7 +4938,7 @@
    "install": "npm i justified-gallery",
    "repo": "miromannino/Justified-Gallery",
    "npm": "justified-gallery",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "keen-slider",
@@ -4338,7 +4969,7 @@
    "install": "npm i keen-slider",
    "repo": "rcbyr/keen-slider",
    "npm": "keen-slider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "kibo-ui",
@@ -4367,7 +4998,7 @@
    "install": "npx kibo-ui add",
    "repo": "",
    "npm": "kibo-ui",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "kokonut-ui",
@@ -4396,7 +5027,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "land-book",
@@ -4423,7 +5054,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "landing-gallery",
@@ -4448,7 +5079,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "landingfolio",
@@ -4473,7 +5104,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "landings",
@@ -4496,7 +5127,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lapa-ninja",
@@ -4521,7 +5152,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "launch-ui",
@@ -4551,7 +5182,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "layers",
@@ -4574,7 +5205,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lazysizes",
@@ -4602,7 +5233,7 @@
    "install": "npm i lazysizes",
    "repo": "aFarkas/lazysizes",
    "npm": "lazysizes",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lea-verou",
@@ -4626,7 +5257,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lemomo-ai-lemo-opuscar",
@@ -4652,7 +5283,7 @@
    "install": "",
    "repo": "lemomo-ai/lemo-opuscar",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lenis",
@@ -4677,7 +5308,82 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "libjxl",
+   "name": "libjxl",
+   "url": "https://github.com/libjxl/libjxl",
+   "page": "https://frontatlas.com/items/libjxl/",
+   "what": "JPEG XL を作る・読むための公式の実装",
+   "note": "JPEG XL を決めた側の公式の実装。対応するブラウザは限られる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "BSD-3-Clause",
+   "install": "",
+   "repo": "libjxl/libjxl",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "libvips",
+   "name": "libvips",
+   "url": "https://www.libvips.org/",
+   "page": "https://frontatlas.com/items/libvips/",
+   "what": "少ないメモリで速く動く、画像処理の土台の部品",
+   "note": "sharp などの中で使われている。C で書かれ、コマンドとしても使える。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "LGPL-2.1",
+   "install": "",
+   "repo": "libvips/libvips",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "libwebp",
+   "name": "libwebp",
+   "url": "https://developers.google.com/speed/webp",
+   "page": "https://frontatlas.com/items/libwebp/",
+   "what": "WebP を作る・読むための公式の道具と部品",
+   "note": "WebP を決めた側の公式の実装。GitHub の物は写しで、元は別の場所にある。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "BSD-3-Clause",
+   "install": "",
+   "repo": "webmproject/libwebp",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lightbox2",
@@ -4705,7 +5411,7 @@
    "install": "npm i lightbox2",
    "repo": "lokesh/lightbox2",
    "npm": "lightbox2",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lightense-images",
@@ -4733,7 +5439,7 @@
    "install": "npm i lightense-images",
    "repo": "sparanoid/lightense-images",
    "npm": "lightense-images",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lightgallery",
@@ -4763,7 +5469,7 @@
    "install": "npm i lightgallery",
    "repo": "sachinchoolur/lightGallery",
    "npm": "lightgallery",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "googlechrome-lighthouse",
@@ -4789,7 +5495,7 @@
    "install": "npm install -g lighthouse",
    "repo": "GoogleChrome/lighthouse",
    "npm": "lighthouse",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lightslider",
@@ -4817,7 +5523,32 @@
    "install": "npm i lightslider",
    "repo": "sachinchoolur/lightslider",
    "npm": "lightslider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "lorem-picsum",
+   "name": "Lorem Picsum",
+   "url": "https://picsum.photos/",
+   "page": "https://frontatlas.com/items/lorem-picsum/",
+   "what": "URL に大きさを書くと、仮の写真を返してくれるサービス",
+   "note": "URL の数字を変えるだけで、幅と高さを決められる。",
+   "kind": [
+    "generator"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "DMarby/picsum-photos",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "airbnb-lottie-web",
@@ -4843,7 +5574,7 @@
    "install": "npm install lottie-web",
    "repo": "airbnb/lottie-web",
    "npm": "lottie-web",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lottiefiles",
@@ -4870,7 +5601,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lovable",
@@ -4893,7 +5624,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lozad-js",
@@ -4921,7 +5652,7 @@
    "install": "npm i lozad",
    "repo": "ApoorvSaxena/lozad.js",
    "npm": "lozad",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lp-advance",
@@ -4946,7 +5677,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lpo-links",
@@ -4971,7 +5702,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lp-archive",
@@ -4996,7 +5727,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lucide",
@@ -5019,7 +5750,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "macy-js",
@@ -5047,7 +5778,7 @@
    "install": "npm i macy",
    "repo": "bigbite/macy.js",
    "npm": "macy",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "made-in-webflow",
@@ -5072,7 +5803,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "magic-ui",
@@ -5105,7 +5836,7 @@
    "install": "pnpm dlx @magicuidesign/cli@latest install <client>",
    "repo": "",
    "npm": "@magicuidesign/cli",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "magicuidesign-mcp",
@@ -5131,7 +5862,7 @@
    "install": "npx @magicuidesign/cli@latest install <client>",
    "repo": "magicuidesign/mcp",
    "npm": "@magicuidesign/mcp",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "magicpattern",
@@ -5154,7 +5885,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "magnific-popup",
@@ -5182,7 +5913,7 @@
    "install": "npm i magnific-popup",
    "repo": "dimsemenov/Magnific-Popup",
    "npm": "magnific-popup",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mantine",
@@ -5210,7 +5941,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "mazanoke",
+   "name": "MAZANOKE",
+   "url": "https://github.com/civilblur/mazanoke",
+   "page": "https://frontatlas.com/items/mazanoke/",
+   "what": "自分で置いて、ブラウザの中で画像を軽くする道具",
+   "note": "処理はブラウザの中で行い、画像を外へ送らない。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-3.0",
+   "install": "",
+   "repo": "civilblur/mazanoke",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mdn-design-interactive",
@@ -5234,7 +5990,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "medium-zoom",
@@ -5262,7 +6018,7 @@
    "install": "npm i medium-zoom",
    "repo": "francoischalifour/medium-zoom",
    "npm": "medium-zoom",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "meraki-ui",
@@ -5289,7 +6045,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mesh",
@@ -5312,7 +6068,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "minimal-gallery",
@@ -5341,7 +6097,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mobbin",
@@ -5370,7 +6126,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "googlechrome-modern-web-guidance",
@@ -5415,7 +6171,7 @@
    "install": "npx modern-web-guidance@latest install",
    "repo": "GoogleChrome/modern-web-guidance",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "modulesss",
@@ -5440,7 +6196,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "morisawa-fonts",
@@ -5463,7 +6219,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "motion-primitives",
@@ -5492,7 +6248,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "motion",
@@ -5517,7 +6273,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "motionographer",
@@ -5541,7 +6297,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "motionsites",
@@ -5569,7 +6325,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mshr",
@@ -5592,7 +6348,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mui",
@@ -5619,7 +6375,7 @@
    "install": "claude mcp add mui-mcp -- npx -y @mui/mcp@latest",
    "repo": "",
    "npm": "@mui/material",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "muuuuu-org",
@@ -5644,7 +6400,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "muzli",
@@ -5669,7 +6425,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "mycolor-space",
@@ -5692,7 +6448,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gemini-cli-extensions-nanobanana",
@@ -5724,7 +6480,7 @@
    "install": "gemini extensions install https://github.com/gemini-cli-extensions/nanobanana",
    "repo": "gemini-cli-extensions/nanobanana",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "navbar-gallery",
@@ -5747,7 +6503,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "neobrutalism-dev",
@@ -5775,7 +6531,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "nicelydone",
@@ -5799,7 +6555,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "noto-fonts",
@@ -5822,7 +6578,34 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "nuxt-image",
+   "name": "Nuxt Image",
+   "url": "https://nuxt.com/modules/image",
+   "page": "https://frontatlas.com/items/nuxt-image/",
+   "what": "Nuxt で、画面に合わせた大きさの画像を出す部品",
+   "note": "画像の配信サービスや自前の変換とつなげて使う。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @nuxt/image",
+   "repo": "nuxt/image",
+   "npm": "@nuxt/image",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "nuxt-ui",
@@ -5851,7 +6634,7 @@
    "install": "claude mcp add --transport http nuxt-ui https://ui.nuxt.com/mcp",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "odiff",
@@ -5876,7 +6659,7 @@
    "install": "npm i odiff-bin",
    "repo": "dmtrKovalenko/odiff",
    "npm": "odiff-bin",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ogimage-gallery",
@@ -5899,7 +6682,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "oframe-ogl",
@@ -5923,7 +6706,7 @@
    "install": "npm i ogl",
    "repo": "oframe/ogl",
    "npm": "ogl",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "oklch-com",
@@ -5946,7 +6729,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "one-page-love",
@@ -5973,7 +6756,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "onlook-dev-onlook",
@@ -5999,7 +6782,7 @@
    "install": "",
    "repo": "onlook-dev/onlook",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "open-peeps",
@@ -6022,7 +6805,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "open-props",
@@ -6049,7 +6832,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "openseadragon",
@@ -6077,7 +6860,32 @@
    "install": "npm i openseadragon",
    "repo": "openseadragon/openseadragon",
    "npm": "openseadragon",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "oxipng",
+   "name": "OxiPNG",
+   "url": "https://github.com/oxipng/oxipng",
+   "page": "https://frontatlas.com/items/oxipng/",
+   "what": "PNG を見た目を変えずに軽くするコマンド",
+   "note": "Rust で書かれ、複数の処理を同時に進めて速い。",
+   "kind": [
+    "cli"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "oxipng/oxipng",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "p5-js",
@@ -6100,7 +6908,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pafolios",
@@ -6123,7 +6931,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "page-flows",
@@ -6147,7 +6955,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pageinspo",
@@ -6170,7 +6978,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "paletton",
@@ -6193,7 +7001,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "panzoom",
@@ -6221,7 +7029,7 @@
    "install": "npm i @panzoom/panzoom",
    "repo": "timmywil/panzoom",
    "npm": "@panzoom/panzoom",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "paper-design",
@@ -6248,7 +7056,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "park-ui",
@@ -6279,7 +7087,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "parts",
@@ -6304,7 +7112,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "penpot-penpot-mcp",
@@ -6330,7 +7138,7 @@
    "install": "",
    "repo": "penpot/penpot-mcp",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pexels",
@@ -6353,7 +7161,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "phosphor-icons",
@@ -6376,7 +7184,34 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "photon",
+   "name": "Photon",
+   "url": "https://silvia-odwyer.github.io/photon/",
+   "page": "https://frontatlas.com/items/photon/",
+   "what": "WebAssembly で動く、速い画像処理の部品",
+   "note": "Rust で書かれ、WebAssembly にしてブラウザや Node で動く。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i @silvia-odwyer/photon",
+   "repo": "silvia-odwyer/photon",
+   "npm": "@silvia-odwyer/photon",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "photoshopvip",
@@ -6400,7 +7235,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "photoswipe",
@@ -6428,7 +7263,7 @@
    "install": "npm i photoswipe",
    "repo": "dimsemenov/PhotoSwipe",
    "npm": "photoswipe",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pico-css",
@@ -6455,7 +7290,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pinterest",
@@ -6479,7 +7314,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pinterest-jp",
@@ -6502,7 +7337,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pixabay",
@@ -6525,7 +7360,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pixelmatch",
@@ -6550,7 +7385,7 @@
    "install": "npm i pixelmatch",
    "repo": "mapbox/pixelmatch",
    "npm": "pixelmatch",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-claude-plugins-playground",
@@ -6581,7 +7416,7 @@
    "install": "/plugin install playground@claude-plugins-official",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "microsoft-playwright-mcp",
@@ -6615,7 +7450,7 @@
    "install": "claude mcp add playwright npx @playwright/mcp@latest",
    "repo": "microsoft/playwright-mcp",
    "npm": "@playwright/mcp",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "poly-haven",
@@ -6638,7 +7473,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pmndrs-postprocessing",
@@ -6662,7 +7497,7 @@
    "install": "npm install three postprocessing",
    "repo": "pmndrs/postprocessing",
    "npm": "postprocessing",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "preline-ui",
@@ -6691,7 +7526,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pricing-pages",
@@ -6714,7 +7549,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "primitive",
+   "name": "Primitive",
+   "url": "https://github.com/fogleman/primitive",
+   "page": "https://frontatlas.com/items/primitive/",
+   "what": "写真を三角形や円などの単純な図形の重なりで描き直す道具",
+   "note": "Go で書かれたコマンドの道具。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "fogleman/primitive",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "product-hunt",
@@ -6739,7 +7599,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pttrns",
@@ -6762,7 +7622,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "qiita-css-button-collection",
@@ -6789,7 +7649,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "qiita-css",
@@ -6813,7 +7673,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shinyobjectz-raea",
@@ -6837,7 +7697,7 @@
    "install": "",
    "repo": "shinyobjectz/raea",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-alice-carousel",
@@ -6865,7 +7725,7 @@
    "install": "npm i react-alice-carousel",
    "repo": "maxmarinich/react-alice-carousel",
    "npm": "react-alice-carousel",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-awesome-slider",
@@ -6893,7 +7753,7 @@
    "install": "npm i @rcaferati/react-awesome-slider",
    "repo": "rcaferati/react-awesome-slider",
    "npm": "@rcaferati/react-awesome-slider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-bits",
@@ -6925,7 +7785,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-compare-slider",
@@ -6953,7 +7813,7 @@
    "install": "npm i react-compare-slider",
    "repo": "nerdyman/react-compare-slider",
    "npm": "react-compare-slider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-fast-marquee",
@@ -6982,7 +7842,7 @@
    "install": "npm i react-fast-marquee",
    "repo": "justin-chu/react-fast-marquee",
    "npm": "react-fast-marquee",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-image-gallery",
@@ -7010,7 +7870,7 @@
    "install": "npm i react-image-gallery",
    "repo": "xiaolin/react-image-gallery",
    "npm": "react-image-gallery",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-lazy-load-image-component",
@@ -7038,7 +7898,7 @@
    "install": "npm i react-lazy-load-image-component",
    "repo": "Aljullu/react-lazy-load-image-component",
    "npm": "react-lazy-load-image-component",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-photo-album",
@@ -7066,7 +7926,7 @@
    "install": "npm i react-photo-album",
    "repo": "igordanchenko/react-photo-album",
    "npm": "react-photo-album",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-three-fiber",
@@ -7089,7 +7949,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-medium-image-zoom",
@@ -7117,7 +7977,7 @@
    "install": "npm i react-medium-image-zoom",
    "repo": "rpearce/react-medium-image-zoom",
    "npm": "react-medium-image-zoom",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "react-slick",
@@ -7145,7 +8005,32 @@
    "install": "npm i react-slick",
    "repo": "akiran/react-slick",
    "npm": "react-slick",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "real-esrgan",
+   "name": "Real-ESRGAN",
+   "url": "https://github.com/xinntao/Real-ESRGAN",
+   "page": "https://frontatlas.com/items/real-esrgan/",
+   "what": "画像を高い解像度に拡大するための、研究から出たモデルと道具",
+   "note": "画像と動画の修復のための手法として公開されている。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "BSD-3-Clause",
+   "install": "",
+   "repo": "xinntao/Real-ESRGAN",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "realtime-colors",
@@ -7168,7 +8053,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "recent",
@@ -7195,7 +8080,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "reddit-web-design",
@@ -7219,7 +8104,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "refero",
@@ -7245,7 +8130,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "rellax",
@@ -7274,7 +8159,7 @@
    "install": "npm i rellax",
    "repo": "dixonandmoe/rellax",
    "npm": "rellax",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "relume",
@@ -7297,7 +8182,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "rembg",
+   "name": "rembg",
+   "url": "https://github.com/danielgatis/rembg",
+   "page": "https://frontatlas.com/items/rembg/",
+   "what": "写真の背景を、手元のコンピューターで消す Python の道具",
+   "note": "コマンドでも、Python の部品としても使える。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "danielgatis/rembg",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "remix-icon",
@@ -7320,7 +8230,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "jakeschincariol-replica-skill",
@@ -7357,7 +8267,7 @@
    "install": "",
    "repo": "Jakeschincariol/replica-skill",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "responsive-web-design-jp",
@@ -7382,7 +8292,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "retro-banners",
@@ -7407,7 +8317,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "retroui",
@@ -7433,7 +8343,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "reui",
@@ -7463,7 +8373,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "rive",
@@ -7490,7 +8400,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "roughjs",
+   "name": "Rough.js",
+   "url": "https://roughjs.com/",
+   "page": "https://frontatlas.com/items/roughjs/",
+   "what": "手描きのような、ゆれた線の図形を描く部品",
+   "note": "canvas と SVG のどちらにも描ける。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i roughjs",
+   "repo": "rough-stuff/rough",
+   "npm": "roughjs",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ruvnet-ruflo",
@@ -7518,7 +8453,7 @@
    "install": "npx ruflo@latest init",
    "repo": "ruvnet/ruflo",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "s5-style",
@@ -7543,7 +8478,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "saas-landing-page",
@@ -7566,7 +8501,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "saaspo",
@@ -7589,7 +8524,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "samune",
@@ -7614,7 +8549,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sankou",
@@ -7641,7 +8576,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "satori",
+   "name": "Satori",
+   "url": "https://github.com/vercel/satori",
+   "page": "https://frontatlas.com/items/satori/",
+   "what": "HTML と CSS で書いた中身を SVG の画像にする部品",
+   "note": "Vercel が公開している。ブラウザを開かずに画像にできる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MPL-2.0",
+   "install": "npm i satori",
+   "repo": "vercel/satori",
+   "npm": "satori",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "savee",
@@ -7668,7 +8628,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "screensdesign",
@@ -7692,7 +8652,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "abi-screenshot-to-code",
@@ -7718,7 +8678,7 @@
    "install": "",
    "repo": "abi/screenshot-to-code",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "scroll-driven-animations-style",
@@ -7742,7 +8702,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "seesaw",
@@ -7766,7 +8726,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcn-mcp",
@@ -7791,7 +8751,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcn-studio",
@@ -7817,7 +8777,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcn-svelte",
@@ -7845,7 +8805,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcn-vue",
@@ -7873,7 +8833,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcn-ui",
@@ -7903,7 +8863,7 @@
    "install": "npx shadcn@latest mcp init --client claude",
    "repo": "",
    "npm": "shadcn",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadcnblocks",
@@ -7931,7 +8891,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadergradient",
@@ -7954,7 +8914,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "shadertoy",
@@ -7977,7 +8937,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "sharp",
+   "name": "sharp",
+   "url": "https://sharp.pixelplumbing.com/",
+   "page": "https://frontatlas.com/items/sharp/",
+   "what": "Node で画像の大きさや形式を速く変える部品",
+   "note": "中身は libvips。大きい写真でも、少ないメモリで速く処理する。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i sharp",
+   "repo": "lovell/sharp",
+   "npm": "sharp",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sidebar",
@@ -8001,7 +8986,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "siiimple",
@@ -8026,7 +9011,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "silentbox",
@@ -8054,7 +9039,7 @@
    "install": "npm i vue-silentbox",
    "repo": "silencesys/silentbox",
    "npm": "vue-silentbox",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "siteinspire",
@@ -8083,7 +9068,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sketchfab",
@@ -8106,7 +9091,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "nvidia-skillspector",
@@ -8132,7 +9117,7 @@
    "install": "",
    "repo": "NVIDIA/SkillSpector",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "skiper-ui",
@@ -8160,7 +9145,7 @@
    "install": "npx shadcn add @skiper-ui/skiper40",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "slick",
@@ -8188,7 +9173,7 @@
    "install": "npm i slick-carousel",
    "repo": "kenwheeler/slick",
    "npm": "slick-carousel",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "smashing-magazine",
@@ -8212,7 +9197,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "smoothui",
@@ -8240,7 +9225,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "spell-ui",
@@ -8268,7 +9253,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "splide",
@@ -8299,7 +9284,7 @@
    "install": "npm i @splidejs/splide",
    "repo": "Splidejs/splide",
    "npm": "@splidejs/splide",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "spline",
@@ -8324,7 +9309,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "spotlight-js",
@@ -8352,7 +9337,7 @@
    "install": "npm i spotlight.js",
    "repo": "nextapps-de/spotlight",
    "npm": "spotlight.js",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sps-collection",
@@ -8377,7 +9362,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sqip",
@@ -8404,7 +9389,32 @@
    "install": "npm i sqip",
    "repo": "axe312ger/sqip",
    "npm": "sqip",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "squoosh",
+   "name": "Squoosh",
+   "url": "https://squoosh.app/",
+   "page": "https://frontatlas.com/items/squoosh/",
+   "what": "ブラウザの中で、画像の形式と画質を比べながら軽くする道具",
+   "note": "画像は手元のブラウザの中で処理する。左右に分けた画面で、元と書き出し後を見比べられる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "",
+   "repo": "GoogleChromeLabs/squoosh",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "starwind-ui",
@@ -8432,7 +9442,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "state-of-js",
@@ -8456,7 +9466,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gemini-cli-extensions-stitch",
@@ -8488,7 +9498,7 @@
    "install": "gemini extensions install https://github.com/gemini-cli-extensions/stitch --auto-update",
    "repo": "gemini-cli-extensions/stitch",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "google-labs-code-stitch-skills",
@@ -8527,7 +9537,7 @@
    "install": "npx plugins add google-labs-code/stitch-skills --scope project --target claude-code",
    "repo": "google-labs-code/stitch-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "storefront-design",
@@ -8550,7 +9560,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "storybookjs-mcp",
@@ -8587,7 +9597,7 @@
    "install": "",
    "repo": "storybookjs/mcp",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "storyset",
@@ -8610,7 +9620,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "studio-showcase",
@@ -8633,7 +9643,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "subframe",
@@ -8656,7 +9666,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "supabase-ui",
@@ -8684,7 +9694,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "superdesigndev-superdesign",
@@ -8710,7 +9720,7 @@
    "install": "",
    "repo": "superdesigndev/superdesign",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "svelte-carousel",
@@ -8738,7 +9748,7 @@
    "install": "npm i svelte-carousel",
    "repo": "vadimkorr/svelte-carousel",
    "npm": "svelte-carousel",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "sveltejs-ai-tools",
@@ -8779,7 +9789,7 @@
    "install": "",
    "repo": "sveltejs/ai-tools",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "svg-backgrounds",
@@ -8802,7 +9812,57 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "svgo",
+   "name": "SVGO",
+   "url": "https://svgo.dev/",
+   "page": "https://frontatlas.com/items/svgo/",
+   "what": "SVG の無駄を省いて軽くする道具",
+   "note": "Node とコマンドで動く。省き方は設定で細かく選べる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i svgo",
+   "repo": "svg/svgo",
+   "npm": "svgo",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "svgomg",
+   "name": "SVGOMG",
+   "url": "https://jakearchibald.github.io/svgomg/",
+   "page": "https://frontatlas.com/items/svgomg/",
+   "what": "SVGO を画面の上で使える版",
+   "note": "省く項目を画面で切り替えて、その場で結果と大きさを見られる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "jakearchibald/svgomg",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "swiper",
@@ -8833,7 +9893,7 @@
    "install": "npm i swiper",
    "repo": "nolimits4web/swiper",
    "npm": "swiper",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "swup",
@@ -8858,7 +9918,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tabler-icons",
@@ -8881,7 +9941,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tailark",
@@ -8911,7 +9971,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tailwind-colors",
@@ -8934,7 +9994,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tailwind-plus",
@@ -8966,7 +10026,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "leonxlnx-taste-skill",
@@ -9006,7 +10066,7 @@
    "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
    "repo": "Leonxlnx/taste-skill",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tegaki",
@@ -9041,7 +10101,7 @@
    "install": "npm i tegaki",
    "repo": "gkurt/tegaki",
    "npm": "tegaki",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "the-fwa",
@@ -9064,7 +10124,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "theatre-js",
@@ -9089,7 +10149,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-skills-theme-factory",
@@ -9128,7 +10188,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "three-js",
@@ -9151,7 +10211,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "threejs-examples",
@@ -9174,7 +10234,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "three-js-journey",
@@ -9197,7 +10257,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "thumbhash",
@@ -9224,7 +10284,32 @@
    "install": "npm i thumbhash",
    "repo": "evanw/thumbhash",
    "npm": "thumbhash",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "thumbor",
+   "name": "Thumbor",
+   "url": "https://www.thumbor.org/",
+   "page": "https://frontatlas.com/items/thumbor/",
+   "what": "URL で指示して、その場で画像を切り抜き・縮小する自前のサーバー",
+   "note": "Python で動く。顔などの目立つ所を見つけて切り抜く機能がある。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "thumbor/thumbor",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tiny-slider",
@@ -9252,7 +10337,7 @@
    "install": "npm i tiny-slider",
    "repo": "ganlanyuan/tiny-slider",
    "npm": "tiny-slider",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tremor",
@@ -9281,7 +10366,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "trianglify",
+   "name": "Trianglify",
+   "url": "https://github.com/qrohlf/trianglify",
+   "page": "https://frontatlas.com/items/trianglify/",
+   "what": "三角形を敷き詰めた模様を、自動で作る部品",
+   "note": "",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-3.0",
+   "install": "npm i trianglify",
+   "repo": "qrohlf/trianglify",
+   "npm": "trianglify",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tsparticles",
@@ -9304,7 +10414,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "tw-elements",
@@ -9331,7 +10441,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "twentytwenty",
@@ -9359,7 +10469,7 @@
    "install": "npm i zurb-twentytwenty",
    "repo": "zurb/twentytwenty",
    "npm": "zurb-twentytwenty",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "typ-io",
@@ -9382,7 +10492,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "typesquare",
@@ -9405,7 +10515,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "typewolf",
@@ -9431,7 +10541,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "uiball",
@@ -9459,7 +10569,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ux-collective",
@@ -9483,7 +10593,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ui-colors",
@@ -9506,7 +10616,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ui-layouts",
@@ -9534,7 +10644,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ui-library-jp",
@@ -9559,7 +10669,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ui-pocket",
@@ -9584,7 +10694,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -9624,7 +10734,7 @@
    "install": "",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "uiverse",
@@ -9655,7 +10765,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "uizard",
@@ -9678,7 +10788,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "undraw",
@@ -9702,7 +10812,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "unicorn-studio",
@@ -9725,7 +10835,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "unlazy",
@@ -9757,7 +10867,7 @@
    "install": "npm i unlazy",
    "repo": "johannschopplich/unlazy",
    "npm": "unlazy",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "unsplash",
@@ -9780,7 +10890,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "upscayl",
+   "name": "Upscayl",
+   "url": "https://upscayl.org/",
+   "page": "https://frontatlas.com/items/upscayl/",
+   "what": "AI で画像を拡大する、無料で中身が公開されたアプリ",
+   "note": "Linux・macOS・Windows で動く。",
+   "kind": [
+    "generator"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "AGPL-3.0",
+   "install": "",
+   "repo": "upscayl/upscayl",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ux-mov",
@@ -9803,7 +10938,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "v0",
@@ -9826,7 +10961,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vanilla-lazyload",
@@ -9854,7 +10989,7 @@
    "install": "npm i vanilla-lazyload",
    "repo": "verlok/vanilla-lazyload",
    "npm": "vanilla-lazyload",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vanilla-tilt",
@@ -9883,7 +11018,7 @@
    "install": "npm i vanilla-tilt",
    "repo": "micku7zu/vanilla-tilt.js",
    "npm": "vanilla-tilt",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vanta-js",
@@ -9906,7 +11041,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "velvetyne",
@@ -9929,7 +11064,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "venobox",
@@ -9957,7 +11092,7 @@
    "install": "npm i venobox",
    "repo": "nicolafranchini/VenoBox",
    "npm": "venobox",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vercel-ai-elements",
@@ -9984,7 +11119,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vercel-labs-agent-skills",
@@ -10020,7 +11155,7 @@
    "install": "npx skills add vercel-labs/agent-skills",
    "repo": "vercel-labs/agent-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "view-transitions-demos",
@@ -10044,7 +11179,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "viewer-js",
@@ -10072,7 +11207,57 @@
    "install": "npm i viewerjs",
    "repo": "fengyuanchen/viewerjs",
    "npm": "viewerjs",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "vite-imagetools",
+   "name": "vite-imagetools",
+   "url": "https://github.com/JonasKruckenberg/imagetools",
+   "page": "https://frontatlas.com/items/vite-imagetools/",
+   "what": "Vite で、読み込むときに画像の大きさや形式を変える部品",
+   "note": "読み込みの URL に指示を足すと、組み立てのときに変換する。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vite-imagetools",
+   "repo": "JonasKruckenberg/imagetools",
+   "npm": "vite-imagetools",
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "vtracer",
+   "name": "VTracer",
+   "url": "https://www.visioncortex.org/vtracer/",
+   "page": "https://frontatlas.com/items/vtracer/",
+   "what": "写真や絵（ラスター画像）を SVG の図形に描き直す道具",
+   "note": "色のある画像も、線と面の SVG に変える。",
+   "kind": [
+    "generator"
+   ],
+   "use": [
+    "generator"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "visioncortex/vtracer",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vue-bits",
@@ -10099,7 +11284,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vue3-carousel",
@@ -10127,7 +11312,7 @@
    "install": "npm i vue3-carousel",
    "repo": "ismail9k/vue3-carousel",
    "npm": "vue3-carousel",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "vue3-marquee",
@@ -10156,7 +11341,7 @@
    "install": "npm i vue3-marquee",
    "repo": "megasanjay/vue3-marquee",
    "npm": "vue3-marquee",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "web-design-clip",
@@ -10183,7 +11368,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webdesignclip-lp",
@@ -10208,7 +11393,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webdesignclip-sp",
@@ -10233,7 +11418,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "web-design-garden",
@@ -10258,7 +11443,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "web-design-inspiration",
@@ -10281,7 +11466,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "web-design-weekly",
@@ -10305,7 +11490,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "web-designing",
@@ -10330,7 +11515,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-skills-web-artifacts-builder",
@@ -10366,7 +11551,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "addyosmani-web-quality-skills",
@@ -10406,7 +11591,7 @@
    "install": "npx skills add addyosmani/web-quality-skills",
    "repo": "addyosmani/web-quality-skills",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "anthropics-skills-webapp-testing",
@@ -10444,7 +11629,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T06:49:05.643Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webclips-css-button",
@@ -10471,7 +11656,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webds-com",
@@ -10496,7 +11681,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webflow-showcase",
@@ -10520,7 +11705,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webinspoo",
@@ -10543,7 +11728,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webkit-blog",
@@ -10567,7 +11752,32 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
+  },
+  {
+   "id": "webp-server-go",
+   "name": "WebP Server Go",
+   "url": "https://github.com/webp-sh/webp_server_go",
+   "page": "https://frontatlas.com/items/webp-server-go/",
+   "what": "今ある JPEG や PNG を、その場で WebP や AVIF にして配るサーバー",
+   "note": "Go で動く。元の画像の置き場の前に置いて使う。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "GPL-3.0",
+   "install": "",
+   "repo": "webp-sh/webp_server_go",
+   "npm": "",
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "webcreatorbox",
@@ -10591,7 +11801,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "welovewp",
@@ -10614,7 +11824,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "wp-design-gallery",
@@ -10639,7 +11849,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "yet-another-react-lightbox",
@@ -10667,7 +11877,7 @@
    "install": "npm i yet-another-react-lightbox",
    "repo": "igordanchenko/yet-another-react-lightbox",
    "npm": "yet-another-react-lightbox",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "zenn-css",
@@ -10691,7 +11901,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "zoom-js",
@@ -10719,7 +11929,7 @@
    "install": "",
    "repo": "fat/zoom.js",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "zooming",
@@ -10747,7 +11957,7 @@
    "install": "npm i zooming",
    "repo": "kingdido999/zooming",
    "npm": "zooming",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ikesai",
@@ -10772,7 +11982,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "coliss",
@@ -10796,7 +12006,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "choooodoii",
@@ -10821,7 +12031,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "designnokoto",
@@ -10846,7 +12056,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "pakutaso",
@@ -10869,7 +12079,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "banner-archive",
@@ -10892,7 +12102,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "banner-hiroba",
@@ -10917,7 +12127,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "lp-web",
@@ -10942,7 +12152,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "gendaidesign",
@@ -10967,7 +12177,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   },
   {
    "id": "ugokuweb",
@@ -10992,7 +12202,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-29T01:21:30.305Z"
+   "checked_at": "2026-11-29T14:20:25.409Z"
   }
  ]
 }
