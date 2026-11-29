@@ -6,13 +6,13 @@ import { realpathSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 export const DATA_URL = 'https://frontatlas.com/data/items.json';
-// Permissive open-source licenses as written in the data. Not legal advice: the user checks the project's own license.
-const PERMISSIVE = new Set(['MIT', 'Apache-2.0', 'ISC', 'BSD-2-Clause', 'BSD-3-Clause', 'MPL-2.0', 'CC0', 'Zlib', 'Unlicense', 'MIT OR Apache-2.0']);
+// Permissive open-source licenses as written in the data. MPL-2.0 is file-level copyleft, so it is not here. Not legal advice: the user checks the project's own license.
+const PERMISSIVE = new Set(['MIT', 'Apache-2.0', 'ISC', 'BSD-2-Clause', 'BSD-3-Clause', 'CC0', 'Zlib', 'Unlicense', 'MIT OR Apache-2.0']);
 
 let cache = null;
 export async function load(url = DATA_URL) {
   if (cache && Date.now() - cache.at < 3600_000) return cache.data;
-  const res = await fetch(url, { headers: { 'user-agent': 'front-atlas-find/0.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+  const res = await fetch(url, { headers: { 'user-agent': 'front-atlas-find/0.1.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
   if (!res.ok) throw new Error(`FRONT ATLAS data: HTTP ${res.status}`);
   cache = { at: Date.now(), data: await res.json() };
   return cache.data;

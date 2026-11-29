@@ -16,7 +16,7 @@ FRONT ATLAS (https://frontatlas.com/) lists about 400 front-end references. Ever
    - `--kind`: gallery, ui-components, library, github-repo, motion, 3d, ai-skill, plugin, mcp, ai-service, cli, color, font, asset, generator, trend-source, newsletter, media
    - `--tech`: react, vue, svelte, tailwind, html-css, shadcn, solid, astro, web-components
    - `--ai`: claude, chatgpt, gemini, cursor, copilot, grok, agent-skills
-   - `--permissive`: only entries whose recorded license is MIT, Apache-2.0, BSD, ISC, MPL-2.0, CC0, Zlib or Unlicense
+   - `--permissive`: only entries whose recorded license is MIT, Apache-2.0, BSD, ISC, CC0, Zlib or Unlicense (MPL-2.0 and GPL are not included)
    - Words are matched in English and Japanese. If nothing comes back, drop a filter or use a broader word before saying there is none.
 3. Answer with 3 to 5 options. For each: name with its URL, one line on what it is (translate the Japanese description into the user's language), license, and the install command if there is one.
 

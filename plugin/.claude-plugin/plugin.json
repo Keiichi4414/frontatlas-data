@@ -1,6 +1,6 @@
 {
   "name": "front-atlas",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find front-end resources that are alive today: AI skills, plugins, MCP servers, UI components, libraries, motion, galleries. With license and install command. Reads the public FRONT ATLAS data; no account, no server.",
   "author": { "name": "FRONT ATLAS", "url": "https://frontatlas.com/" },
   "homepage": "https://frontatlas.com/",

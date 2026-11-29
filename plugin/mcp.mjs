@@ -15,7 +15,7 @@ const TOOL = {
       use: { type: 'string', description: 'components, library, site-whole, motion, landing, hero, dashboard, mobile, font, color, 3d, ai-make, skill, plugin, ...' },
       tech: { type: 'string', description: 'react, vue, svelte, tailwind, html-css, shadcn, solid, astro, web-components' },
       ai: { type: 'string', description: 'claude, chatgpt, gemini, cursor, copilot, grok, agent-skills' },
-      permissive: { type: 'boolean', description: 'Only items with a permissive open-source license recorded (MIT, Apache-2.0, BSD, ISC, MPL-2.0, CC0, Zlib, Unlicense)' },
+      permissive: { type: 'boolean', description: 'Only items with a permissive open-source license recorded (MIT, Apache-2.0, BSD, ISC, CC0, Zlib, Unlicense)' },
       limit: { type: 'number', description: '1-50, default 10' },
     },
   },
@@ -25,7 +25,7 @@ const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...m
 
 async function handle(req) {
   const { id, method, params } = req;
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.1.0' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.1.1' } };
   if (method === 'ping') return {};
   if (method === 'tools/list') return { tools: [TOOL] };
   if (method === 'tools/call') {
