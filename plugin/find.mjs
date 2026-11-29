@@ -2,6 +2,7 @@
 // Search the FRONT ATLAS list (https://frontatlas.com/data/items.json). No dependencies, no server: it only reads the public JSON.
 // CLI: node find.mjs "carousel" --tech react --permissive --limit 5
 import { fileURLToPath } from 'node:url';
+import { realpathSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 export const DATA_URL = 'https://frontatlas.com/data/items.json';
@@ -51,7 +52,8 @@ assert.equal(search(sample, { query: 'carousel' }).length, 2);
 assert.equal(search(sample, { query: 'carousel', permissive: true })[0].name, 'Swiper');
 assert.equal(search(sample, { query: 'carousel', tech: 'vue' })[0].name, 'X');
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+// npx runs bin through a symlink, so compare real paths
+if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
   const a = process.argv.slice(2), opt = { query: [] };
   for (let i = 0; i < a.length; i++) {
     if (a[i] === '--permissive') opt.permissive = true;
