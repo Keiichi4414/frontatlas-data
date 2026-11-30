@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-11-29** (462 entries).
+Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-11-30** (462 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
