@@ -429,7 +429,7 @@
     "tailwind"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -1134,7 +1134,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "npm i @ariakit/react",
    "repo": "ariakit/ariakit",
    "npm": "@ariakit/react",
@@ -2134,7 +2134,7 @@
    ],
    "tech": [],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -5284,7 +5284,7 @@
     "vue"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -6647,7 +6647,7 @@
    ],
    "tech": [],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -6844,7 +6844,7 @@
    ],
    "tech": [],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -6954,7 +6954,7 @@
    "works_with": [],
    "license": "MIT",
    "install": "npm i @inkline/inkline",
-   "repo": "inkline/inkline",
+   "repo": "uxfront-com/inkline",
    "npm": "@inkline/inkline",
    "checked_at": "2026-11-30T17:31:49.344Z"
   },
@@ -8466,7 +8466,7 @@
    "url": "https://github.com/nidorx/matcaps",
    "page": "https://frontatlas.com/items/matcaps/",
    "what": "質感を貼る matcap 画像の大きな集め。",
-   "note": "光の当たり方を画像に焼いた素材。軽い 3D の質感づけに使える。使う前に各画像の扱いを確認する。",
+   "note": "光の当たり方を画像に焼いた素材。軽い 3D の質感づけに使える。画像の権利はコードのライセンスとは別で、使う前に元の作者と扱いを確かめる。",
    "kind": [
     "github-repo",
     "3d",
@@ -9775,7 +9775,7 @@
    "url": "https://onborda.dev",
    "page": "https://frontatlas.com/items/onborda/",
    "what": "Next.js 向けの初回案内（ツアー）部品。",
-   "note": "吹き出しで順番に操作を案内する部品。動きは framer-motion で付けてある。ライセンスは GitHub 上で未確認。",
+   "note": "吹き出しで順番に操作を案内する部品。動きは framer-motion で付けてある。",
    "kind": [
     "library",
     "ui-components",
@@ -9880,7 +9880,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "Apache-2.0",
    "install": "npm i onsenui",
    "repo": "OnsenUI/OnsenUI",
    "npm": "onsenui",
@@ -10713,7 +10713,7 @@
     "shadcn"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -14732,7 +14732,7 @@
     "web-components"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -15823,7 +15823,7 @@
     "tailwind"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -18164,7 +18164,7 @@
     "vue"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -18728,7 +18728,7 @@
     "vue"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -18878,7 +18878,7 @@
    "url": "https://www.untitledui.com/react/",
    "page": "https://frontatlas.com/items/untitled-ui-react/",
    "what": "Tailwind と React Aria で作った大きな部品集。",
-   "note": "アクセシビリティに強い React Aria が土台。デザインが整っていて、そのまま組むと形になる。有料版もあるので、無料の範囲を確かめて使う。",
+   "note": "アクセシビリティに強い React Aria が土台。デザインが整っていて、そのまま組むと形になる。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -18891,7 +18891,7 @@
     "tailwind"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
@@ -19926,7 +19926,7 @@
    "url": "https://github.com/alvarotrigo/vue-fullpage.js",
    "page": "https://frontatlas.com/items/vue-fullpage/",
    "what": "画面いっぱいを 1 枚ずつ切り替える、全画面スクロール。",
-   "note": "fullPage.js を Vue で使うための公式の包み。ライセンスは GPL-3.0 で、商用では別の許諾が要る場合があるので確認が必要。",
+   "note": "fullPage.js を Vue で使うための公式の包み。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -19939,7 +19939,7 @@
     "vue"
    ],
    "price": [
-    "free"
+    "freemium"
    ],
    "ai": [],
    "works_with": [],
