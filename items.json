@@ -1,8 +1,8 @@
 {
  "name": "FRONT ATLAS",
  "url": "https://frontatlas.com/",
- "count": 485,
- "checked_on": "2026-11-30",
+ "count": 594,
+ "checked_on": "2026-12-01",
  "data_license": "CC-BY-4.0",
  "data_license_url": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "FRONT ATLAS",
@@ -31,7 +31,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "12ft-lab",
@@ -58,7 +58,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "1guu",
@@ -83,7 +83,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "21st-dev",
@@ -114,7 +114,7 @@
    "install": "npx @21st-dev/cli@latest init --client claude",
    "repo": "",
    "npm": "@21st-dev/cli",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "21st-dev-magic-mcp",
@@ -150,7 +150,7 @@
    "install": "npx @21st-dev/cli@latest init --client claude",
    "repo": "21st-dev/magic-mcp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "81-web",
@@ -177,7 +177,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "8bitcn",
@@ -205,7 +205,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "a-fresh",
@@ -228,7 +228,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "priyankark-a11y-mcp",
@@ -254,7 +254,7 @@
    "install": "npm install -g a11y-mcp",
    "repo": "priyankark/a11y-mcp",
    "npm": "a11y-mcp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "a2ui",
@@ -281,7 +281,7 @@
    "install": "",
    "repo": "a2ui-project/a2ui",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "community-access-accessibility-agents",
@@ -322,7 +322,7 @@
    "install": "/plugin marketplace add Community-Access/accessibility-agents",
    "repo": "Community-Access/accessibility-agents",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "aceternity-ui",
@@ -355,7 +355,7 @@
    "install": "npx shadcn@latest add @aceternity/<部品>",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "adam-argyle",
@@ -379,7 +379,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "admire-the-web",
@@ -404,7 +404,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "adobe-color",
@@ -427,7 +427,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "adobe-fonts",
@@ -450,7 +450,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ag-grid",
+   "name": "AG Grid",
+   "url": "http://www.ag-grid.com",
+   "page": "https://frontatlas.com/items/ag-grid/",
+   "what": "業務向けの高機能な表",
+   "note": "数万行でも動く、並べ替え・絞り込み・列の入れ替えつきの表。基本の部分は無料の Community 版で、一部の機能は有償の Enterprise 版になる。React・Vue などで使える。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react",
+    "vue"
+   ],
+   "price": [
+    "freemium"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i ag-grid-community",
+   "repo": "ag-grid/ag-grid",
+   "npm": "ag-grid-community",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ag-ui",
@@ -475,7 +505,7 @@
    "install": "",
    "repo": "ag-ui-protocol/ag-ui",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "panniantong-agent-reach",
@@ -502,7 +532,7 @@
    "install": "",
    "repo": "Panniantong/Agent-Reach",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vercel-labs-agent-browser",
@@ -540,7 +570,7 @@
    "install": "npm install -g agent-browser",
    "repo": "vercel-labs/agent-browser",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "agt-smartphone-design-gallery",
@@ -567,7 +597,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ahmad-shadeed",
@@ -591,7 +621,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "animata",
@@ -619,7 +649,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "animate-ui",
@@ -648,7 +678,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "animate-css",
@@ -673,7 +703,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anime-js",
@@ -698,7 +728,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "animista",
@@ -722,7 +752,95 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ant-design",
+   "name": "Ant Design",
+   "url": "https://ant.design",
+   "page": "https://frontatlas.com/items/ant-design/",
+   "what": "React の業務向け部品集",
+   "note": "表・フォーム・日付・通知まで揃った大型の React 部品集。見た目の統一ルール（デザイン言語）ごと持ち帰れるので、業務系の画面を速く組みたいときの定番。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install antd",
+   "repo": "ant-design/ant-design",
+   "npm": "antd",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ant-design-mobile",
+   "name": "Ant Design Mobile",
+   "url": "https://mobile.ant.design",
+   "page": "https://frontatlas.com/items/ant-design-mobile/",
+   "what": "スマホ向けの Ant Design",
+   "note": "Ant Design のスマホ版で、リスト・タブバー・ピッカーなどスマホ画面の部品を React で出す。ブラウザで動く画面向け。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i antd-mobile",
+   "repo": "ant-design/ant-design-mobile",
+   "npm": "antd-mobile",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ant-design-vue",
+   "name": "Ant Design Vue",
+   "url": "https://antdv.com/",
+   "page": "https://frontatlas.com/items/ant-design-vue/",
+   "what": "Vue 3 向けの大型部品集",
+   "note": "Ant Design の見た目を Vue で使える大型の部品集。表やフォームなど業務画面の部品が多く、管理画面を早く組みたいときに向く。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i ant-design-vue",
+   "repo": "vueComponent/ant-design-vue",
+   "npm": "ant-design-vue",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-claude-plugins-official",
@@ -748,7 +866,7 @@
    "install": "",
    "repo": "anthropics/claude-plugins-official",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-skills",
@@ -774,7 +892,7 @@
    "install": "",
    "repo": "anthropics/skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "aos",
@@ -799,7 +917,34 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "apexcharts-js",
+   "name": "ApexCharts.js",
+   "url": "https://apexcharts.com",
+   "page": "https://frontatlas.com/items/apexcharts-js/",
+   "what": "動くグラフの部品",
+   "note": "SVG で描く動きつきのグラフ部品。React・Vue などの包みも用意されている。年間の収入などが2百万ドル未満の個人・小さな組織は無料で、それ以上は有償になる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [],
+   "price": [
+    "freemium"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "独自（小規模は無料）",
+   "install": "npm i apexcharts",
+   "repo": "apexcharts/apexcharts.js",
+   "npm": "apexcharts",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "arena",
@@ -822,7 +967,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "arena-explore",
@@ -846,7 +991,68 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ariakit",
+   "name": "Ariakit",
+   "url": "https://ariakit.com",
+   "page": "https://frontatlas.com/items/ariakit/",
+   "what": "キーボードや読み上げに対応した、見た目なしの部品",
+   "note": "見た目は自分で付け、動きとアクセシビリティを任せられる。ヘッドレス部品の1つ。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "npm i @ariakit/react",
+   "repo": "ariakit/ariakit",
+   "npm": "@ariakit/react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "assistant-ui",
+   "name": "assistant-ui",
+   "url": "https://www.assistant-ui.com",
+   "page": "https://frontatlas.com/items/assistant-ui/",
+   "what": "AI チャット画面の部品",
+   "note": "AI とのチャット画面に要る部品（入力欄・流れる返答・添付など）を React で出す部品集。shadcn 風の見た目で、自分の AI に後からつなげる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "shadcn",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @assistant-ui/react",
+   "repo": "assistant-ui/assistant-ui",
+   "npm": "@assistant-ui/react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "meta-astryx",
@@ -888,7 +1094,7 @@
    "install": "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
    "repo": "meta/astryx",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "atropos",
@@ -919,7 +1125,114 @@
    "install": "npm i atropos",
    "repo": "nolimits4web/atropos",
    "npm": "atropos",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "auto-animate",
+   "name": "AutoAnimate",
+   "url": "https://auto-animate.formkit.com",
+   "page": "https://frontatlas.com/items/auto-animate/",
+   "what": "1行で付く出し入れの動き",
+   "note": "親の要素に1行足すだけで、中の要素が増えたり減ったりするときの動きを自動で付ける。設定は不要で、React・Vue・素の JS で使える。",
+   "kind": [
+    "library",
+    "motion"
+   ],
+   "use": [
+    "library",
+    "motion"
+   ],
+   "tech": [
+    "react",
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @formkit/auto-animate",
+   "repo": "formkit/auto-animate",
+   "npm": "@formkit/auto-animate",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "awesome-creative-coding",
+   "name": "Awesome Creative Coding",
+   "url": "https://github.com/terkelg/awesome-creative-coding",
+   "page": "https://frontatlas.com/items/awesome-creative-coding/",
+   "what": "創作系コードの入口集",
+   "note": "コードで絵や動きを作る分野の道具・作品・読み物を集めた一覧。ライセンスの明記は無く、リンク集として眺める用途。3D や動きの発想の入口にする。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "terkelg/awesome-creative-coding",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "awesome-css-frameworks",
+   "name": "Awesome CSS Frameworks",
+   "url": "https://frontaid.ch/web/ui/libraries.html",
+   "page": "https://frontatlas.com/items/awesome-css-frameworks/",
+   "what": "CSS フレームワークの候補を並べたまとめ集",
+   "note": "どのフレームワークを使うか迷ったとき、候補を一通り見渡す入口。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "troxler/awesome-css-frameworks",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "awesome-design-tools",
+   "name": "Awesome Design Tools",
+   "url": "https://github.com/goabstract/Awesome-Design-Tools",
+   "page": "https://frontatlas.com/items/awesome-design-tools/",
+   "what": "デザインの道具のまとめ集",
+   "note": "デザインの作図・プロトタイプ・受け渡しの道具をまとめた一覧。道具を選ぶ入口に使える。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "goabstract/awesome-design-tools",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hesreallyhim-awesome-claude-code",
@@ -946,7 +1259,7 @@
    "install": "",
    "repo": "hesreallyhim/awesome-claude-code",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "composiohq-awesome-claude-skills",
@@ -972,7 +1285,7 @@
    "install": "",
    "repo": "ComposioHQ/awesome-claude-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "voltagent-awesome-design-md",
@@ -998,7 +1311,7 @@
    "install": "",
    "repo": "VoltAgent/awesome-design-md",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "awwwards",
@@ -1021,7 +1334,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "awwwards-animation",
@@ -1045,7 +1358,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "awwwards-websites",
@@ -1069,7 +1382,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dequelabs-axe-mcp-server-public",
@@ -1097,7 +1410,33 @@
    "install": "",
    "repo": "dequelabs/axe-mcp-server-public",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "axe-core",
+   "name": "axe-core",
+   "url": "https://www.deque.com/axe/",
+   "page": "https://frontatlas.com/items/axe-core/",
+   "what": "画面の読みやすさ・操作しやすさの問題を機械で見つける",
+   "note": "色の差・ラベルの欠け・操作順などの問題を一覧にする。多くの点検ツールの中身でもある。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MPL-2.0",
+   "install": "npm i axe-core",
+   "repo": "dequelabs/axe-core",
+   "npm": "axe-core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "icjia-axecap-mcp",
@@ -1123,7 +1462,7 @@
    "install": "claude mcp add axecap -s user -- npx -y @icjia/axecap",
    "repo": "ICJIA/axecap-mcp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "babylon-js",
@@ -1146,7 +1485,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "baguettebox-js",
@@ -1174,7 +1513,7 @@
    "install": "npm i baguettebox.js",
    "repo": "feimosi/baguetteBox.js",
    "npm": "baguettebox.js",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "banner-library",
@@ -1199,7 +1538,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "bannnner-com",
@@ -1224,7 +1563,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "barba-js",
@@ -1249,7 +1588,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "beerslider",
@@ -1277,7 +1616,7 @@
    "install": "npm i beerslider",
    "repo": "pehaa/beerslider",
    "npm": "beerslider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "behance",
@@ -1304,7 +1643,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "bento-grids",
@@ -1327,7 +1666,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "best-website-gallery",
@@ -1354,7 +1693,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "blobmaker",
@@ -1377,7 +1716,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "blocks-so",
@@ -1407,7 +1746,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "blueprint",
+   "name": "Blueprint",
+   "url": "https://blueprintjs.com/",
+   "page": "https://frontatlas.com/items/blueprint/",
+   "what": "データの多い画面向けの React 部品集",
+   "note": "データを多く載せる画面向けの React 部品集。表・日付・選択など詰めた画面で使いやすい部品がある。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm install @blueprintjs/core",
+   "repo": "palantir/blueprint",
+   "npm": "@blueprintjs/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "blurhash",
@@ -1434,7 +1802,7 @@
    "install": "npm i blurhash",
    "repo": "woltapp/blurhash",
    "npm": "blurhash",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "bolt",
@@ -1457,7 +1825,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "boring-avatars",
@@ -1482,7 +1850,7 @@
    "install": "npm i boring-avatars",
    "repo": "boringdesigners/boring-avatars",
    "npm": "boring-avatars",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "brad-frost",
@@ -1506,7 +1874,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "bramus",
@@ -1530,7 +1898,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "brik-gallery",
@@ -1555,7 +1923,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "browser-image-compression",
@@ -1582,7 +1950,7 @@
    "install": "npm i browser-image-compression",
    "repo": "Donaldcwl/browser-image-compression",
    "npm": "browser-image-compression",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "browsing-mode",
@@ -1606,7 +1974,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "brutalist-websites",
@@ -1629,7 +1997,38 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "buefy",
+   "name": "Buefy",
+   "url": "https://buefy.org",
+   "page": "https://frontatlas.com/items/buefy/",
+   "what": "Bulma の見た目で使える Vue の部品集",
+   "note": "軽い見た目で、素の CSS に近い。Bulma に慣れた人が Vue で使う前提。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue",
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i buefy",
+   "repo": "buefy/buefy",
+   "npm": "buefy",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "openai-plugins-build-web-apps",
@@ -1664,7 +2063,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "openai-plugins-build-web-data-visualization",
@@ -1697,7 +2096,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "button-sounds",
@@ -1724,7 +2123,7 @@
    "install": "npm install button-sounds",
    "repo": "joshwcomeau/button-sounds",
    "npm": "button-sounds",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "caesium",
@@ -1749,7 +2148,7 @@
    "install": "",
    "repo": "Lymphatus/caesium-image-compressor",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "carbon",
@@ -1774,7 +2173,37 @@
    "install": "",
    "repo": "carbon-app/carbon",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "carbon-design-system-carbon",
+   "name": "Carbon Design System",
+   "url": "https://www.carbondesignsystem.com",
+   "page": "https://frontatlas.com/items/carbon-design-system-carbon/",
+   "what": "部品・色・文字の決まりまで揃った、IBM の公式デザインシステム",
+   "note": "業務向けの堅い画面に向く。部品のほか、色や間隔の決まりが文書で読める。別掲の carbon（コードの画像）とは別物。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i @carbon/react",
+   "repo": "carbon-design-system/carbon",
+   "npm": "@carbon/react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cargo-in-use",
@@ -1797,7 +2226,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "chakra-ui",
@@ -1824,7 +2253,7 @@
    "install": "claude mcp add chakra-ui -- npx -y @chakra-ui/react-mcp",
    "repo": "",
    "npm": "@chakra-ui/react",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "chanhdai-components",
@@ -1852,7 +2281,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "chromedevtools-chrome-devtools-mcp",
@@ -1895,7 +2324,7 @@
    "install": "",
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "npm": "chrome-devtools-mcp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "chrome-for-developers-blog",
@@ -1919,7 +2348,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "claude-design",
@@ -1944,7 +2373,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cms-design",
@@ -1969,7 +2398,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cocoen",
@@ -1998,7 +2427,7 @@
    "install": "npm i cocoen",
    "repo": "koenoe/cocoen",
    "npm": "cocoen",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "codepen",
@@ -2026,7 +2455,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "wjb127-codex-image",
@@ -2052,7 +2481,7 @@
    "install": "",
    "repo": "wjb127/codex-image",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "codrops",
@@ -2079,7 +2508,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "collect-ui",
@@ -2102,7 +2531,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "color-hunt",
@@ -2125,7 +2554,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "color-thief",
@@ -2150,7 +2579,7 @@
    "install": "npm i colorthief",
    "repo": "lokesh/color-thief",
    "npm": "colorthief",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "compressorjs",
@@ -2177,7 +2606,7 @@
    "install": "npm i compressorjs",
    "repo": "fengyuanchen/compressorjs",
    "npm": "compressorjs",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "coolors",
@@ -2200,7 +2629,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cosmos",
@@ -2225,7 +2654,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "coss-ui",
@@ -2254,7 +2683,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cropperjs",
@@ -2279,7 +2708,7 @@
    "install": "npm i cropperjs",
    "repo": "fengyuanchen/cropperjs",
    "npm": "cropperjs",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "croppie",
@@ -2304,7 +2733,7 @@
    "install": "npm i croppie",
    "repo": "Foliotek/Croppie",
    "npm": "croppie",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-design-awards",
@@ -2329,7 +2758,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-gradient",
@@ -2352,7 +2781,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-light",
@@ -2377,7 +2806,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-mania",
@@ -2400,7 +2829,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-nectar",
@@ -2427,7 +2856,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-weekly",
@@ -2451,7 +2880,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-doodle",
@@ -2474,7 +2903,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-tip",
@@ -2500,7 +2929,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "css-tricks",
@@ -2524,7 +2953,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cubic-bezier-com",
@@ -2548,7 +2977,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cult-ui",
@@ -2576,7 +3005,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "curated-design",
@@ -2599,7 +3028,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "cursorup",
@@ -2622,7 +3051,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "daisyui",
@@ -2650,7 +3079,7 @@
    "install": "claude mcp add daisyui-blueprint ...",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dark-design",
@@ -2673,7 +3102,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dark-mode-design",
@@ -2696,7 +3125,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dembrandt-dembrandt-skills",
@@ -2734,7 +3163,7 @@
    "install": "npx skills add dembrandt/dembrandt-skills --all",
    "repo": "dembrandt/dembrandt-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dense-discovery",
@@ -2758,7 +3187,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "design-spells",
@@ -2784,7 +3213,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "designer-news",
@@ -2807,7 +3236,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "designmunk",
@@ -2830,7 +3259,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dicebear",
@@ -2855,7 +3284,7 @@
    "install": "npm i @dicebear/core",
    "repo": "dicebear/dicebear",
    "npm": "@dicebear/core",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "patchorbit-domscribe",
@@ -2896,7 +3325,7 @@
    "install": "npx domscribe init",
    "repo": "patchorbit/domscribe",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pmndrs-drei",
@@ -2920,7 +3349,7 @@
    "install": "npm install @react-three/drei",
    "repo": "pmndrs/drei",
    "npm": "@react-three/drei",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dribbble",
@@ -2945,7 +3374,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dribbble-popular",
@@ -2969,7 +3398,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "drift-zoom",
@@ -2997,7 +3426,7 @@
    "install": "npm i drift-zoom",
    "repo": "strawdynamics/drift",
    "npm": "drift-zoom",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "dssim",
@@ -3022,7 +3451,7 @@
    "install": "",
    "repo": "kornelski/dssim",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "easings-net",
@@ -3046,7 +3475,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "easyzoom",
@@ -3074,7 +3503,7 @@
    "install": "npm i easyzoom",
    "repo": "i-like-robots/EasyZoom",
    "npm": "easyzoom",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ecomm-design",
@@ -3097,7 +3526,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "eldora-ui",
@@ -3125,7 +3554,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "element-plus",
+   "name": "Element Plus",
+   "url": "https://element-plus.org",
+   "page": "https://frontatlas.com/items/element-plus/",
+   "what": "Vue 3 の部品集",
+   "note": "中国発で広く使われる Vue 3 向けの部品集。表・フォーム・日付など業務画面に要る物が揃う。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install element-plus",
+   "repo": "element-plus/element-plus",
+   "npm": "element-plus",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "embla-carousel",
@@ -3157,7 +3615,7 @@
    "install": "npm i embla-carousel",
    "repo": "davidjerleke/embla-carousel",
    "npm": "embla-carousel",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "entertainment-web-site",
@@ -3182,7 +3640,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "evergreen",
+   "name": "Evergreen",
+   "url": "https://evergreen.segment.com",
+   "page": "https://frontatlas.com/items/evergreen/",
+   "what": "Segment 製の React 部品集",
+   "note": "Segment が自社の画面のために作った React の部品集。見た目は控えめで、表・ボタン・入力などの基本がそろう。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i evergreen-ui",
+   "repo": "segmentio/evergreen",
+   "npm": "evergreen-ui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "every-layout",
@@ -3210,7 +3697,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "eyecandy",
@@ -3234,7 +3721,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fancy-border-radius",
@@ -3259,7 +3746,7 @@
    "install": "",
    "repo": "9elements/fancy-border-radius",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fancy-components",
@@ -3287,7 +3774,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fast-average-color",
@@ -3312,7 +3799,7 @@
    "install": "npm i fast-average-color",
    "repo": "fast-average-color/fast-average-color",
    "npm": "fast-average-color",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "featherlight",
@@ -3340,7 +3827,7 @@
    "install": "npm i featherlight",
    "repo": "noelboss/featherlight",
    "npm": "featherlight",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fffuel",
@@ -3363,7 +3850,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "figma-mcp",
@@ -3402,7 +3889,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "filerobot-image-editor",
@@ -3427,7 +3914,7 @@
    "install": "npm i filerobot-image-editor",
    "repo": "scaleflex/filerobot-image-editor",
    "npm": "filerobot-image-editor",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mozilla-firefox-mcp",
@@ -3461,7 +3948,7 @@
    "install": "",
    "repo": "mozilla/firefox-mcp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "flowbite",
@@ -3493,7 +3980,64 @@
    "install": "npx flowbite-mcp",
    "repo": "",
    "npm": "flowbite",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "fluentui",
+   "name": "Fluent UI",
+   "url": "https://react.fluentui.dev",
+   "page": "https://frontatlas.com/items/fluentui/",
+   "what": "Microsoft の UI 部品集",
+   "note": "Microsoft のデザインシステムを React とウェブ部品で出した大型の部品集。アクセシビリティの作り込みが厚く、業務アプリ向けの落ち着いた見た目になる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "web-components"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @fluentui/react-components",
+   "repo": "microsoft/fluentui",
+   "npm": "@fluentui/react-components",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "font-awesome",
+   "name": "Font Awesome",
+   "url": "https://fontawesome.com",
+   "page": "https://frontatlas.com/items/font-awesome/",
+   "what": "定番のアイコン集",
+   "note": "数千個のアイコンを SVG・フォント・CSS で使える定番。無料版と有料版があり、無料版は出典の表示が条件になる。",
+   "kind": [
+    "font",
+    "asset"
+   ],
+   "use": [
+    "font",
+    "asset"
+   ],
+   "tech": [],
+   "price": [
+    "freemium"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "CC-BY-4.0",
+   "install": "npm install @fortawesome/fontawesome-free",
+   "repo": "FortAwesome/Font-Awesome",
+   "npm": "@fortawesome/fontawesome-free",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fontesk",
@@ -3516,7 +4060,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fontpair",
@@ -3539,7 +4083,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fontplus",
@@ -3562,7 +4106,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fonts-in-use",
@@ -3587,7 +4131,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fontshare",
@@ -3610,7 +4154,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fontsource",
@@ -3633,7 +4177,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "footer-design",
@@ -3658,7 +4202,93 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "form-create",
+   "name": "form-create",
+   "url": "https://www.form-create.com/",
+   "page": "https://frontatlas.com/items/form-create/",
+   "what": "JSON からフォームを組み立てる部品",
+   "note": "フォームの項目を JSON で書くと、その通りの入力画面ができる Vue の部品。管理画面のように項目が多く変わりやすい入力に向く。ドキュメントは中国語が中心。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @form-create/element-ui",
+   "repo": "xaboy/form-create",
+   "npm": "@form-create/element-ui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "formik",
+   "name": "Formik",
+   "url": "https://formik.org",
+   "page": "https://frontatlas.com/items/formik/",
+   "what": "React のフォーム管理",
+   "note": "React のフォームを長く支えてきた定番。入力値と検査と送信の流れをまとめて引き受ける。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm install formik",
+   "repo": "jaredpalmer/formik",
+   "npm": "formik",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "formily",
+   "name": "Formily",
+   "url": "https://formilyjs.org/",
+   "page": "https://frontatlas.com/items/formily/",
+   "what": "大きいフォームの作り方の仕組み",
+   "note": "項目が多く、条件で表示が変わるフォームを定義から組み立てる仕組み。画面部品は Ant Design などとつなぐ。最終の更新は2025年6月。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @formily/core @formily/react",
+   "repo": "alibaba/formily",
+   "npm": "@formily/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "glips-figma-context-mcp",
@@ -3684,7 +4314,7 @@
    "install": "",
    "repo": "GLips/Figma-Context-MCP",
    "npm": "figma-developer-mcp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "framer-gallery-sites",
@@ -3708,7 +4338,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "framer-gallery",
@@ -3733,7 +4363,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "framer-ai",
@@ -3756,7 +4386,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "framework7",
+   "name": "Framework7",
+   "url": "http://framework7.io",
+   "page": "https://frontatlas.com/items/framework7/",
+   "what": "スマホアプリ風の画面の部品集",
+   "note": "iOS と Android それぞれの見た目で動く画面部品をそろえた HTML ベースの部品集。ブラウザで動くスマホ向けの画面を、アプリのような操作感で作りたいときに向く。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i framework7",
+   "repo": "framework7io/framework7",
+   "npm": "framework7",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "franken-ui",
@@ -3783,7 +4443,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "freefrontend",
@@ -3810,7 +4470,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "frontend-focus",
@@ -3834,7 +4494,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "frontend-masters-blog",
@@ -3858,7 +4518,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-skills-frontend-design",
@@ -3896,7 +4556,7 @@
    "install": "/plugin install frontend-design@claude-plugins-official",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "github-awesome-copilot-frontend-web-dev",
@@ -3929,7 +4589,7 @@
    "install": "copilot plugin install frontend-web-dev@awesome-copilot",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "fslightbox",
@@ -3959,7 +4619,7 @@
    "install": "npm i fslightbox",
    "repo": "banthagroup/fslightbox",
    "npm": "fslightbox",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "geopattern",
@@ -3984,7 +4644,7 @@
    "install": "npm i geopattern",
    "repo": "btmills/geopattern",
    "npm": "geopattern",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gifsicle",
@@ -4009,7 +4669,7 @@
    "install": "",
    "repo": "kohler/gifsicle",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "glide-js",
@@ -4037,7 +4697,7 @@
    "install": "npm i @glidejs/glide",
    "repo": "glidejs/glide",
    "npm": "@glidejs/glide",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "glightbox",
@@ -4065,7 +4725,7 @@
    "install": "npm i glightbox",
    "repo": "biati-digital/glightbox",
    "npm": "glightbox",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "google-fonts",
@@ -4088,7 +4748,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "google-fonts-knowledge",
@@ -4111,7 +4771,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "google-stitch",
@@ -4134,7 +4794,63 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "google-map-react",
+   "name": "google-map-react",
+   "url": "https://github.com/GoogleMapReact/google-map-react",
+   "page": "https://frontatlas.com/items/google-map-react/",
+   "what": "Google マップに React の部品を置く部品",
+   "note": "Google マップを React に出し、マーカーの場所に好きな部品を置ける。地図の見た目は Google の API キー次第で、利用の料金は Google 側の規約による。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i google-map-react",
+   "repo": "GoogleMapReact/google-map-react",
+   "npm": "google-map-react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "google-webfonts-helper",
+   "name": "google-webfonts-helper",
+   "url": "https://gwfh.mranftl.com",
+   "page": "https://frontatlas.com/items/google-webfonts-helper/",
+   "what": "Google フォントの自前配信の補助",
+   "note": "Google Fonts を自分のサーバーから配るため、書体を選ぶと woff2 などのファイルと CSS を出してくれるサイト。外部の読み込みを減らしたいときに使う。",
+   "kind": [
+    "generator",
+    "font"
+   ],
+   "use": [
+    "font",
+    "parts"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "majodev/google-webfonts-helper",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gradient-page",
@@ -4157,7 +4873,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "grainient",
@@ -4180,7 +4896,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "grommet",
+   "name": "Grommet",
+   "url": "https://grommet.io",
+   "page": "https://frontatlas.com/items/grommet/",
+   "what": "テーマで見た目を丸ごと変えられる、扱いやすさ重視の部品集",
+   "note": "画面幅への追従とアクセシビリティを重視した部品集。テーマの差し替えで雰囲気を変える。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i grommet",
+   "repo": "grommet/grommet",
+   "npm": "grommet",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gsap",
@@ -4205,7 +4951,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gsap-showcase",
@@ -4230,7 +4976,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "show-hn",
@@ -4254,7 +5000,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "haikei",
@@ -4277,7 +5023,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "handsontable",
+   "name": "Handsontable",
+   "url": "https://handsontable.com/docs",
+   "page": "https://frontatlas.com/items/handsontable/",
+   "what": "表計算の見た目の表",
+   "note": "セルを直接編集できる表計算風の表。React・Vue・Angular で使える。商用で使うには有料のライセンスが要る点に注意。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "vue"
+   ],
+   "price": [
+    "freemium"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "独自",
+   "install": "npm install handsontable",
+   "repo": "handsontable/handsontable",
+   "npm": "handsontable",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "happy-hues",
@@ -4300,7 +5076,38 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "headlessui",
+   "name": "Headless UI",
+   "url": "https://headlessui.com",
+   "page": "https://frontatlas.com/items/headlessui/",
+   "what": "見た目なしの操作部品",
+   "note": "開閉・選択・キー操作など動きだけを持つ部品集。見た目は Tailwind などで自由に付ける。アクセシビリティが組み込み済み。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "vue",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install @headlessui/react",
+   "repo": "tailwindlabs/headlessui",
+   "npm": "@headlessui/react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hero-patterns",
@@ -4323,7 +5130,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "heroicons",
@@ -4346,7 +5153,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "heroui",
@@ -4374,7 +5181,7 @@
    "install": "claude mcp add heroui-react -- npx -y @heroui/react-mcp@latest",
    "repo": "",
    "npm": "@heroui/react",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hover-effect",
@@ -4403,7 +5210,7 @@
    "install": "npm i hover-effect",
    "repo": "robin-dela/hover-effect",
    "npm": "hover-effect",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hover-css",
@@ -4428,7 +5235,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hoverstat-es",
@@ -4451,7 +5258,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "html-inspiration",
@@ -4476,7 +5283,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "html-to-image",
@@ -4501,7 +5308,7 @@
    "install": "npm i html-to-image",
    "repo": "bubkoo/html-to-image",
    "npm": "html-to-image",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "html2canvas",
@@ -4526,7 +5333,7 @@
    "install": "npm i html2canvas",
    "repo": "niklasvh/html2canvas",
    "npm": "html2canvas",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "httpster",
@@ -4553,7 +5360,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "huemint",
@@ -4576,7 +5383,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "hyperui",
@@ -4604,7 +5411,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "io3000",
@@ -4629,7 +5436,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "icones",
@@ -4655,7 +5462,7 @@
    "install": "",
    "repo": "antfu-collective/icones",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "iconify",
@@ -4678,7 +5485,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ics-media",
@@ -4702,7 +5509,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "imageflow",
@@ -4727,7 +5534,7 @@
    "install": "",
    "repo": "imazen/imageflow",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "leonxlnx-imagegen-skills",
@@ -4767,7 +5574,7 @@
    "install": "npx skills add https://github.com/Leonxlnx/imagegen-skills --skill \"imagegen-frontend-web\"",
    "repo": "Leonxlnx/imagegen-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "imagemin",
@@ -4792,7 +5599,7 @@
    "install": "npm i imagemin",
    "repo": "imagemin/imagemin",
    "npm": "imagemin",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "imageoptim",
@@ -4817,7 +5624,7 @@
    "install": "",
    "repo": "ImageOptim/ImageOptim",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "imaginary",
@@ -4842,7 +5649,7 @@
    "install": "",
    "repo": "h2non/imaginary",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "img-comparison-slider",
@@ -4872,7 +5679,34 @@
    "install": "npm i img-comparison-slider",
    "repo": "sneas/img-comparison-slider",
    "npm": "img-comparison-slider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "img2threejs",
+   "name": "img2threejs",
+   "url": "https://img2threejs.io",
+   "page": "https://frontatlas.com/items/img2threejs/",
+   "what": "画像から3D の部品を作る AI の道具",
+   "note": "参考画像を見て、コードだけで作る Three.js の3D 物体を出力する道具。動きを付けやすい形で出ることが売り。出来はまだ新しい物なので試して確かめたい。",
+   "kind": [
+    "generator",
+    "github-repo"
+   ],
+   "use": [
+    "generator",
+    "3d"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "",
+   "repo": "img2threejs/img2threejs",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "imgproxy",
@@ -4897,7 +5731,7 @@
    "install": "",
    "repo": "imgproxy/imgproxy",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pbakaus-impeccable",
@@ -4940,7 +5774,7 @@
    "install": "npx impeccable install",
    "repo": "pbakaus/impeccable",
    "npm": "impeccable",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "instantgradient",
@@ -4963,7 +5797,39 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "ionic-framework",
+   "name": "Ionic Framework",
+   "url": "https://ionicframework.com",
+   "page": "https://frontatlas.com/items/ionic-framework/",
+   "what": "スマホ向けの Web 部品集",
+   "note": "iOS と Android の見た目に合わせた部品を、Web Components として配る。React・Vue・Angular のどれでも使え、モバイル向けの画面を作る入口になる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "web-components",
+    "react",
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install @ionic/core",
+   "repo": "ionic-team/ionic-framework",
+   "npm": "@ionic/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ipx",
@@ -4988,7 +5854,7 @@
    "install": "npm i ipx",
    "repo": "unjs/ipx",
    "npm": "ipx",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "jarallax",
@@ -5017,7 +5883,7 @@
    "install": "npm i jarallax",
    "repo": "nk-o/jarallax",
    "npm": "jarallax",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "javascript-weekly",
@@ -5041,7 +5907,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "jimp",
@@ -5068,7 +5934,7 @@
    "install": "npm i jimp",
    "repo": "jimp-dev/jimp",
    "npm": "jimp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "josh-comeau",
@@ -5092,7 +5958,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "jpegoptim",
@@ -5117,7 +5983,7 @@
    "install": "",
    "repo": "tjko/jpegoptim",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "justified-gallery",
@@ -5145,7 +6011,7 @@
    "install": "npm i justified-gallery",
    "repo": "miromannino/Justified-Gallery",
    "npm": "justified-gallery",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "katagami",
@@ -5171,7 +6037,36 @@
    "install": "",
    "repo": "Kevin-Liu-01/Katagami",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "kbar",
+   "name": "kbar",
+   "url": "https://kbar.vercel.app",
+   "page": "https://frontatlas.com/items/kbar/",
+   "what": "Cmd+K のコマンド入力欄の React 部品",
+   "note": "Cmd+K（Ctrl+K）で開き、ページ移動や操作を文字で呼び出せる入力欄の部品。動きと並べ替え、入れ子の選択肢まで付いている。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i kbar",
+   "repo": "timc1/kbar",
+   "npm": "kbar",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "keen-slider",
@@ -5202,7 +6097,7 @@
    "install": "npm i keen-slider",
    "repo": "rcbyr/keen-slider",
    "npm": "keen-slider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "kevin-powell",
@@ -5228,7 +6123,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "kibo-ui",
@@ -5257,7 +6152,7 @@
    "install": "npx kibo-ui add",
    "repo": "",
    "npm": "kibo-ui",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "kokonut-ui",
@@ -5286,7 +6181,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "land-book",
@@ -5313,7 +6208,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "landing-gallery",
@@ -5338,7 +6233,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "landingfolio",
@@ -5363,7 +6258,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "landings",
@@ -5386,7 +6281,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lapa-ninja",
@@ -5411,7 +6306,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "launch-ui",
@@ -5441,7 +6336,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "layers",
@@ -5464,7 +6359,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lazysizes",
@@ -5492,7 +6387,7 @@
    "install": "npm i lazysizes",
    "repo": "aFarkas/lazysizes",
    "npm": "lazysizes",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lea-verou",
@@ -5516,7 +6411,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lemomo-ai-lemo-opuscar",
@@ -5542,7 +6437,7 @@
    "install": "",
    "repo": "lemomo-ai/lemo-opuscar",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lenis",
@@ -5567,7 +6462,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "libjxl",
@@ -5592,7 +6487,7 @@
    "install": "",
    "repo": "libjxl/libjxl",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "libvips",
@@ -5617,7 +6512,7 @@
    "install": "",
    "repo": "libvips/libvips",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "libwebp",
@@ -5642,7 +6537,7 @@
    "install": "",
    "repo": "webmproject/libwebp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lightbox2",
@@ -5670,7 +6565,7 @@
    "install": "npm i lightbox2",
    "repo": "lokesh/lightbox2",
    "npm": "lightbox2",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lightense-images",
@@ -5698,7 +6593,7 @@
    "install": "npm i lightense-images",
    "repo": "sparanoid/lightense-images",
    "npm": "lightense-images",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lightgallery",
@@ -5728,7 +6623,7 @@
    "install": "npm i lightgallery",
    "repo": "sachinchoolur/lightGallery",
    "npm": "lightgallery",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "googlechrome-lighthouse",
@@ -5754,7 +6649,7 @@
    "install": "npm install -g lighthouse",
    "repo": "GoogleChrome/lighthouse",
    "npm": "lighthouse",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lightslider",
@@ -5782,7 +6677,7 @@
    "install": "npm i lightslider",
    "repo": "sachinchoolur/lightslider",
    "npm": "lightslider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lorem-picsum",
@@ -5807,7 +6702,7 @@
    "install": "",
    "repo": "DMarby/picsum-photos",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "airbnb-lottie-web",
@@ -5833,7 +6728,7 @@
    "install": "npm install lottie-web",
    "repo": "airbnb/lottie-web",
    "npm": "lottie-web",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lottiefiles",
@@ -5860,7 +6755,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lovable",
@@ -5883,7 +6778,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lozad-js",
@@ -5911,7 +6806,7 @@
    "install": "npm i lozad",
    "repo": "ApoorvSaxena/lozad.js",
    "npm": "lozad",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lp-advance",
@@ -5936,7 +6831,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lpo-links",
@@ -5961,7 +6856,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lp-archive",
@@ -5986,7 +6881,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lucide",
@@ -6009,7 +6904,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "macy-js",
@@ -6037,7 +6932,7 @@
    "install": "npm i macy",
    "repo": "bigbite/macy.js",
    "npm": "macy",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "made-in-webflow",
@@ -6062,7 +6957,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "magic-ui",
@@ -6095,7 +6990,7 @@
    "install": "pnpm dlx @magicuidesign/cli@latest install <client>",
    "repo": "",
    "npm": "@magicuidesign/cli",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "magicuidesign-mcp",
@@ -6121,7 +7016,7 @@
    "install": "npx @magicuidesign/cli@latest install <client>",
    "repo": "magicuidesign/mcp",
    "npm": "@magicuidesign/mcp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "magicpattern",
@@ -6144,7 +7039,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "magnific-popup",
@@ -6172,7 +7067,7 @@
    "install": "npm i magnific-popup",
    "repo": "dimsemenov/Magnific-Popup",
    "npm": "magnific-popup",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mantine",
@@ -6200,7 +7095,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "maxime-heckel",
@@ -6225,7 +7120,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mazanoke",
@@ -6250,7 +7145,7 @@
    "install": "",
    "repo": "civilblur/mazanoke",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "modelcontextprotocol-ext-apps",
@@ -6276,7 +7171,7 @@
    "install": "",
    "repo": "modelcontextprotocol/ext-apps",
    "npm": "@modelcontextprotocol/ext-apps",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mdn-design-interactive",
@@ -6300,7 +7195,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "medium-zoom",
@@ -6328,7 +7223,7 @@
    "install": "npm i medium-zoom",
    "repo": "francoischalifour/medium-zoom",
    "npm": "medium-zoom",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "meraki-ui",
@@ -6355,7 +7250,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mesh",
@@ -6378,7 +7273,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "minimal-gallery",
@@ -6407,7 +7302,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mobbin",
@@ -6436,7 +7331,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "googlechrome-modern-web-guidance",
@@ -6481,7 +7376,7 @@
    "install": "npx modern-web-guidance@latest install",
    "repo": "GoogleChrome/modern-web-guidance",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "modulesss",
@@ -6506,7 +7401,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "morisawa-fonts",
@@ -6529,7 +7424,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "motion-primitives",
@@ -6558,7 +7453,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "motion",
@@ -6583,7 +7478,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "motionographer",
@@ -6607,7 +7502,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "motionsites",
@@ -6635,7 +7530,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mshr",
@@ -6658,7 +7553,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "mui-x",
+   "name": "MUI X",
+   "url": "https://mui.com/x/",
+   "page": "https://frontatlas.com/items/mui-x/",
+   "what": "MUI の表・日付・グラフの上位部品",
+   "note": "MUI の上に作られた、表（Data Grid）・日付と時刻の選択・グラフ・ツリーなどの上位部品。基本の機能は無料で、高度な機能は有料の版になる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "freemium"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @mui/x-data-grid",
+   "repo": "mui/mui-x",
+   "npm": "@mui/x-data-grid",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mui",
@@ -6685,7 +7609,7 @@
    "install": "claude mcp add mui-mcp -- npx -y @mui/mcp@latest",
    "repo": "",
    "npm": "@mui/material",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "muuuuu-org",
@@ -6710,7 +7634,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "muzli",
@@ -6735,7 +7659,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "mycolor-space",
@@ -6758,7 +7682,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "naive-ui",
+   "name": "Naive UI",
+   "url": "https://www.naiveui.com",
+   "page": "https://frontatlas.com/items/naive-ui/",
+   "what": "Vue 3 向けの大型部品集",
+   "note": "Vue 3 と TypeScript で作られた部品集で、色や形のテーマを細かく差し替えられる。部品の種類が多く、管理画面から一般のサイトまで使える。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i naive-ui",
+   "repo": "tusen-ai/naive-ui",
+   "npm": "naive-ui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gemini-cli-extensions-nanobanana",
@@ -6790,7 +7743,7 @@
    "install": "gemini extensions install https://github.com/gemini-cli-extensions/nanobanana",
    "repo": "gemini-cli-extensions/nanobanana",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "navbar-gallery",
@@ -6813,7 +7766,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "neobrutalism-dev",
@@ -6841,7 +7794,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nicelydone",
@@ -6865,7 +7818,35 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "normalize-css",
+   "name": "normalize.css",
+   "url": "http://necolas.github.io/normalize.css/",
+   "page": "https://frontatlas.com/items/normalize-css/",
+   "what": "ブラウザ差を揃える CSS",
+   "note": "リセットのように全部消さず、ブラウザの違いだけをそっと揃える小さな CSS。読み込むだけで効く。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install normalize.css",
+   "repo": "necolas/normalize.css",
+   "npm": "normalize.css",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "noto-fonts",
@@ -6888,7 +7869,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "novel",
+   "name": "Novel",
+   "url": "https://novel.sh",
+   "page": "https://frontatlas.com/items/novel/",
+   "what": "Notion 風の文章エディタ",
+   "note": "Notion のような書き心地のエディタを React に入れる部品。AI が続きを提案する機能が付く。最終の更新が2025年1月で、動きは落ち着いている。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i novel",
+   "repo": "steven-tey/novel",
+   "npm": "novel",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nudeps",
@@ -6916,7 +7926,67 @@
    "install": "",
    "repo": "nudeps/nudeps",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "number-flow",
+   "name": "NumberFlow",
+   "url": "https://number-flow.barvian.me",
+   "page": "https://frontatlas.com/items/number-flow/",
+   "what": "数字が滑らかに変わる表示部品",
+   "note": "数字が変わるとき、桁ごとにくるっと動いて切り替わる表示の部品。React・Vue・Svelte で使える。料金表やダッシュボードの数字に動きを足したいときに向く。",
+   "kind": [
+    "library",
+    "motion"
+   ],
+   "use": [
+    "motion",
+    "library"
+   ],
+   "tech": [
+    "react",
+    "vue",
+    "svelte"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @number-flow/react",
+   "repo": "barvian/number-flow",
+   "npm": "@number-flow/react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "nutui",
+   "name": "NutUI",
+   "url": "https://nutui.jd.com",
+   "page": "https://frontatlas.com/items/nutui/",
+   "what": "スマホ向けの Vue 部品集（京東）",
+   "note": "京東（JD）が作るスマホ向けの Vue 部品集。ボタンや一覧、フォームなどが揃い、ミニプログラムにも対応する。解説は中国語が中心。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @nutui/nutui",
+   "repo": "jd-opensource/nutui",
+   "npm": "@nutui/nutui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nuxt-image",
@@ -6943,7 +8013,7 @@
    "install": "npm i @nuxt/image",
    "repo": "nuxt/image",
    "npm": "@nuxt/image",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nuxt-ui",
@@ -6972,7 +8042,7 @@
    "install": "claude mcp add --transport http nuxt-ui https://ui.nuxt.com/mcp",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "odiff",
@@ -6997,7 +8067,7 @@
    "install": "npm i odiff-bin",
    "repo": "dmtrKovalenko/odiff",
    "npm": "odiff-bin",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ogimage-gallery",
@@ -7020,7 +8090,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "oframe-ogl",
@@ -7044,7 +8114,7 @@
    "install": "npm i ogl",
    "repo": "oframe/ogl",
    "npm": "ogl",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "oklch-com",
@@ -7067,7 +8137,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "one-page-love",
@@ -7094,7 +8164,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "onlook-dev-onlook",
@@ -7120,7 +8190,40 @@
    "install": "",
    "repo": "onlook-dev/onlook",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "onsenui",
+   "name": "Onsen UI",
+   "url": "https://onsen.io/",
+   "page": "https://frontatlas.com/items/onsenui/",
+   "what": "スマホアプリのような画面を HTML の部品で作る",
+   "note": "画面の切り替えやタブなど、スマホ風の動きが揃う。React と Vue 向けの包みもある。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "react",
+    "vue",
+    "web-components"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "npm i onsenui",
+   "repo": "OnsenUI/OnsenUI",
+   "npm": "onsenui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "open-peeps",
@@ -7143,7 +8246,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "open-props",
@@ -7170,7 +8273,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "openseadragon",
@@ -7198,7 +8301,35 @@
    "install": "npm i openseadragon",
    "repo": "openseadragon/openseadragon",
    "npm": "openseadragon",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "openui",
+   "name": "OpenUI",
+   "url": "https://www.openui.com",
+   "page": "https://frontatlas.com/items/openui/",
+   "what": "AI が画面を作る仕組みの規格",
+   "note": "AI が文章ではなく部品を使った画面で答えるための、公開された規格と実装。チャットの中にグラフやフォームを出したいときの参考になる。",
+   "kind": [
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "thesysdev/openui",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "oxipng",
@@ -7223,7 +8354,7 @@
    "install": "",
    "repo": "oxipng/oxipng",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "p5-js",
@@ -7246,7 +8377,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pafolios",
@@ -7269,7 +8400,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "page-flows",
@@ -7293,7 +8424,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pageinspo",
@@ -7316,7 +8447,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "paletton",
@@ -7339,7 +8470,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "panzoom",
@@ -7367,7 +8498,7 @@
    "install": "npm i @panzoom/panzoom",
    "repo": "timmywil/panzoom",
    "npm": "@panzoom/panzoom",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "paper-design",
@@ -7394,7 +8525,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "park-ui",
@@ -7425,7 +8556,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "parts",
@@ -7450,7 +8581,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "penpot-penpot-mcp",
@@ -7476,7 +8607,7 @@
    "install": "",
    "repo": "penpot/penpot-mcp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pexels",
@@ -7499,7 +8630,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "phosphor-icons",
@@ -7522,7 +8653,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "photon",
@@ -7549,7 +8680,7 @@
    "install": "npm i @silvia-odwyer/photon",
    "repo": "silvia-odwyer/photon",
    "npm": "@silvia-odwyer/photon",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "photoshopvip",
@@ -7573,7 +8704,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "photoswipe",
@@ -7601,7 +8732,7 @@
    "install": "npm i photoswipe",
    "repo": "dimsemenov/PhotoSwipe",
    "npm": "photoswipe",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "piccalilli",
@@ -7629,7 +8760,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pico-css",
@@ -7656,7 +8787,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pinterest",
@@ -7680,7 +8811,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pinterest-jp",
@@ -7703,7 +8834,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pixabay",
@@ -7726,7 +8857,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pixelmatch",
@@ -7751,7 +8882,37 @@
    "install": "npm i pixelmatch",
    "repo": "mapbox/pixelmatch",
    "npm": "pixelmatch",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "plate",
+   "name": "Plate",
+   "url": "https://platejs.org",
+   "page": "https://frontatlas.com/items/plate/",
+   "what": "shadcn 風の文章エディタ",
+   "note": "shadcn/ui の見た目で組めるリッチテキストエディタ。AI による文章補助の部品も付く。editor 部分は必要な機能だけ選んで足せる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "shadcn"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i platejs",
+   "repo": "udecode/plate",
+   "npm": "platejs",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-claude-plugins-playground",
@@ -7782,7 +8943,7 @@
    "install": "/plugin install playground@claude-plugins-official",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "microsoft-playwright-mcp",
@@ -7816,7 +8977,7 @@
    "install": "claude mcp add playwright npx @playwright/mcp@latest",
    "repo": "microsoft/playwright-mcp",
    "npm": "@playwright/mcp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "poetic-css",
@@ -7844,7 +9005,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "poly-haven",
@@ -7867,7 +9028,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "polypane",
@@ -7892,7 +9053,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pmndrs-postprocessing",
@@ -7916,7 +9077,7 @@
    "install": "npm install three postprocessing",
    "repo": "pmndrs/postprocessing",
    "npm": "postprocessing",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "preline-ui",
@@ -7945,7 +9106,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pricing-pages",
@@ -7968,7 +9129,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "primereact",
+   "name": "PrimeReact",
+   "url": "https://primereact.dev/",
+   "page": "https://frontatlas.com/items/primereact/",
+   "what": "表・フォーム・グラフまで揃う、部品数の多い集まり",
+   "note": "部品の数が多く、見た目のテーマも複数ある。業務画面を1つの集まりで組みたい時に。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i primereact",
+   "repo": "primefaces/primereact",
+   "npm": "primereact",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "primitive",
@@ -7993,7 +9184,7 @@
    "install": "",
    "repo": "fogleman/primitive",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "product-hunt",
@@ -8018,7 +9209,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pttrns",
@@ -8041,7 +9232,35 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "puck",
+   "name": "Puck",
+   "url": "https://puckeditor.com",
+   "page": "https://frontatlas.com/items/puck/",
+   "what": "React の画面を編集する部品",
+   "note": "自分の React の部品を使って、ドラッグでページを組み立てる編集画面を作れる部品。ノーコードの編集機能を自社のサイトに足したいときの参考になる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @puckeditor/core",
+   "repo": "puckeditor/puck",
+   "npm": "@puckeditor/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "qiita-css-button-collection",
@@ -8068,7 +9287,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "qiita-css",
@@ -8092,7 +9311,37 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "quasar",
+   "name": "Quasar",
+   "url": "https://quasar.dev",
+   "page": "https://frontatlas.com/items/quasar/",
+   "what": "Vue の部品集と画面の枠組み",
+   "note": "Vue 向けの部品集。同じコードを Web・モバイル・デスクトップへ出せる点が特徴。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm init quasar",
+   "repo": "quasarframework/quasar",
+   "npm": "quasar",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shinyobjectz-raea",
@@ -8116,7 +9365,34 @@
    "install": "",
    "repo": "shinyobjectz/raea",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "rapier",
+   "name": "Rapier",
+   "url": "https://rapier.rs",
+   "page": "https://frontatlas.com/items/rapier/",
+   "what": "3D・2D の物理エンジン",
+   "note": "重力や衝突など、物の動きを計算する物理エンジン。Rust 製で、Web では WebAssembly で動く。three.js や react-three-fiber の画面に、落ちる・跳ねる動きを足すときに使う。",
+   "kind": [
+    "library",
+    "3d"
+   ],
+   "use": [
+    "3d",
+    "library"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i @dimforge/rapier3d-compat",
+   "repo": "dimforge/rapier",
+   "npm": "@dimforge/rapier3d-compat",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-alice-carousel",
@@ -8144,7 +9420,7 @@
    "install": "npm i react-alice-carousel",
    "repo": "maxmarinich/react-alice-carousel",
    "npm": "react-alice-carousel",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-awesome-slider",
@@ -8172,7 +9448,7 @@
    "install": "npm i @rcaferati/react-awesome-slider",
    "repo": "rcaferati/react-awesome-slider",
    "npm": "@rcaferati/react-awesome-slider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-bits",
@@ -8204,7 +9480,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-bootstrap",
+   "name": "React Bootstrap",
+   "url": "https://react-bootstrap.github.io/",
+   "page": "https://frontatlas.com/items/react-bootstrap/",
+   "what": "Bootstrap の React 版",
+   "note": "Bootstrap の部品を React の書き方で使えるようにした物。Bootstrap の見た目に慣れた人がそのまま乗り換えられる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install react-bootstrap bootstrap",
+   "repo": "react-bootstrap/react-bootstrap",
+   "npm": "react-bootstrap",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-compare-slider",
@@ -8232,7 +9537,150 @@
    "install": "npm i react-compare-slider",
    "repo": "nerdyman/react-compare-slider",
    "npm": "react-compare-slider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-content-loader",
+   "name": "React Content Loader",
+   "url": "https://skeletonreact.com",
+   "page": "https://frontatlas.com/items/react-content-loader/",
+   "what": "読み込み中の骨組み表示",
+   "note": "読み込み中に、文字や画像の形をした灰色の仮表示（スケルトン）を出す SVG の部品。サイト上で形を描くと、そのコードが得られる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-content-loader",
+   "repo": "danilowoz/react-content-loader",
+   "npm": "react-content-loader",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-cosmos",
+   "name": "React Cosmos",
+   "url": "https://reactcosmos.org",
+   "page": "https://frontatlas.com/items/react-cosmos/",
+   "what": "部品を状態ごとに切り出して表示する作業場",
+   "note": "状態の違う部品を1つずつ並べて確かめる。設定が少なく、Storybook の軽い代わりになる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-cosmos",
+   "repo": "react-cosmos/react-cosmos",
+   "npm": "react-cosmos",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-data-grid",
+   "name": "React Data Grid",
+   "url": "https://comcast.github.io/react-data-grid/",
+   "page": "https://frontatlas.com/items/react-data-grid/",
+   "what": "表計算ふうの表を置く React 部品",
+   "note": "行や列が多くても軽く動く、スプレッドシートふうの表の部品。セルの編集・並べ替え・列の固定などが付く。業務画面の表を作るときの候補。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-data-grid",
+   "repo": "Comcast/react-data-grid",
+   "npm": "react-data-grid",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-day-picker",
+   "name": "React DayPicker",
+   "url": "https://daypicker.dev",
+   "page": "https://frontatlas.com/items/react-day-picker/",
+   "what": "日付を選ぶカレンダー部品",
+   "note": "日付・期間を選ぶカレンダーの部品。見た目の差し替えがしやすく、shadcn/ui のカレンダーの中身にもなっている。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-day-picker",
+   "repo": "gpbl/react-day-picker",
+   "npm": "react-day-picker",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-dnd",
+   "name": "React DnD",
+   "url": "http://react-dnd.github.io/react-dnd",
+   "page": "https://frontatlas.com/items/react-dnd/",
+   "what": "React のドラッグ＆ドロップ部品",
+   "note": "見た目を持たず、ドラッグの挙動だけを組み立てる React 用の土台。自由度が高い分、見た目は自分で作る。単純な並べ替えなら別の軽い物でも足りる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-dnd react-dnd-html5-backend",
+   "repo": "react-dnd/react-dnd",
+   "npm": "react-dnd",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-fast-marquee",
@@ -8261,7 +9709,122 @@
    "install": "npm i react-fast-marquee",
    "repo": "justin-chu/react-fast-marquee",
    "npm": "react-fast-marquee",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-final-form",
+   "name": "React Final Form",
+   "url": "https://final-form.org/react",
+   "page": "https://frontatlas.com/items/react-final-form/",
+   "what": "フォームの入力と検証をまとめる React 部品",
+   "note": "フォームの値と検証を管理する部品で、変わった欄だけが再描画される。画面に何かを足す物ではなく、入力画面の作りを決める側。react-hook-form と並べて選ぶ。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i final-form react-final-form",
+   "repo": "final-form/react-final-form",
+   "npm": "react-final-form",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-grid-layout",
+   "name": "React Grid Layout",
+   "url": "https://react-grid-layout.github.io/react-grid-layout/examples/00-showcase.html",
+   "page": "https://frontatlas.com/items/react-grid-layout/",
+   "what": "ドラッグで動く格子の配置",
+   "note": "枠をドラッグで動かし、大きさも変えられる格子の配置。画面幅ごとの配置も持てる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install react-grid-layout",
+   "repo": "react-grid-layout/react-grid-layout",
+   "npm": "react-grid-layout",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-hook-form",
+   "name": "React Hook Form",
+   "url": "https://react-hook-form.com",
+   "page": "https://frontatlas.com/items/react-hook-form/",
+   "what": "React のフォーム管理",
+   "note": "入力欄ごとに再描画を起こさず、値の保持と検査を引き受ける。フォームを作るときにまず候補になる軽さが売り。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install react-hook-form",
+   "repo": "react-hook-form/react-hook-form",
+   "npm": "react-hook-form",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-icons",
+   "name": "React Icons",
+   "url": "https://react-icons.github.io/react-icons/",
+   "page": "https://frontatlas.com/items/react-icons/",
+   "what": "有名なアイコン集をまとめた物",
+   "note": "Font Awesome や Material など多くのアイコン集を、1つの入れ方で React に出せるようにした束。使う物だけが入る。中身のアイコンは集ごとに元の作者のライセンスがある。",
+   "kind": [
+    "library",
+    "asset"
+   ],
+   "use": [
+    "library",
+    "asset"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-icons",
+   "repo": "react-icons/react-icons",
+   "npm": "react-icons",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-image-gallery",
@@ -8289,7 +9852,37 @@
    "install": "npm i react-image-gallery",
    "repo": "xiaolin/react-image-gallery",
    "npm": "react-image-gallery",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-joyride",
+   "name": "React Joyride",
+   "url": "https://react-joyride.com/",
+   "page": "https://frontatlas.com/items/react-joyride/",
+   "what": "初めて使う人へ、画面の要所を順に指して説明する",
+   "note": "ボタンや欄に吹き出しを順に出して案内する。初回の使い方の説明に。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-joyride",
+   "repo": "gilbarbara/react-joyride",
+   "npm": "react-joyride",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-lazy-load-image-component",
@@ -8317,7 +9910,36 @@
    "install": "npm i react-lazy-load-image-component",
    "repo": "Aljullu/react-lazy-load-image-component",
    "npm": "react-lazy-load-image-component",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-leaflet",
+   "name": "React Leaflet",
+   "url": "https://react-leaflet.js.org",
+   "page": "https://frontatlas.com/items/react-leaflet/",
+   "what": "Leaflet の地図を React で使う部品",
+   "note": "軽い地図ライブラリ Leaflet を React の部品で書けるようにしたもの。ライセンスは Hippocratic License（倫理条項つき）なので、使う前に条文を読む。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Hippocratic-2.1",
+   "install": "npm i react-leaflet leaflet",
+   "repo": "PaulLeCam/react-leaflet",
+   "npm": "react-leaflet",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-photo-album",
@@ -8345,7 +9967,65 @@
    "install": "npm i react-photo-album",
    "repo": "igordanchenko/react-photo-album",
    "npm": "react-photo-album",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-quill",
+   "name": "React Quill",
+   "url": "https://react-quill.github.io/react-quill/",
+   "page": "https://frontatlas.com/items/react-quill/",
+   "what": "Quill エディタの React 版",
+   "note": "文章に太字・見出し・リンクなどを付けられる入力欄（Quill）を React で使うための包み。ブログや問い合わせの管理画面に置く簡易エディタとして使われる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-quill-new",
+   "repo": "react-quill/react-quill",
+   "npm": "react-quill-new",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-select",
+   "name": "React Select",
+   "url": "https://react-select.com/",
+   "page": "https://frontatlas.com/items/react-select/",
+   "what": "React の選択欄",
+   "note": "検索や複数選択ができる選択欄の定番。見た目を細かく差し替えられる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install react-select",
+   "repo": "JedWatson/react-select",
+   "npm": "react-select",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-status",
@@ -8371,7 +10051,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-styleguidist",
+   "name": "React Styleguidist",
+   "url": "https://react-styleguidist.js.org/",
+   "page": "https://frontatlas.com/items/react-styleguidist/",
+   "what": "部品の見本と使い方を1枚の文書にする作業場",
+   "note": "書いた部品の使用例をそのまま並べ、説明つきの見本帳を作る。Storybook より軽いが、更新は穏やか。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-styleguidist",
+   "repo": "styleguidist/react-styleguidist",
+   "npm": "react-styleguidist",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-three-fiber",
@@ -8392,9 +10101,358 @@
    "works_with": [],
    "license": "MIT",
    "install": "",
-   "repo": "",
+   "repo": "pmndrs/react-three-fiber",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-autosuggest",
+   "name": "react-autosuggest",
+   "url": "http://react-autosuggest.js.org",
+   "page": "https://frontatlas.com/items/react-autosuggest/",
+   "what": "候補を出す入力欄の React 部品",
+   "note": "文字を打つと候補が出る入力欄の部品。読み上げとキーボード操作に対応する。候補の見た目と出し方は自分で書く。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-autosuggest",
+   "repo": "moroshko/react-autosuggest",
+   "npm": "react-autosuggest",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-big-calendar",
+   "name": "react-big-calendar",
+   "url": "http://bigcalendar.github.io/react-big-calendar/",
+   "page": "https://frontatlas.com/items/react-big-calendar/",
+   "what": "Google カレンダーのような予定表を画面に置く",
+   "note": "月・週・日の表示と、予定の追加・移動に対応する。予約画面の土台になる。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-big-calendar",
+   "repo": "bigcalendar/react-big-calendar",
+   "npm": "react-big-calendar",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-chartjs-2",
+   "name": "react-chartjs-2",
+   "url": "https://react-chartjs-2.js.org",
+   "page": "https://frontatlas.com/items/react-chartjs-2/",
+   "what": "Chart.js を React で使う部品",
+   "note": "定番のグラフ描画 Chart.js を React の部品として書ける包み。グラフの種類が多く、まず動かすまでが早い。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i chart.js react-chartjs-2",
+   "repo": "reactchartjs/react-chartjs-2",
+   "npm": "react-chartjs-2",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-datepicker",
+   "name": "react-datepicker",
+   "url": "https://reactdatepicker.com/",
+   "page": "https://frontatlas.com/items/react-datepicker/",
+   "what": "クリックで日付や期間を選べるカレンダー欄",
+   "note": "日付・時刻・期間の選択に対応し、言語や見た目も変えられる。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-datepicker",
+   "repo": "Hacker0x01/react-datepicker",
+   "npm": "react-datepicker",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-draggable",
+   "name": "react-draggable",
+   "url": "https://github.com/react-grid-layout/react-draggable",
+   "page": "https://frontatlas.com/items/react-draggable/",
+   "what": "包むだけで、どの要素もドラッグで動かせる",
+   "note": "位置の範囲や掴む場所を指定できる。ウィンドウや付箋のような動きに足りる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "parts"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-draggable",
+   "repo": "react-grid-layout/react-draggable",
+   "npm": "react-draggable",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-dropzone",
+   "name": "react-dropzone",
+   "url": "https://react-dropzone.js.org/",
+   "page": "https://frontatlas.com/items/react-dropzone/",
+   "what": "ドラッグ＆ドロップでファイルを受ける枠",
+   "note": "見た目は自由に作れ、ドロップの受け付けと検査だけをフックで足す。アップロード欄の定番。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "parts"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-dropzone",
+   "repo": "react-dropzone/react-dropzone",
+   "npm": "react-dropzone",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-hot-toast",
+   "name": "react-hot-toast",
+   "url": "https://react-hot-toast.com",
+   "page": "https://frontatlas.com/items/react-hot-toast/",
+   "what": "動きのきれいな通知（トースト）を数行で足す",
+   "note": "保存した・失敗したといった短い知らせを画面の隅に出す。小さく、見た目の初期値が良い。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "motion"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-hot-toast",
+   "repo": "timolins/react-hot-toast",
+   "npm": "react-hot-toast",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-intersection-observer",
+   "name": "react-intersection-observer",
+   "url": "https://rio.thebuilder.dk",
+   "page": "https://frontatlas.com/items/react-intersection-observer/",
+   "what": "画面に入ったかを知らせる React 部品",
+   "note": "要素が画面に入った・出たを React で受け取れる部品。スクロールに合わせて現れる動きや、画像・一覧の遅延読み込みの引き金に使う。",
+   "kind": [
+    "library",
+    "motion"
+   ],
+   "use": [
+    "motion",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-intersection-observer",
+   "repo": "thebuilder/react-intersection-observer",
+   "npm": "react-intersection-observer",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-jsonschema-form",
+   "name": "react-jsonschema-form",
+   "url": "https://rjsf-team.github.io/react-jsonschema-form/",
+   "page": "https://frontatlas.com/items/react-jsonschema-form/",
+   "what": "JSON の定義からフォームを作る",
+   "note": "JSON Schema という項目の定義を渡すと、入力フォームを自動で組み立てる React 用の部品。項目が多く変わりやすい設定画面向き。見た目はテーマで差し替える。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "Apache-2.0",
+   "install": "npm i @rjsf/core @rjsf/utils @rjsf/validator-ajv8",
+   "repo": "rjsf-team/react-jsonschema-form",
+   "npm": "@rjsf/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-konva",
+   "name": "react-konva",
+   "url": "https://konvajs.org/docs/react/index.html",
+   "page": "https://frontatlas.com/items/react-konva/",
+   "what": "canvas に図形を描く React 部品",
+   "note": "Konva という canvas の描画ライブラリを JSX で書けるようにした部品。図の編集画面やホワイトボード、簡単なお絵かきに向く。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-konva konva",
+   "repo": "konvajs/react-konva",
+   "npm": "react-konva",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-map-gl",
+   "name": "react-map-gl",
+   "url": "http://visgl.github.io/react-map-gl/",
+   "page": "https://frontatlas.com/items/react-map-gl/",
+   "what": "地図を React の部品として置く",
+   "note": "地図の中心や拡大の状態を React で扱え、印やポップアップも部品で足せる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-map-gl",
+   "repo": "visgl/react-map-gl",
+   "npm": "react-map-gl",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-markdown",
+   "name": "react-markdown",
+   "url": "https://remarkjs.github.io/react-markdown/",
+   "page": "https://frontatlas.com/items/react-markdown/",
+   "what": "Markdown を画面に出す部品",
+   "note": "Markdown の文字列を React の部品に変えて表示する。危ない HTML を通さない作りで、README 風の表示や AI の返答の表示に使われる。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-markdown",
+   "repo": "remarkjs/react-markdown",
+   "npm": "react-markdown",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-medium-image-zoom",
@@ -8422,7 +10480,93 @@
    "install": "npm i react-medium-image-zoom",
    "repo": "rpearce/react-medium-image-zoom",
    "npm": "react-medium-image-zoom",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-modal",
+   "name": "react-modal",
+   "url": "http://reactcommunity.org/react-modal",
+   "page": "https://frontatlas.com/items/react-modal/",
+   "what": "アクセシブルなモーダルを出す React 部品",
+   "note": "画面の上に重ねて出すダイアログの部品。フォーカスの閉じ込めや Esc で閉じる動きなど、アクセシビリティの面倒を引き受ける。見た目は自分で決める。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-modal",
+   "repo": "reactjs/react-modal",
+   "npm": "react-modal",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-pdf",
+   "name": "react-pdf",
+   "url": "https://projects.wojtekmaj.pl/react-pdf",
+   "page": "https://frontatlas.com/items/react-pdf/",
+   "what": "PDF を画像のように React の画面へ置く",
+   "note": "PDF を1ページずつ描き、文字の選択やリンクも使える。ビューアを自作するときの土台。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-pdf",
+   "repo": "wojtekmaj/react-pdf",
+   "npm": "react-pdf",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-responsive",
+   "name": "react-responsive",
+   "url": "https://contra.io/react-responsive",
+   "page": "https://frontatlas.com/items/react-responsive/",
+   "what": "画面幅で出し分ける React 部品",
+   "note": "CSS のメディアクエリを React の部品やフックとして書ける。スマホと PC で出す部品そのものを変えたいときに使う。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-responsive",
+   "repo": "yocontra/react-responsive",
+   "npm": "react-responsive",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "react-slick",
@@ -8450,7 +10594,211 @@
    "install": "npm i react-slick",
    "repo": "akiran/react-slick",
    "npm": "react-slick",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-spring",
+   "name": "react-spring",
+   "url": "http://www.react-spring.dev/",
+   "page": "https://frontatlas.com/items/react-spring/",
+   "what": "ばね運動の動きの道具",
+   "note": "時間ではなく物理のばねで動きを決めるので、途中で止めても自然につながる。Web・3D など向けの口が分かれている。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "motion"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install @react-spring/web",
+   "repo": "pmndrs/react-spring",
+   "npm": "@react-spring/web",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-toastify",
+   "name": "React-Toastify",
+   "url": "https://fkhadra.github.io/react-toastify/introduction",
+   "page": "https://frontatlas.com/items/react-toastify/",
+   "what": "画面の隅に出る知らせ",
+   "note": "画面の隅に短い知らせ（トースト）を出す React 用の部品。位置・動き・自動で消える時間を選べ、設定が少なく導入しやすい。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-toastify",
+   "repo": "fkhadra/react-toastify",
+   "npm": "react-toastify",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-toolbox",
+   "name": "react-toolbox",
+   "url": "http://www.react-toolbox.io",
+   "page": "https://frontatlas.com/items/react-toolbox/",
+   "what": "Google のマテリアルデザインを React で再現した部品集",
+   "note": "作りは古く（CSS Modules 前提）、新しく選ぶ物ではない。昔の見た目の参考として。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-toolbox",
+   "repo": "react-toolbox/react-toolbox",
+   "npm": "react-toolbox",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-virtualized",
+   "name": "react-virtualized",
+   "url": "https://react-virtualized-docs.vercel.app",
+   "page": "https://frontatlas.com/items/react-virtualized/",
+   "what": "長い一覧を軽く出す部品",
+   "note": "画面に見えている行だけを描いて、長い一覧を軽くする。表・格子・リストなどの部品が入っている。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install react-virtualized",
+   "repo": "bvaughn/react-virtualized",
+   "npm": "react-virtualized",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-vis",
+   "name": "react-vis",
+   "url": "https://uber.github.io/react-vis",
+   "page": "https://frontatlas.com/items/react-vis/",
+   "what": "線・棒・ヒートマップなどを部品で組むグラフ",
+   "note": "作りは素直で読みやすい。最後の更新が2024年12月と止まりぎみなので、新しく選ぶなら別の候補も見る。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-vis",
+   "repo": "uber/react-vis",
+   "npm": "react-vis",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-window",
+   "name": "react-window",
+   "url": "https://react-window.vercel.app/",
+   "page": "https://frontatlas.com/items/react-window/",
+   "what": "長い一覧を軽く出す部品",
+   "note": "画面に見えている行だけを描くことで、長い一覧や表を軽く動かす React 用の部品。見た目は持たず、速さだけを足す。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-window",
+   "repo": "bvaughn/react-window",
+   "npm": "react-window",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "react-player",
+   "name": "ReactPlayer",
+   "url": "https://github.com/cookpete/react-player",
+   "page": "https://frontatlas.com/items/react-player/",
+   "what": "YouTube や Vimeo や動画ファイルを同じ書き方で置く",
+   "note": "再生元が違っても、再生・停止・位置の指定を同じ操作で扱える。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i react-player",
+   "repo": "cookpete/react-player",
+   "npm": "react-player",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "real-esrgan",
@@ -8475,7 +10823,7 @@
    "install": "",
    "repo": "xinntao/Real-ESRGAN",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "realtime-colors",
@@ -8498,7 +10846,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "recent",
@@ -8525,7 +10873,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "recharts",
+   "name": "Recharts",
+   "url": "https://recharts.github.io",
+   "page": "https://frontatlas.com/items/recharts/",
+   "what": "React のグラフ部品",
+   "note": "React の部品の書き方でグラフを組める。細かい調整より、すぐ使えることを重視した作り。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install recharts",
+   "repo": "recharts/recharts",
+   "npm": "recharts",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "reddit-web-design",
@@ -8549,7 +10926,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "refero",
@@ -8575,7 +10952,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "reka-ui",
+   "name": "Reka UI",
+   "url": "https://reka-ui.com",
+   "page": "https://frontatlas.com/items/reka-ui/",
+   "what": "Vue 向けの見た目なしの部品集",
+   "note": "旧 Radix Vue。ダイアログ・選択・タブなどの動きとキーボード操作だけを持ち、見た目は付いていない Vue の部品集。shadcn-vue の土台でもある。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i reka-ui",
+   "repo": "unovue/reka-ui",
+   "npm": "reka-ui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "rellax",
@@ -8604,7 +11010,7 @@
    "install": "npm i rellax",
    "repo": "dixonandmoe/rellax",
    "npm": "rellax",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "relume",
@@ -8627,7 +11033,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "rembg",
@@ -8652,7 +11058,7 @@
    "install": "",
    "repo": "danielgatis/rembg",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "remix-icon",
@@ -8675,7 +11081,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "jakeschincariol-replica-skill",
@@ -8712,7 +11118,7 @@
    "install": "",
    "repo": "Jakeschincariol/replica-skill",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "responsive-web-design-jp",
@@ -8737,7 +11143,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "retro-banners",
@@ -8762,7 +11168,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "retroui",
@@ -8788,7 +11194,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "reui",
@@ -8818,7 +11224,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "rive",
@@ -8845,7 +11251,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "roughjs",
@@ -8870,7 +11276,38 @@
    "install": "npm i roughjs",
    "repo": "rough-stuff/rough",
    "npm": "roughjs",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "rsuite",
+   "name": "rsuite",
+   "url": "https://rsuitejs.com",
+   "page": "https://frontatlas.com/items/rsuite/",
+   "what": "表・日付・ツリーなど業務画面の部品が揃う集まり",
+   "note": "管理画面に必要な部品が多く、見た目の初期値が整っている。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i rsuite",
+   "repo": "rsuite/rsuite",
+   "npm": "rsuite",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ruvnet-ruflo",
@@ -8898,7 +11335,7 @@
    "install": "npx ruflo@latest init",
    "repo": "ruvnet/ruflo",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "s5-style",
@@ -8923,7 +11360,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "saas-landing-page",
@@ -8946,7 +11383,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "saaspo",
@@ -8969,7 +11406,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "samune",
@@ -8994,7 +11431,35 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "sanitize-css",
+   "name": "sanitize.css",
+   "url": "https://csstools.github.io/sanitize.css",
+   "page": "https://frontatlas.com/items/sanitize-css/",
+   "what": "ブラウザ差をならす CSS の土台",
+   "note": "ブラウザ差をそろえる、リセット系の CSS。消してしまうのでなく、読みやすい既定値に整える方針。サイトの最初に1枚読み込む。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "parts"
+   ],
+   "tech": [
+    "html-css"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "CC0-1.0",
+   "install": "npm i sanitize.css",
+   "repo": "csstools/sanitize.css",
+   "npm": "sanitize.css",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sankou",
@@ -9021,7 +11486,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "satori",
@@ -9046,7 +11511,7 @@
    "install": "npm i satori",
    "repo": "vercel/satori",
    "npm": "satori",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "savee",
@@ -9073,7 +11538,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "screensdesign",
@@ -9097,7 +11562,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "abi-screenshot-to-code",
@@ -9123,7 +11588,7 @@
    "install": "",
    "repo": "abi/screenshot-to-code",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "scroll-driven-animations-style",
@@ -9147,7 +11612,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "seesaw",
@@ -9171,7 +11636,97 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "semantic-ui-react",
+   "name": "Semantic UI React",
+   "url": "https://react.semantic-ui.com",
+   "page": "https://frontatlas.com/items/semantic-ui-react/",
+   "what": "Semantic UI の React 版",
+   "note": "Semantic UI の部品を React で使えるようにした部品集。最終の更新は2024年11月で、新しい物ではなく昔からの定番として参考にする。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i semantic-ui-react semantic-ui-css",
+   "repo": "Semantic-Org/Semantic-UI-React",
+   "npm": "semantic-ui-react",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "semi-design",
+   "name": "Semi Design",
+   "url": "https://semi.design",
+   "page": "https://frontatlas.com/items/semi-design/",
+   "what": "色や角丸まで変えられる、中国発の大型 UI 部品集",
+   "note": "部品が多く、デザイン用の変数が3000以上ある。テーマの差し替えがしやすい。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @douyinfe/semi-ui",
+   "repo": "DouyinFE/semi-design",
+   "npm": "@douyinfe/semi-ui",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "shadcn-admin",
+   "name": "Shadcn Admin",
+   "url": "https://shadcn-admin.netlify.app/",
+   "page": "https://frontatlas.com/items/shadcn-admin/",
+   "what": "shadcn 製の管理画面の見本",
+   "note": "shadcn/ui と Vite で組んだ管理画面の雛形。サイドバー・表・設定画面などの組み合わせ方がそのまま見られる。認証の中身は見本程度なので、画面の参考として使う。",
+   "kind": [
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react",
+    "shadcn",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "git clone https://github.com/satnaing/shadcn-admin",
+   "repo": "satnaing/shadcn-admin",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcn-mcp",
@@ -9196,7 +11751,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcn-studio",
@@ -9222,7 +11777,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcn-svelte",
@@ -9250,7 +11805,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcn-vue",
@@ -9278,7 +11833,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcn-ui",
@@ -9308,7 +11863,7 @@
    "install": "npx shadcn@latest mcp init --client claude",
    "repo": "",
    "npm": "shadcn",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadcnblocks",
@@ -9336,7 +11891,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadergradient",
@@ -9359,7 +11914,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "shadertoy",
@@ -9382,7 +11937,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sharp",
@@ -9407,7 +11962,7 @@
    "install": "npm i sharp",
    "repo": "lovell/sharp",
    "npm": "sharp",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sidebar",
@@ -9431,7 +11986,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "siiimple",
@@ -9456,7 +12011,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "silentbox",
@@ -9484,7 +12039,7 @@
    "install": "npm i vue-silentbox",
    "repo": "silencesys/silentbox",
    "npm": "vue-silentbox",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "siteinspire",
@@ -9513,7 +12068,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sketchfab",
@@ -9536,7 +12091,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nvidia-skillspector",
@@ -9562,7 +12117,7 @@
    "install": "",
    "repo": "NVIDIA/SkillSpector",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "skiper-ui",
@@ -9590,7 +12145,35 @@
    "install": "npx shadcn add @skiper-ui/skiper40",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "slate",
+   "name": "Slate",
+   "url": "http://slatejs.org",
+   "page": "https://frontatlas.com/items/slate/",
+   "what": "文章エディタを作る部品",
+   "note": "見た目も動きも自分で決められる文章エディタの土台。React と組み合わせて使う。ベータ版の注記が付いている。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install slate slate-react",
+   "repo": "ianstormtaylor/slate",
+   "npm": "slate",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "slick",
@@ -9618,7 +12201,7 @@
    "install": "npm i slick-carousel",
    "repo": "kenwheeler/slick",
    "npm": "slick-carousel",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "smashing-magazine",
@@ -9642,7 +12225,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "smoothui",
@@ -9670,7 +12253,63 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "sortable",
+   "name": "SortableJS",
+   "url": "https://sortablejs.github.io/Sortable/",
+   "page": "https://frontatlas.com/items/sortable/",
+   "what": "並べ替えのドラッグ操作",
+   "note": "フレームワーク不要で動く並べ替えの部品。タッチ操作にも対応し、React や Vue 向けの包みも別にある。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install sortablejs",
+   "repo": "SortableJS/Sortable",
+   "npm": "sortablejs",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "soybean-admin",
+   "name": "SoybeanAdmin",
+   "url": "https://soybeanjs.cn",
+   "page": "https://frontatlas.com/items/soybean-admin/",
+   "what": "Vue 3 の管理画面の雛形",
+   "note": "Vue 3 と Naive UI で組んだ管理画面の雛形。画面の作り方の見本として使える。ルーティングや権限の仕組みも含むため、土台ごと使うとやや重い。",
+   "kind": [
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "git clone https://github.com/soybeanjs/soybean-admin",
+   "repo": "soybeanjs/soybean-admin",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "spell-ui",
@@ -9698,7 +12337,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "splide",
@@ -9729,7 +12368,7 @@
    "install": "npm i @splidejs/splide",
    "repo": "Splidejs/splide",
    "npm": "@splidejs/splide",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "spline",
@@ -9754,7 +12393,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "spotlight-js",
@@ -9782,7 +12421,7 @@
    "install": "npm i spotlight.js",
    "repo": "nextapps-de/spotlight",
    "npm": "spotlight.js",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sps-collection",
@@ -9807,7 +12446,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sqip",
@@ -9834,7 +12473,7 @@
    "install": "npm i sqip",
    "repo": "axe312ger/sqip",
    "npm": "sqip",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "squoosh",
@@ -9859,7 +12498,7 @@
    "install": "",
    "repo": "GoogleChromeLabs/squoosh",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "starwind-ui",
@@ -9887,7 +12526,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "state-of-js",
@@ -9911,7 +12550,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gemini-cli-extensions-stitch",
@@ -9943,7 +12582,7 @@
    "install": "gemini extensions install https://github.com/gemini-cli-extensions/stitch --auto-update",
    "repo": "gemini-cli-extensions/stitch",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "google-labs-code-stitch-skills",
@@ -9982,7 +12621,7 @@
    "install": "npx plugins add google-labs-code/stitch-skills --scope project --target claude-code",
    "repo": "google-labs-code/stitch-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "storefront-design",
@@ -10005,7 +12644,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "storybook",
@@ -10032,7 +12671,7 @@
    "install": "npx storybook@latest init",
    "repo": "storybookjs/storybook",
    "npm": "storybook",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "storybookjs-mcp",
@@ -10069,7 +12708,7 @@
    "install": "",
    "repo": "storybookjs/mcp",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "storyset",
@@ -10092,7 +12731,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "studio-showcase",
@@ -10115,7 +12754,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "subframe",
@@ -10138,7 +12777,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "supabase-ui",
@@ -10166,7 +12805,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "superdesigndev-superdesign",
@@ -10192,7 +12831,7 @@
    "install": "",
    "repo": "superdesigndev/superdesign",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "svelte-carousel",
@@ -10220,7 +12859,7 @@
    "install": "npm i svelte-carousel",
    "repo": "vadimkorr/svelte-carousel",
    "npm": "svelte-carousel",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "sveltejs-ai-tools",
@@ -10261,7 +12900,7 @@
    "install": "",
    "repo": "sveltejs/ai-tools",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "svg-backgrounds",
@@ -10284,7 +12923,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "svgo",
@@ -10309,7 +12948,7 @@
    "install": "npm i svgo",
    "repo": "svg/svgo",
    "npm": "svgo",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "svgomg",
@@ -10334,7 +12973,33 @@
    "install": "",
    "repo": "jakearchibald/svgomg",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "sweetalert2",
+   "name": "SweetAlert2",
+   "url": "https://sweetalert2.github.io",
+   "page": "https://frontatlas.com/items/sweetalert2/",
+   "what": "見た目のよい確認ダイアログ",
+   "note": "ブラウザ標準の確認ダイアログを置き換える、動きと見た目つきのポップアップ。React などに依存せず、1行で呼べるのが手軽。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i sweetalert2",
+   "repo": "sweetalert2/sweetalert2",
+   "npm": "sweetalert2",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "swiper",
@@ -10365,7 +13030,7 @@
    "install": "npm i swiper",
    "repo": "nolimits4web/swiper",
    "npm": "swiper",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "swup",
@@ -10390,7 +13055,38 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "tablecn",
+   "name": "tablecn",
+   "url": "https://tablecn.com",
+   "page": "https://frontatlas.com/items/tablecn/",
+   "what": "shadcn/ui の表・データグリッド",
+   "note": "shadcn/ui と TanStack Table で作られた表の見本実装。並べ替え・絞り込み・ページ送り・無限スクロールまで入っていて、必要な所を自分のコードに取り込める。",
+   "kind": [
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react",
+    "shadcn",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "sadmann7/tablecn",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tabler-icons",
@@ -10413,7 +13109,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tailark",
@@ -10443,7 +13139,63 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "tailwindcss",
+   "name": "Tailwind CSS",
+   "url": "https://tailwindcss.com/",
+   "page": "https://frontatlas.com/items/tailwindcss/",
+   "what": "クラス名で組む CSS の道具",
+   "note": "小さな役目のクラスを組み合わせて、CSS ファイルをほぼ書かずに画面を作る方式の本家。多くの部品集がこの上に作られているので、参考先を読むときの前提知識になる。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library"
+   ],
+   "tech": [
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install tailwindcss",
+   "repo": "tailwindlabs/tailwindcss",
+   "npm": "tailwindcss",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "tailwindcss-typography",
+   "name": "Tailwind CSS Typography",
+   "url": "https://tailwindcss-typography.vercel.app/",
+   "page": "https://frontatlas.com/items/tailwindcss-typography/",
+   "what": "文章の見た目を整える Tailwind の追加",
+   "note": "prose というクラスを付けるだけで、見出し・段落・リストなどが読みやすい見た目になる Tailwind の公式追加。Markdown から出した本文に向く。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "library",
+    "parts"
+   ],
+   "tech": [
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @tailwindcss/typography",
+   "repo": "tailwindlabs/tailwindcss-typography",
+   "npm": "@tailwindcss/typography",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tailwind-colors",
@@ -10466,7 +13218,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tailwind-plus",
@@ -10498,7 +13250,38 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "tanstack-table",
+   "name": "TanStack Table",
+   "url": "https://tanstack.com/table",
+   "page": "https://frontatlas.com/items/tanstack-table/",
+   "what": "見た目なしの表の部品",
+   "note": "表の動き（並べ替え・絞り込み・ページ）だけを提供し、見た目は持たない。React・Vue・Solid など複数に対応。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "vue",
+    "solid"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install @tanstack/react-table",
+   "repo": "TanStack/table",
+   "npm": "@tanstack/react-table",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "leonxlnx-taste-skill",
@@ -10538,7 +13321,7 @@
    "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
    "repo": "Leonxlnx/taste-skill",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tegaki",
@@ -10573,7 +13356,7 @@
    "install": "npm i tegaki",
    "repo": "gkurt/tegaki",
    "npm": "tegaki",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "the-fwa",
@@ -10596,7 +13379,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "the-layout-maestro",
@@ -10624,7 +13407,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "theatre-js",
@@ -10649,7 +13432,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-skills-theme-factory",
@@ -10688,7 +13471,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "this-week-in-react",
@@ -10716,7 +13499,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "three-js",
@@ -10739,7 +13522,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "threejs-examples",
@@ -10762,7 +13545,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "three-js-journey",
@@ -10785,7 +13568,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "thumbhash",
@@ -10812,7 +13595,7 @@
    "install": "npm i thumbhash",
    "repo": "evanw/thumbhash",
    "npm": "thumbhash",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "thumbor",
@@ -10837,7 +13620,7 @@
    "install": "",
    "repo": "thumbor/thumbor",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tiny-slider",
@@ -10865,7 +13648,37 @@
    "install": "npm i tiny-slider",
    "repo": "ganlanyuan/tiny-slider",
    "npm": "tiny-slider",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "tiptap",
+   "name": "Tiptap",
+   "url": "https://tiptap.dev",
+   "page": "https://frontatlas.com/items/tiptap/",
+   "what": "見た目を自由にできる文章エディタ",
+   "note": "見た目を持たない作りの文章エディタ。ボタンや枠は自分で作れるので、サイトの雰囲気に合わせやすい。React・Vue などで使える。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "react",
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install @tiptap/core",
+   "repo": "ueberdosis/tiptap",
+   "npm": "@tiptap/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tremor",
@@ -10894,7 +13707,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "trianglify",
@@ -10919,7 +13732,7 @@
    "install": "npm i trianglify",
    "repo": "qrohlf/trianglify",
    "npm": "trianglify",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tsparticles",
@@ -10940,9 +13753,9 @@
    "works_with": [],
    "license": "MIT",
    "install": "",
-   "repo": "",
+   "repo": "tsparticles/tsparticles",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "tw-elements",
@@ -10969,7 +13782,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "twentytwenty",
@@ -10997,7 +13810,7 @@
    "install": "npm i zurb-twentytwenty",
    "repo": "zurb/twentytwenty",
    "npm": "zurb-twentytwenty",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "typ-io",
@@ -11020,7 +13833,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "typesquare",
@@ -11043,7 +13856,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "typewolf",
@@ -11069,7 +13882,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "uiball",
@@ -11097,7 +13910,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ux-collective",
@@ -11121,7 +13934,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ui-colors",
@@ -11144,7 +13957,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ui-layouts",
@@ -11172,7 +13985,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ui-library-jp",
@@ -11197,7 +14010,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ui-pocket",
@@ -11222,7 +14035,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ui-style-guides",
@@ -11245,7 +14058,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "nextlevelbuilder-ui-ux-pro-max-skill",
@@ -11285,7 +14098,7 @@
    "install": "",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "uiverse",
@@ -11316,7 +14129,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "uizard",
@@ -11339,7 +14152,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "undraw",
@@ -11363,7 +14176,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "unicorn-studio",
@@ -11386,7 +14199,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "unlazy",
@@ -11418,7 +14231,7 @@
    "install": "npm i unlazy",
    "repo": "johannschopplich/unlazy",
    "npm": "unlazy",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "unsplash",
@@ -11441,7 +14254,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "upscayl",
@@ -11466,7 +14279,7 @@
    "install": "",
    "repo": "upscayl/upscayl",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ux-mov",
@@ -11489,7 +14302,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "v0",
@@ -11512,7 +14325,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vanilla-lazyload",
@@ -11540,7 +14353,7 @@
    "install": "npm i vanilla-lazyload",
    "repo": "verlok/vanilla-lazyload",
    "npm": "vanilla-lazyload",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vanilla-tilt",
@@ -11569,7 +14382,37 @@
    "install": "npm i vanilla-tilt",
    "repo": "micku7zu/vanilla-tilt.js",
    "npm": "vanilla-tilt",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vant",
+   "name": "Vant",
+   "url": "https://vant.pro/vant/",
+   "page": "https://frontatlas.com/items/vant/",
+   "what": "スマホ向けの Vue 部品集",
+   "note": "軽く作られた、モバイルの Web 向け Vue 部品集。タブ・リスト・カートなど商品画面向けの部品が多い。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install vant",
+   "repo": "youzan/vant",
+   "npm": "vant",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vanta-js",
@@ -11592,7 +14435,36 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vee-validate",
+   "name": "VeeValidate",
+   "url": "https://vee-validate.logaretm.com/v4",
+   "page": "https://frontatlas.com/items/vee-validate/",
+   "what": "入力欄の状態と検査を Vue でまとめて扱う",
+   "note": "入力欄の値・エラー表示・送信前の検査を、部品かフックでまとめて持つ。Vue でフォームを作るときの最初の選択肢。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "parts"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vee-validate",
+   "repo": "logaretm/vee-validate",
+   "npm": "vee-validate",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "velvetyne",
@@ -11615,7 +14487,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "venobox",
@@ -11643,7 +14515,7 @@
    "install": "npm i venobox",
    "repo": "nicolafranchini/VenoBox",
    "npm": "venobox",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vercel-ai-elements",
@@ -11670,7 +14542,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vercel-labs-agent-skills",
@@ -11706,7 +14578,38 @@
    "install": "npx skills add vercel-labs/agent-skills",
    "repo": "vercel-labs/agent-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "victory",
+   "name": "Victory",
+   "url": "https://commerce.nearform.com/open-source/victory/",
+   "page": "https://frontatlas.com/items/victory/",
+   "what": "棒・線・円などのグラフを React の部品として並べる",
+   "note": "グラフを部品の組み合わせで作る。見た目の細かい調整や、スマホ向けのネイティブ版もある。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i victory",
+   "repo": "FormidableLabs/victory",
+   "npm": "victory",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "view-transitions-demos",
@@ -11730,7 +14633,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "view-transitions-mock",
@@ -11756,7 +14659,7 @@
    "install": "",
    "repo": "GoogleChromeLabs/view-transitions-mock",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "viewer-js",
@@ -11784,7 +14687,7 @@
    "install": "npm i viewerjs",
    "repo": "fengyuanchen/viewerjs",
    "npm": "viewerjs",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vite-imagetools",
@@ -11809,7 +14712,7 @@
    "install": "npm i vite-imagetools",
    "repo": "JonasKruckenberg/imagetools",
    "npm": "vite-imagetools",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vtracer",
@@ -11834,7 +14737,7 @@
    "install": "",
    "repo": "visioncortex/vtracer",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vue-bits",
@@ -11861,7 +14764,154 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vue-echarts",
+   "name": "Vue ECharts",
+   "url": "https://vue-echarts.dev",
+   "page": "https://frontatlas.com/items/vue-echarts/",
+   "what": "Apache ECharts のグラフを Vue の部品にする",
+   "note": "種類の多いグラフ（地図・散布図・ゲージなど）を、Vue のデータの変化に合わせて描き直せる。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i echarts vue-echarts",
+   "repo": "ecomfe/vue-echarts",
+   "npm": "vue-echarts",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vue-multiselect",
+   "name": "Vue Multiselect",
+   "url": "https://vue-multiselect.js.org/",
+   "page": "https://frontatlas.com/items/vue-multiselect/",
+   "what": "検索もできる選択・複数選択の Vue 部品",
+   "note": "標準のプルダウンでは足りないとき用の選択部品。検索・複数選択・タグの追加ができる。Vue 2 向けの作りが中心なので、Vue 3 では版を確かめる。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vue-multiselect",
+   "repo": "shentao/vue-multiselect",
+   "npm": "vue-multiselect",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vue-vben-admin",
+   "name": "Vue Vben Admin",
+   "url": "https://www.vben.pro",
+   "page": "https://frontatlas.com/items/vue-vben-admin/",
+   "what": "Vue の管理画面の雛形",
+   "note": "Vue 3 で作った管理画面の一式。画面の並びや部品の使い方を見本にできる。持ち帰るのは画面の雛形で、認証などの裏側は別に用意する前提。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "vbenjs/vue-vben-admin",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vue-chartjs",
+   "name": "vue-chartjs",
+   "url": "https://vue-chartjs.org",
+   "page": "https://frontatlas.com/items/vue-chartjs/",
+   "what": "Chart.js を Vue で使う部品",
+   "note": "Chart.js を Vue の部品として使えるようにした包み。グラフの描画は Chart.js 側で、Vue のデータの変化に合わせて描き直される。",
+   "kind": [
+    "library",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i chart.js vue-chartjs",
+   "repo": "apertureless/vue-chartjs",
+   "npm": "vue-chartjs",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vue-virtual-scroller",
+   "name": "vue-virtual-scroller",
+   "url": "https://vue-virtual-scroller.netlify.app/",
+   "page": "https://frontatlas.com/items/vue-virtual-scroller/",
+   "what": "画面に見える分だけ描いて、長い一覧を軽くする",
+   "note": "数万行の一覧でも滑らかに流す。行の高さが違う場合にも対応する。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vue-virtual-scroller",
+   "repo": "Akryum/vue-virtual-scroller",
+   "npm": "vue-virtual-scroller",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vue3-carousel",
@@ -11889,7 +14939,7 @@
    "install": "npm i vue3-carousel",
    "repo": "ismail9k/vue3-carousel",
    "npm": "vue3-carousel",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "vue3-marquee",
@@ -11918,7 +14968,125 @@
    "install": "npm i vue3-marquee",
    "repo": "megasanjay/vue3-marquee",
    "npm": "vue3-marquee",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vuelidate",
+   "name": "Vuelidate",
+   "url": "https://vuelidate-next.netlify.app/",
+   "page": "https://frontatlas.com/items/vuelidate/",
+   "what": "Vue のフォームの検証ライブラリ",
+   "note": "入力が正しいかの判定を、フォームの値に付けて書ける Vue 向けの検証ライブラリ。エラーの出し方は自分で決める。VeeValidate と並べて選ぶ。",
+   "kind": [
+    "library"
+   ],
+   "use": [
+    "components",
+    "library"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i @vuelidate/core @vuelidate/validators",
+   "repo": "vuelidate/vuelidate",
+   "npm": "@vuelidate/core",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vuestic-admin",
+   "name": "Vuestic Admin",
+   "url": "https://admin.vuestic.dev",
+   "page": "https://frontatlas.com/items/vuestic-admin/",
+   "what": "一覧・グラフ・設定が揃った管理画面の見本",
+   "note": "Vuestic UI の部品で組んだ管理画面。配置や色の付け方を見て、自分の画面に写す参考になる。",
+   "kind": [
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "dashboard",
+    "components"
+   ],
+   "tech": [
+    "vue",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "git clone https://github.com/epicmaxco/vuestic-admin",
+   "repo": "epicmaxco/vuestic-admin",
+   "npm": "",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vuetify",
+   "name": "Vuetify",
+   "url": "https://vuetifyjs.com",
+   "page": "https://frontatlas.com/items/vuetify/",
+   "what": "Vue のマテリアル部品集",
+   "note": "Google のマテリアルデザインに沿った Vue 向けの大型部品集。ボタンから表・ダイアログまで揃い、テーマの切り替えも組み込み。",
+   "kind": [
+    "library",
+    "github-repo"
+   ],
+   "use": [
+    "library",
+    "components"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm install vuetify",
+   "repo": "vuetifyjs/vuetify",
+   "npm": "vuetify",
+   "checked_at": "2026-11-30T16:35:40.072Z"
+  },
+  {
+   "id": "vxe-table",
+   "name": "vxe-table",
+   "url": "https://github.com/x-extends/vxe-table",
+   "page": "https://frontatlas.com/items/vxe-table/",
+   "what": "編集・固定列・大量行に強い Vue の表",
+   "note": "セルの編集、列の固定、大量の行の表示など、業務の表に要る機能が多い。説明は中国語が中心。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "library",
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "vue"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vxe-table",
+   "repo": "x-extends/vxe-table",
+   "npm": "vxe-table",
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-design-clip",
@@ -11945,7 +15113,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webdesignclip-lp",
@@ -11970,7 +15138,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webdesignclip-sp",
@@ -11995,7 +15163,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-design-garden",
@@ -12020,7 +15188,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-design-inspiration",
@@ -12043,7 +15211,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-design-weekly",
@@ -12067,7 +15235,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-designing",
@@ -12092,7 +15260,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "web-weekly",
@@ -12116,7 +15284,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-skills-web-artifacts-builder",
@@ -12152,7 +15320,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "addyosmani-web-quality-skills",
@@ -12192,7 +15360,7 @@
    "install": "npx skills add addyosmani/web-quality-skills",
    "repo": "addyosmani/web-quality-skills",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "anthropics-skills-webapp-testing",
@@ -12230,7 +15398,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webclips-css-button",
@@ -12257,7 +15425,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webds-com",
@@ -12282,7 +15450,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webflow-showcase",
@@ -12306,7 +15474,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webinspoo",
@@ -12329,7 +15497,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webkit-blog",
@@ -12353,7 +15521,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webp-server-go",
@@ -12378,7 +15546,7 @@
    "install": "",
    "repo": "webp-sh/webp_server_go",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "webcreatorbox",
@@ -12402,7 +15570,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "welovewp",
@@ -12425,7 +15593,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "wp-design-gallery",
@@ -12450,7 +15618,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "yet-another-react-lightbox",
@@ -12478,7 +15646,7 @@
    "install": "npm i yet-another-react-lightbox",
    "repo": "igordanchenko/yet-another-react-lightbox",
    "npm": "yet-another-react-lightbox",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "zenn-css",
@@ -12502,7 +15670,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "zoom-js",
@@ -12530,7 +15698,7 @@
    "install": "",
    "repo": "fat/zoom.js",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "zooming",
@@ -12558,7 +15726,7 @@
    "install": "npm i zooming",
    "repo": "kingdido999/zooming",
    "npm": "zooming",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ikesai",
@@ -12583,7 +15751,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "coliss",
@@ -12607,7 +15775,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "choooodoii",
@@ -12632,7 +15800,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "designnokoto",
@@ -12657,7 +15825,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "pakutaso",
@@ -12680,7 +15848,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "banner-archive",
@@ -12703,7 +15871,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "banner-hiroba",
@@ -12728,7 +15896,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "lp-web",
@@ -12753,7 +15921,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "gendaidesign",
@@ -12778,7 +15946,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   },
   {
    "id": "ugokuweb",
@@ -12803,7 +15971,7 @@
    "install": "",
    "repo": "",
    "npm": "",
-   "checked_at": "2026-11-30T14:44:55.272Z"
+   "checked_at": "2026-11-30T16:35:40.072Z"
   }
  ]
 }
