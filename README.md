@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3292 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3291 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -41,7 +41,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [3D & shaders](#3d--shaders) (20)
 - [Color](#color) (65)
 - [Fonts](#fonts) (38)
-- [Icons & assets](#icons--assets) (119)
+- [Icons & assets](#icons--assets) (118)
 - [Generators](#generators) (118)
 - [Galleries](#galleries) (146)
 - [Trend sources](#trend-sources) (41)
@@ -3048,7 +3048,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Zoommy](https://zoommyapp.com/) · [details](https://frontatlas.com/items/zoommy/)
 - [Zwicon](https://zwicon.com/) · [details](https://frontatlas.com/items/zwicon/)
 - [イラストAC](https://www.ac-illust.com/) · [details](https://frontatlas.com/items/illust-ac/)
-- [いらすとや](https://www.irasutoya.com/) · [details](https://frontatlas.com/items/irasutoya/)
 - [ソコスト](https://soco-st.com/) · [details](https://frontatlas.com/items/soco-st/)
 - [ちょうどいいイラスト](https://tyoudoii-illust.com/) · [details](https://frontatlas.com/items/tyoudoii-illust/)
 - [ぱくたそ](https://www.pakutaso.com/) · [details](https://frontatlas.com/items/pakutaso/)
