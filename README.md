@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (2387 entries).
+Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (2390 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -41,8 +41,8 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [3D & shaders](#3d--shaders) (17)
 - [Color](#color) (43)
 - [Fonts](#fonts) (27)
-- [Icons & assets](#icons--assets) (68)
-- [Generators](#generators) (94)
+- [Icons & assets](#icons--assets) (70)
+- [Generators](#generators) (95)
 - [Galleries](#galleries) (117)
 - [Trend sources](#trend-sources) (38)
 - [Newsletters](#newsletters) (1)
@@ -2170,6 +2170,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [IconStore](https://iconstore.co/) · [details](https://frontatlas.com/items/iconstore/)
 - [ICONSVG](https://iconsvg.xyz/) · [details](https://frontatlas.com/items/iconsvg/)
 - [IRA Design](https://iradesign.io/) · [details](https://frontatlas.com/items/ira-design/)
+- [Kaboompics](https://kaboompics.com/) · [details](https://frontatlas.com/items/kaboompics/)
 - [Life of Pix](https://www.lifeofpix.com/) · [details](https://frontatlas.com/items/life-of-pix/)
 - [LS Graphics](https://www.ls.graphics/) · [details](https://frontatlas.com/items/ls-graphics/)
 - [Lucide](https://lucide.dev/) · License: ISC · [details](https://frontatlas.com/items/lucide/)
@@ -2191,6 +2192,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Pixabay](https://pixabay.com/) · [details](https://frontatlas.com/items/pixabay/)
 - [Pixelbuddha](https://pixelbuddha.net/) · [details](https://frontatlas.com/items/pixelbuddha/)
 - [Pngtree](https://pngtree.com/) · [details](https://frontatlas.com/items/pngtree/)
+- [Poliigon](https://www.poliigon.com) · [details](https://frontatlas.com/items/poliigon/)
 - [PxHere](https://pxhere.com/) · [details](https://frontatlas.com/items/pxhere/)
 - [Remix Icon](https://remixicon.com/) · [details](https://frontatlas.com/items/remix-icon/)
 - [Share Icon](https://www.shareicon.net/) · [details](https://frontatlas.com/items/shareicon/)
@@ -2299,6 +2301,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Upscayl](https://upscayl.org/) · License: AGPL-3.0 · [details](https://frontatlas.com/items/upscayl/)
 - [UXPin](https://www.uxpin.com/) · [details](https://frontatlas.com/items/uxpin/)
 - [Vectr](https://vectr.com/) · [details](https://frontatlas.com/items/vectr/)
+- [VistaCreate](https://create.vista.com/) · [details](https://frontatlas.com/items/vistacreate/)
 - [VTracer](https://www.visioncortex.org/vtracer/) · License: MIT · [details](https://frontatlas.com/items/vtracer/)
 - [Vue Play](https://vueplay.com/) · [details](https://frontatlas.com/items/vue-play-editor/)
 - [Wakamai Fondue](https://wakamaifondue.com/) · [details](https://frontatlas.com/items/wakamai-fondue/)
