@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (3017 entries).
+Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (3023 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -39,10 +39,10 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [GitHub repositories](#github-repositories) (206)
 - [Motion & animation](#motion--animation) (31)
 - [3D & shaders](#3d--shaders) (17)
-- [Color](#color) (43)
+- [Color](#color) (45)
 - [Fonts](#fonts) (27)
-- [Icons & assets](#icons--assets) (70)
-- [Generators](#generators) (95)
+- [Icons & assets](#icons--assets) (72)
+- [Generators](#generators) (97)
 - [Galleries](#galleries) (117)
 - [Trend sources](#trend-sources) (38)
 - [Newsletters](#newsletters) (1)
@@ -1183,6 +1183,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [react-insta-stories](https://mohitk05.github.io/react-insta-stories/) · License: MIT · `npm i react-insta-stories` · [details](https://frontatlas.com/items/react-insta-stories/)
 - [react-instagram-zoom-slider](https://skozer.github.io/react-instagram-zoom-slider/) · License: MIT · `npm i react-instagram-zoom-slider` · [details](https://frontatlas.com/items/react-instagram-zoom-slider/)
 - [react-intense](https://github.com/brycedorn/react-intense) · License: MIT · `npm i react-intense` · [details](https://frontatlas.com/items/react-intense/)
+- [react-keyboard-navigator](https://github.com/zheeeng/react-keyboard-navigator) · License: MIT · `git clone https://github.com/zheeeng/react-keyboard-navigator` · [details](https://frontatlas.com/items/react-keyboard-navigator/)
 - [react-laravel-paginex](https://github.com/lionix-team/react-laravel-paginex) · `npm i react-laravel-paginex` · [details](https://frontatlas.com/items/react-laravel-paginex/)
 - [react-layer-stack](https://github.com/lexfrl/react-layer-stack) · License: MIT · `git clone https://github.com/lexfrl/react-layer-stack` · [details](https://frontatlas.com/items/react-layer-stack/)
 - [react-layman](https://jeshwin.github.io/react-layman/) · License: MIT · `npm i react-layman` · [details](https://frontatlas.com/items/react-layman/)
@@ -1439,7 +1440,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [sl-vue-tree](https://holiber.github.io/sl-vue-tree/) · License: MIT · `git clone https://github.com/holiber/sl-vue-tree` · [details](https://frontatlas.com/items/sl-vue-tree/)
 - [Slash Admin](https://github.com/dingyi214/slash-admin) · License: MIT · `git clone https://github.com/dingyi214/slash-admin` · [details](https://frontatlas.com/items/slash-admin/)
 - [Slide-CN](https://slide-cn.com) · License: MIT · [details](https://frontatlas.com/items/slide-cn/)
-- [slidecn](https://slidecn.vercel.app) · License: MIT · [details](https://frontatlas.com/items/slidecn/)
 - [slidytabs](https://slidytabs.dev/) · License: MIT · [details](https://frontatlas.com/items/slidytabs/)
 - [SmartBlock](https://appleple.github.io/smartblock/) · License: MIT · `npm i smartblock` · [details](https://frontatlas.com/items/smartblock/)
 - [Smelte](https://smeltejs.com/) · License: MIT · `npm i smelte` · [details](https://frontatlas.com/items/smelte/)
@@ -2700,6 +2700,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 
 - [Adobe Color](https://color.adobe.com/) · [details](https://frontatlas.com/items/adobe-color/)
 - [BrandColors](https://brandcolors.net/) · [details](https://frontatlas.com/items/brandcolors/)
+- [calcolor](https://calcolor.co/) · [details](https://frontatlas.com/items/calcolor/)
 - [Chroma](https://chroma.spencerhamm.com/) · [details](https://frontatlas.com/items/chroma/)
 - [Color Hunt](https://colorhunt.co/) · [details](https://frontatlas.com/items/color-hunt/)
 - [Color Leap](https://colorleap.app/) · [details](https://frontatlas.com/items/colorleap/)
@@ -2720,6 +2721,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Gradient Hunt](https://gradienthunt.com/) · [details](https://frontatlas.com/items/gradient-hunt/)
 - [GradientDeck](https://gradientdeck.com) · [details](https://frontatlas.com/items/gradientdeck/)
 - [Gradientos](https://www.gradientos.app/) · [details](https://frontatlas.com/items/gradientos/)
+- [GradientsList](https://gradientslist.com/) · [details](https://frontatlas.com/items/gradientslist/)
 - [Happy Hues](https://www.happyhues.co/) · [details](https://frontatlas.com/items/happy-hues/)
 - [HTML Colors](https://htmlcolors.com/) · [details](https://frontatlas.com/items/htmlcolors/)
 - [Huemint](https://huemint.com/) · [details](https://frontatlas.com/items/huemint/)
@@ -2785,6 +2787,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Craftwork](https://craftwork.design/) · [details](https://frontatlas.com/items/craftwork/)
 - [Duotone](https://duotone.shapefactory.co/) · [details](https://frontatlas.com/items/duotone/)
 - [Flaticon](https://www.flaticon.com/) · [details](https://frontatlas.com/items/flaticon/)
+- [Foodiesfeed](https://www.foodiesfeed.com/) · [details](https://frontatlas.com/items/foodiesfeed/)
 - [FreePhotos.cc](https://freephotos.cc/) · [details](https://frontatlas.com/items/freephotos/)
 - [freestocks.org](https://freestocks.org/) · [details](https://frontatlas.com/items/freestocks/)
 - [Gratisography](https://gratisography.com/) · [details](https://frontatlas.com/items/gratisography/)
@@ -2841,6 +2844,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Unsplash](https://unsplash.com/) · [details](https://frontatlas.com/items/unsplash/)
 - [Videvo](https://www.magnific.com/videos) · [details](https://frontatlas.com/items/videvo/)
 - [Wannapik](https://wannapik.com/) · [details](https://frontatlas.com/items/wannapik/)
+- [Webfont](https://webfontapp.com/) · [details](https://frontatlas.com/items/webfontapp/)
 - [Zoommy](https://zoommyapp.com/) · [details](https://frontatlas.com/items/zoommy/)
 - [Zwicon](https://zwicon.com/) · [details](https://frontatlas.com/items/zwicon/)
 - [ぱくたそ](https://www.pakutaso.com/) · [details](https://frontatlas.com/items/pakutaso/)
@@ -2865,6 +2869,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [css-doodle](https://css-doodle.com/) · [details](https://frontatlas.com/items/css-doodle/)
 - [DesignEvo](https://www.designevo.com/) · [details](https://frontatlas.com/items/designevo/)
 - [Device Shots](https://deviceshots.com/) · [details](https://frontatlas.com/items/device-shots/)
+- [Dimmy.club](https://dimmy.club/) · [details](https://frontatlas.com/items/dimmy-club/)
 - [Drama](https://www.drama.app/) · [details](https://frontatlas.com/items/drama/)
 - [DYNO Mapper](https://dynomapper.com/) · [details](https://frontatlas.com/items/dyno-mapper/)
 - [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/) · License: MIT · [details](https://frontatlas.com/items/fancy-border-radius/)
@@ -2924,6 +2929,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [SVG Backgrounds](https://www.svgbackgrounds.com/) · [details](https://frontatlas.com/items/svg-backgrounds/)
 - [Tail Lens](https://www.taillens.io/) · [details](https://frontatlas.com/items/tail-lens/)
 - [Tailwind Play](https://play.tailwindcss.com) · [details](https://frontatlas.com/items/tailwind-play/)
+- [Toolabs DSM](https://toolabs.com/) · [details](https://frontatlas.com/items/toolabs/)
 - [Typeface](https://typefaceapp.com/) · [details](https://frontatlas.com/items/typeface-app/)
 - [Upscayl](https://upscayl.org/) · License: AGPL-3.0 · [details](https://frontatlas.com/items/upscayl/)
 - [UXPin](https://www.uxpin.com/) · [details](https://frontatlas.com/items/uxpin/)
