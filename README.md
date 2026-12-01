@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (2006 entries).
+Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (2017 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,7 +34,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (11)
 - [AI services & models](#ai-services--models) (15)
 - [CLI tools](#cli-tools) (10)
-- [UI components](#ui-components) (1124)
+- [UI components](#ui-components) (1135)
 - [Libraries](#libraries) (389)
 - [GitHub repositories](#github-repositories) (161)
 - [Motion & animation](#motion--animation) (25)
@@ -263,6 +263,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Blockforge](https://blockforge.terravidhal.me) · [details](https://frontatlas.com/items/blockforge/)
 - [blocks.so](https://blocks.so) · License: MIT · [details](https://frontatlas.com/items/blocks-so/)
 - [BlockSuite](https://blocksuite.io) · License: MPL-2.0 · `git clone https://github.com/toeverything/blocksuite` · [details](https://frontatlas.com/items/blocksuite/)
+- [Blode UI](https://blode.co/ui) · License: MIT · [details](https://frontatlas.com/items/blode-ui/)
 - [BoardUI](https://www.boardui.com) · License: MIT · `git clone https://github.com/BoardUI/boardui` · [details](https://frontatlas.com/items/boardui/)
 - [Bojler](https://bojler.slicejack.com) · License: MIT · `git clone https://github.com/Slicejack/bojler` · [details](https://frontatlas.com/items/bojler/)
 - [BoldKit](https://boldkit.dev) · License: MIT · [details](https://frontatlas.com/items/boldkit/)
@@ -359,6 +360,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Dave Klein](https://diklein.com/components) · License: MIT · [details](https://frontatlas.com/items/diklein/)
 - [David AI](https://www.creative-tim.com/david-ui) · License: MIT · `npm i david-ai` · [details](https://frontatlas.com/items/david-ai/)
 - [DavinciUI](https://davinciui.com) · License: MIT · [details](https://frontatlas.com/items/davinciui/)
+- [Delego registry](https://github.com/Delego-Dev/registry) · License: MIT · [details](https://frontatlas.com/items/delego-registry/)
 - [Delta](https://deltacomponents.dev) · [details](https://frontatlas.com/items/delta/)
 - [Delta UI](https://deltaui.vercel.app) · [details](https://frontatlas.com/items/delta-ui/)
 - [dentil](https://www.dentil.dev) · [details](https://frontatlas.com/items/dentil/)
@@ -569,6 +571,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [kbar](https://kbar.vercel.app) · License: MIT · `npm i kbar` · [details](https://frontatlas.com/items/kbar/)
 - [Keen Dashboards](http://keen.github.io/dashboards/) · License: MIT · `git clone https://github.com/keen/dashboards` · [details](https://frontatlas.com/items/keen-dashboards/)
 - [Keep React](https://keep-react-pi.vercel.app) · License: MIT · `npm i keep-react` · [details](https://frontatlas.com/items/keep-react/)
+- [Kette Design Community](https://github.com/getitdone-gmbh/kette-design-community) · License: MIT · [details](https://frontatlas.com/items/kette-design-community/)
 - [Keyframery](https://keyframery.com) · License: MIT · [details](https://frontatlas.com/items/keyframery/)
 - [KeyframeUI](https://keyframeui.com) · [details](https://frontatlas.com/items/keyframeui/)
 - [Keyline Icons](https://keylineicons.com) · License: MIT · [details](https://frontatlas.com/items/keyline/)
@@ -639,6 +642,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Material Table](https://material-table.com) · License: MIT · `npm i material-table` · [details](https://frontatlas.com/items/material-table/)
 - [Material Tailwind](https://material-tailwind.com/) · License: MIT · `npm i @material-tailwind/react` · [details](https://frontatlas.com/items/material-tailwind/)
 - [Material Web](https://material-web.dev) · License: Apache-2.0 · `npm i @material/web` · [details](https://frontatlas.com/items/material-web/)
+- [materialcn](https://github.com/guillermo-rebolledo/materialcn) · License: MIT · [details](https://frontatlas.com/items/materialcn/)
 - [Materialize](https://materializecss.com) · License: MIT · `npm i materialize-css` · [details](https://frontatlas.com/items/materialize/)
 - [MCP Blocks UI](https://mcpblocks.dev) · [details](https://frontatlas.com/items/mcpblocks/)
 - [MDB Angular UI Kit](https://mdbootstrap.com/docs/angular/) · `git clone https://github.com/mdbootstrap/mdb-angular-ui-kit` · [details](https://frontatlas.com/items/mdb-angular-ui-kit/)
@@ -735,6 +739,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Observable Plot](https://observablehq.github.io/plot/) · License: ISC · `npm i @observablehq/plot` · [details](https://frontatlas.com/items/observable-plot/)
 - [Odyssey UI](https://www.odysseyui.com/docs) · [details](https://frontatlas.com/items/odysseyui/)
 - [ogimagecn](https://www.ogimagecn.com) · License: MIT · [details](https://frontatlas.com/items/ogimagecn/)
+- [OIDC UI](https://ui.shadcn.com/oidc) · [details](https://frontatlas.com/items/oidc-ui/)
 - [Onborda](https://onborda.dev) · License: MIT · `npm i onborda` · [details](https://frontatlas.com/items/onborda/)
 - [onchain-ui](https://onchain-ui.dev) · License: MIT · [details](https://frontatlas.com/items/onchain-ui/)
 - [Onsen UI](https://onsen.io/) · License: Apache-2.0 · `npm i onsenui` · [details](https://frontatlas.com/items/onsenui/)
@@ -743,6 +748,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Open Web Components](https://open-wc.org/) · License: MIT · `git clone https://github.com/open-wc/open-wc` · [details](https://frontatlas.com/items/open-wc/)
 - [open-claude-ui](https://openclaudeui.com) · License: MIT · `git clone https://github.com/Caho1/open-claude-ui` · [details](https://frontatlas.com/items/open-claude-ui/)
 - [OpenMirai](https://www.openmirai.dev) · [details](https://frontatlas.com/items/openmirai/)
+- [openstatus registry](https://www.openstatus.dev/registry) · License: AGPL-3.0 · [details](https://frontatlas.com/items/openstatus-registry/)
 - [Optics](https://optics.agusmayol.com.ar) · License: MIT · [details](https://frontatlas.com/items/optics/)
 - [Orbit](https://github.com/kiwicom/orbit) · License: MIT · `npm i @kiwicom/orbit-components` · [details](https://frontatlas.com/items/kiwicom-orbit/)
 - [OrganUI](https://organui.com) · License: MIT · [details](https://frontatlas.com/items/organui/)
@@ -784,6 +790,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [PlopUI](https://plopui.com) · License: MIT · [details](https://frontatlas.com/items/plopui/)
 - [Plotcn](https://plotcn.vercel.app) · License: MIT · [details](https://frontatlas.com/items/plotcn/)
 - [PluginUI](https://pluginui.com) · [details](https://frontatlas.com/items/pluginui/)
+- [pmndrs design system](https://pmndrs.github.io/design-system/) · License: MIT · [details](https://frontatlas.com/items/pmndrs-design-system/)
 - [PNotify](https://sciactive.com/pnotify/) · License: Apache-2.0 · `npm i pnotify` · [details](https://frontatlas.com/items/pnotify/)
 - [PO UI](https://po-ui.io) · License: MIT · `npm i @po-ui/ng-components` · [details](https://frontatlas.com/items/po-angular/)
 - [PolicyStack](https://www.policystack.dev) · [details](https://frontatlas.com/items/openpolicy/)
@@ -1121,6 +1128,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [The Gridcn](https://thegridcn.com) · [details](https://frontatlas.com/items/thegridcn/)
 - [themes.dev UI](https://www.themes.dev/ui/) · License: MIT · [details](https://frontatlas.com/items/themesdev/)
 - [threecn](https://threecn.dev) · License: MIT · [details](https://frontatlas.com/items/threecn/)
+- [Tile UI](https://github.com/zmide/tile-ui) · License: MIT · [details](https://frontatlas.com/items/tile-ui/)
 - [tiny-swiper](https://tiny-swiper.js.org) · `npm i tiny-swiper` · [details](https://frontatlas.com/items/tiny-swiper/)
 - [TinyVue](https://opentiny.design/tiny-vue) · License: MIT · `git clone https://github.com/opentiny/tiny-vue` · [details](https://frontatlas.com/items/tiny-vue/)
 - [toc-cn](https://tocn.vercel.app) · [details](https://frontatlas.com/items/toc-cn/)
@@ -1175,6 +1183,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Vadivam](https://vadivam.praveenjuge.com) · License: MIT · [details](https://frontatlas.com/items/vadivam/)
 - [Vanilla Calendar Pro](https://vanilla-calendar.pro) · License: MIT · `npm i vanilla-calendar-pro` · [details](https://frontatlas.com/items/vanilla-calendar-pro/)
 - [Varlet](https://varletjs.org) · License: MIT · `npm i @varlet/ui` · [details](https://frontatlas.com/items/varlet/)
+- [Vectorstudio UI](https://github.com/vectorstudio-ir/ui) · License: MIT · [details](https://frontatlas.com/items/vectorstudio-ui/)
 - [Vega-Lite](https://vega.github.io/vega-lite/) · License: BSD-3-Clause · `npm i vega-lite` · [details](https://frontatlas.com/items/vega-lite/)
 - [VeloBits UI](https://ui.velobits.dev) · [details](https://frontatlas.com/items/velobits/)
 - [Velora UI](https://velora.colorlib.com) · License: MIT · [details](https://frontatlas.com/items/velora/)
@@ -1271,9 +1280,11 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Yamada UI](https://yamada-ui.com) · License: MIT · `npm i @yamada-ui/react` · [details](https://frontatlas.com/items/yamada-ui/)
 - [Yi UI](https://yiui.dev) · License: MIT · [details](https://frontatlas.com/items/yiui/)
 - [Yoopta Editor](https://github.com/yoopta-editor/Yoopta-Editor) · License: MIT · `npm i @yoopta/editor` · [details](https://frontatlas.com/items/yoopta-editor/)
+- [yukihi design system](https://github.com/yukihito-jokyu/design-system) · License: MIT · [details](https://frontatlas.com/items/yukihi-design-system/)
 - [Zag](http://zagjs.com) · License: MIT · `npm i @zag-js/core` · [details](https://frontatlas.com/items/zag-js/)
 - [ZardUI](https://www.zardui.com) · License: MIT · `git clone https://github.com/zard-ui/zardui` · [details](https://frontatlas.com/items/zardui/)
 - [Zarm](https://zarm.design) · License: MIT · `git clone https://github.com/ZhongAnTech/zarm` · [details](https://frontatlas.com/items/zarm/)
+- [Zeno Shadcn Editor](https://github.com/zeno-admin/shadcn-editor) · [details](https://frontatlas.com/items/zeno-shadcn-editor/)
 - [Zent](https://youzan.github.io/zent) · License: MIT · `git clone https://github.com/youzan/zent` · [details](https://frontatlas.com/items/zent/)
 - [Zippystarter](https://zippystarter.com) · [details](https://frontatlas.com/items/zippystarter/)
 - [ZRender](https://ecomfe.github.io/zrender-doc/public/) · License: BSD-3-Clause · `npm i zrender` · [details](https://frontatlas.com/items/zrender/)
