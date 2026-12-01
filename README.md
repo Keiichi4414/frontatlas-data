@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-01** (3291 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3292 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -41,7 +41,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [3D & shaders](#3d--shaders) (20)
 - [Color](#color) (65)
 - [Fonts](#fonts) (38)
-- [Icons & assets](#icons--assets) (118)
+- [Icons & assets](#icons--assets) (119)
 - [Generators](#generators) (118)
 - [Galleries](#galleries) (146)
 - [Trend sources](#trend-sources) (41)
@@ -248,7 +248,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [AlloyEditor](http://alloyeditor.com) · License: LGPL-3.0 · `npm i alloyeditor` · [details](https://frontatlas.com/items/alloy-editor/)
 - [amapcn](https://map.ling.pub) · License: MIT · [details](https://frontatlas.com/items/amap/)
 - [amarjay ui](https://ui.amarjay.com) · [details](https://frontatlas.com/items/amarjay-ui/)
-- [amicro](https://amicro.vercel.app) · [details](https://frontatlas.com/items/amicro/)
+- [amicro](https://amicro.dev/) · [details](https://frontatlas.com/items/amicro/)
 - [Amplo](https://amplo.ale.design) · License: MIT · [details](https://frontatlas.com/items/amplo/)
 - [Angular Material](https://material.angular.dev) · License: MIT · `npm i @angular/material` · [details](https://frontatlas.com/items/angular-components/)
 - [Animal Island UI](https://guokaigdg.github.io/animal-island-ui/) · License: MIT · `npm i animal-island-ui` · [details](https://frontatlas.com/items/animal-island-ui/)
@@ -3040,6 +3040,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Unminus](https://www.unminus.com/) · [details](https://frontatlas.com/items/unminus/)
 - [Unsplash](https://unsplash.com/) · [details](https://frontatlas.com/items/unsplash/)
 - [UXWing](https://uxwing.com/) · [details](https://frontatlas.com/items/uxwing/)
+- [Videezy](https://www.videezy.com/) · [details](https://frontatlas.com/items/videezy/)
 - [Videvo](https://www.magnific.com/videos) · [details](https://frontatlas.com/items/videvo/)
 - [Wannapik](https://wannapik.com/) · [details](https://frontatlas.com/items/wannapik/)
 - [Webfont](https://webfontapp.com/) · [details](https://frontatlas.com/items/webfontapp/)
