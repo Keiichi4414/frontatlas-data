@@ -1,7 +1,7 @@
 {
  "name": "FRONT ATLAS",
  "url": "https://frontatlas.com/",
- "count": 3023,
+ "count": 3033,
  "checked_on": "2026-12-01",
  "data_license": "CC-BY-4.0",
  "data_license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -2473,6 +2473,36 @@
     "3d"
    ],
    "tech": [],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "amicro",
+   "name": "amicro",
+   "url": "https://amicro.vercel.app",
+   "page": "https://frontatlas.com/items/amicro/",
+   "what": "Motion で動かす、小さな動きの部品を集めた物。",
+   "note": "画面に小さな動きを足したい時に向く。",
+   "kind": [
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "motion"
+   ],
+   "tech": [
+    "shadcn",
+    "react",
+    "motion"
+   ],
    "price": [
     "free"
    ],
@@ -17833,6 +17863,34 @@
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {
+   "id": "elevenlabs-ui-shadcn",
+   "name": "ElevenLabs UI",
+   "url": "https://ui.elevenlabs.io",
+   "page": "https://frontatlas.com/items/elevenlabs-ui-shadcn/",
+   "what": "AI 担当者や音声まわりの部品集。",
+   "note": "音声の再生・波形・会話の画面を作る時に向く。",
+   "kind": [
+    "ui-components"
+   ],
+   "use": [
+    "components"
+   ],
+   "tech": [
+    "shadcn",
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
    "id": "elsecase",
    "name": "Elsecase",
    "url": "https://elsecase.vercel.app",
@@ -23107,6 +23165,35 @@
    "license": "MIT",
    "install": "",
    "repo": "slarity/gamekit-ui",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "gamifykit",
+   "name": "GamifyKit",
+   "url": "https://gamifykit.com",
+   "page": "https://frontatlas.com/items/gamifykit/",
+   "what": "ゲームのような仕掛けを画面に足す部品を shadcn に継ぎ足す集まり。",
+   "note": "見た目は shadcn の延長なので、既存の画面になじませやすい。",
+   "kind": [
+    "ui-components",
+    "github-repo"
+   ],
+   "use": [
+    "components"
+   ],
+   "tech": [
+    "shadcn",
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "gamifykit/ui",
    "npm": "",
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
@@ -34299,6 +34386,29 @@
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {
+   "id": "manypixels-gallery",
+   "name": "ManyPixels Gallery",
+   "url": "https://gallery.manypixels.co/",
+   "page": "https://frontatlas.com/items/manypixels-gallery/",
+   "what": "ウェブサイト向けのイラストを配る、ManyPixels の素材集。",
+   "note": "色を選んで書き出せる。",
+   "kind": [
+    "asset"
+   ],
+   "use": [
+    "asset"
+   ],
+   "tech": [],
+   "price": [],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
    "id": "map-chart-noegnh",
    "name": "Map Chart",
    "url": "https://github.com/noeGnh/map-chart",
@@ -41672,6 +41782,35 @@
    "install": "npm i ossos",
    "repo": "sketchpunklabs/ossos",
    "npm": "ossos",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "oui",
+   "name": "Oui",
+   "url": "https://oui.mw10013.workers.dev",
+   "page": "https://frontatlas.com/items/oui/",
+   "what": "React Aria の部品に shadcn の性格を持たせた部品集。",
+   "note": "shadcn と並べて使える。React Aria を使いたい人向け。2025年が最後の更新。",
+   "kind": [
+    "ui-components",
+    "github-repo"
+   ],
+   "use": [
+    "components"
+   ],
+   "tech": [
+    "shadcn",
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "mw10013/oui",
+   "npm": "",
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {
@@ -59536,6 +59675,36 @@
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {
+   "id": "shadcn-kanban-board",
+   "name": "Shadcn Kanban Board",
+   "url": "https://www.shadcn-kanban-board.com/",
+   "page": "https://frontatlas.com/items/shadcn-kanban-board/",
+   "what": "カードを動かして進み具合を見せる、かんばん板の部品。",
+   "note": "業務用の画面の土台にできる。",
+   "kind": [
+    "ui-components",
+    "github-repo"
+   ],
+   "use": [
+    "components",
+    "dashboard"
+   ],
+   "tech": [
+    "shadcn",
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "",
+   "repo": "janhesters/shadcn-kanban-board",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
    "id": "shadcn-landing-page",
    "name": "Shadcn Landing Page",
    "url": "https://shadcn-landing-page.vercel.app",
@@ -63891,6 +64060,66 @@
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {
+   "id": "sona-ui",
+   "name": "Sona UI",
+   "url": "https://sonaui.com",
+   "page": "https://frontatlas.com/items/sona-ui/",
+   "what": "React と Tailwind で作った、見た目の整った部品集。",
+   "note": "基本の部品を見た目よく揃えたい時に向く。",
+   "kind": [
+    "ui-components"
+   ],
+   "use": [
+    "components"
+   ],
+   "tech": [
+    "shadcn",
+    "react",
+    "tailwind"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "sonner",
+   "name": "Sonner",
+   "url": "https://sonner.emilkowal.ski",
+   "page": "https://frontatlas.com/items/sonner/",
+   "what": "見た目が整った、React の通知（トースト）部品。",
+   "note": "react-notifications-component の後継。設定が少なく、shadcn/ui でも標準で使われる。",
+   "kind": [
+    "library",
+    "github-repo",
+    "ui-components"
+   ],
+   "use": [
+    "components",
+    "library",
+    "motion"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i sonner",
+   "repo": "emilkowalski/sonner",
+   "npm": "sonner",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
    "id": "soonish",
    "name": "soonish",
    "url": "https://soonish.rushikeshmahajan.com",
@@ -65648,6 +65877,29 @@
    "license": "",
    "install": "",
    "repo": "vercel/streamdown",
+   "npm": "",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "streamline-emojis",
+   "name": "Streamline Emojis",
+   "url": "https://www.streamlinehq.com/emojis",
+   "page": "https://frontatlas.com/items/streamline-emojis/",
+   "what": "Streamline が配る、絵文字風のイラストとアイコンの素材集。",
+   "note": "同じ作りの絵柄がそろっているので、画面の中の記号を統一しやすい。",
+   "kind": [
+    "asset"
+   ],
+   "use": [
+    "asset"
+   ],
+   "tech": [],
+   "price": [],
+   "ai": [],
+   "works_with": [],
+   "license": "",
+   "install": "",
+   "repo": "",
    "npm": "",
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
@@ -76047,6 +76299,35 @@
    "install": "npm i @varlet/ui",
    "repo": "varletjs/varlet",
    "npm": "@varlet/ui",
+   "checked_at": "2026-12-01T05:29:25.078Z"
+  },
+  {
+   "id": "vaul",
+   "name": "Vaul",
+   "url": "https://vaul.emilkowal.ski",
+   "page": "https://frontatlas.com/items/vaul/",
+   "what": "指でつかんで動かせる、React の下から出る引き出し部品。",
+   "note": "Radix のダイアログを土台にし、スマホ画面のような引き出しを作れる。2025年から更新は止まっている。",
+   "kind": [
+    "ui-components",
+    "github-repo"
+   ],
+   "use": [
+    "components",
+    "mobile"
+   ],
+   "tech": [
+    "react"
+   ],
+   "price": [
+    "free"
+   ],
+   "ai": [],
+   "works_with": [],
+   "license": "MIT",
+   "install": "npm i vaul",
+   "repo": "emilkowalski/vaul",
+   "npm": "vaul",
    "checked_at": "2026-12-01T05:29:25.078Z"
   },
   {

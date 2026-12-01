@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (3023 entries).
+Every entry is checked for liveness each day on [frontatlas.com](https://frontatlas.com/). Dead links are removed there. This repository is a snapshot of that list as of **2026-12-01** (3033 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,14 +34,14 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (13)
 - [AI services & models](#ai-services--models) (31)
 - [CLI tools](#cli-tools) (15)
-- [UI components](#ui-components) (1744)
+- [UI components](#ui-components) (1752)
 - [Libraries](#libraries) (499)
 - [GitHub repositories](#github-repositories) (206)
 - [Motion & animation](#motion--animation) (31)
 - [3D & shaders](#3d--shaders) (17)
 - [Color](#color) (45)
 - [Fonts](#fonts) (27)
-- [Icons & assets](#icons--assets) (72)
+- [Icons & assets](#icons--assets) (74)
 - [Generators](#generators) (97)
 - [Galleries](#galleries) (117)
 - [Trend sources](#trend-sources) (38)
@@ -236,6 +236,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [AlloyEditor](http://alloyeditor.com) · License: LGPL-3.0 · `npm i alloyeditor` · [details](https://frontatlas.com/items/alloy-editor/)
 - [amapcn](https://map.ling.pub) · License: MIT · [details](https://frontatlas.com/items/amap/)
 - [amarjay ui](https://ui.amarjay.com) · [details](https://frontatlas.com/items/amarjay-ui/)
+- [amicro](https://amicro.vercel.app) · [details](https://frontatlas.com/items/amicro/)
 - [Amplo](https://amplo.ale.design) · License: MIT · [details](https://frontatlas.com/items/amplo/)
 - [Angular Material](https://material.angular.dev) · License: MIT · `npm i @angular/material` · [details](https://frontatlas.com/items/angular-components/)
 - [Animal Island UI](https://guokaigdg.github.io/animal-island-ui/) · License: MIT · `npm i animal-island-ui` · [details](https://frontatlas.com/items/animal-island-ui/)
@@ -515,6 +516,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Element3](https://e3.shengxinjing.cn/) · License: MIT · `npm i element3` · [details](https://frontatlas.com/items/element3/)
 - [Elements](https://www.tryelements.dev) · License: MIT · [details](https://frontatlas.com/items/elements/)
 - [ElevenLabs UI](https://github.com/elevenlabs/ui) · License: MIT · `git clone https://github.com/elevenlabs/ui` · [details](https://frontatlas.com/items/elevenlabs-ui/)
+- [ElevenLabs UI](https://ui.elevenlabs.io) · [details](https://frontatlas.com/items/elevenlabs-ui-shadcn/)
 - [Elsecase](https://elsecase.vercel.app) · License: MIT · [details](https://frontatlas.com/items/elsecase/)
 - [embedz](https://github.com/embedz/embedz) · License: MIT · `npm i @embedz/svelte` · [details](https://frontatlas.com/items/embedz/)
 - [Emblor](https://github.com/JaleelB/emblor) · License: MIT · `npm i emblor` · [details](https://frontatlas.com/items/emblor/)
@@ -610,6 +612,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Fusion Design](https://fusion.design) · License: MIT · `npm i @alifd/next` · [details](https://frontatlas.com/items/alibaba-fusion-next/)
 - [GAIA UI](https://ui.heygaia.io) · [details](https://frontatlas.com/items/gaia/)
 - [GameKit UI](https://gamekitui.com) · License: MIT · [details](https://frontatlas.com/items/gamekitui/)
+- [GamifyKit](https://gamifykit.com) · License: MIT · [details](https://frontatlas.com/items/gamifykit/)
 - [Gamma UI](https://www.gammaui.com) · License: MIT · [details](https://frontatlas.com/items/gammaui/)
 - [Gauge UI](https://www.gauge-ui.dev) · License: MIT · [details](https://frontatlas.com/items/gauge-ui/)
 - [gc-solid](https://binnodon.github.io/gc-solid-ui) · [details](https://frontatlas.com/items/gc-solid/)
@@ -958,6 +961,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [OrganUI](https://organui.com) · License: MIT · [details](https://frontatlas.com/items/organui/)
 - [Origin UI Vue](https://originui-vue.pages.dev/) · [details](https://frontatlas.com/items/originui-vue/)
 - [Oruga](https://oruga-ui.com) · License: MIT · `npm i @oruga-ui/oruga-next` · [details](https://frontatlas.com/items/oruga/)
+- [Oui](https://oui.mw10013.workers.dev) · License: MIT · [details](https://frontatlas.com/items/oui/)
 - [Ouro UI](https://ui.ouroboros.bot) · License: MIT · [details](https://frontatlas.com/items/ouro/)
 - [OverlayScrollbars](https://kingsora.github.io/OverlayScrollbars) · License: MIT · `npm i overlayscrollbars` · [details](https://frontatlas.com/items/overlayscrollbars/)
 - [overtrue/ui](https://ui.overtrue.xyz) · [details](https://frontatlas.com/items/overtrue/)
@@ -1349,6 +1353,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Shadcn Hooks](https://shadcn-hooks.com) · License: MIT · [details](https://frontatlas.com/items/shadcnhooks/)
 - [Shadcn Icon Picker](https://icon-picker.alan-courtois.fr/) · License: MIT · [details](https://frontatlas.com/items/shadcn-icon-picker/)
 - [shadcn Image Cropper](https://shadcn-image-cropper.vercel.app) · `git clone https://github.com/sujjeee/shadcn-image-cropper` · [details](https://frontatlas.com/items/shadcn-image-cropper/)
+- [Shadcn Kanban Board](https://www.shadcn-kanban-board.com/) · License: MIT · [details](https://frontatlas.com/items/shadcn-kanban-board/)
 - [Shadcn Landing Page](https://shadcn-landing-page.vercel.app) · License: MIT · `git clone https://github.com/leoMirandaa/shadcn-landing-page` · [details](https://frontatlas.com/items/shadcn-landing-page/)
 - [Shadcn Landing Page（nobruf 版）](https://shadcn-landing-page-livid.vercel.app) · License: MIT · `git clone https://github.com/nobruf/shadcn-landing-page` · [details](https://frontatlas.com/items/shadcn-landing-page-nobruf/)
 - [Shadcn Linear Combobox](https://shadcn-linear-combobox.vercel.app) · `git clone https://github.com/damianricobelli/shadcn-linear-combobox` · [details](https://frontatlas.com/items/shadcn-linear-combobox/)
@@ -1450,6 +1455,8 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [SolDevelo Registry](https://registry.soldevelo.com) · License: MIT · [details](https://frontatlas.com/items/soldevelo/)
 - [Solid Glass](https://deeplethe.github.io/solid-glass) · License: MIT · `git clone https://github.com/deeplethe/solid-glass` · [details](https://frontatlas.com/items/solid-glass/)
 - [Solid UI](https://www.solid-ui.com) · `git clone https://github.com/stefan-karger/solid-ui` · [details](https://frontatlas.com/items/solid-ui/)
+- [Sona UI](https://sonaui.com) · [details](https://frontatlas.com/items/sona-ui/)
+- [Sonner](https://sonner.emilkowal.ski) · License: MIT · `npm i sonner` · [details](https://frontatlas.com/items/sonner/)
 - [soonish](https://soonish.rushikeshmahajan.com) · License: MIT · [details](https://frontatlas.com/items/soonish/)
 - [Sora UI](https://ui.soralabs.studio) · [details](https://frontatlas.com/items/soralabs/)
 - [Sortable（sadmann7）](https://diceui.com/docs/components/base/sortable) · License: MIT · `git clone https://github.com/sadmann7/sortable` · [details](https://frontatlas.com/items/sortable-sadmann7/)
@@ -1673,6 +1680,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Vadivam](https://vadivam.praveenjuge.com) · License: MIT · [details](https://frontatlas.com/items/vadivam/)
 - [Vanilla Calendar Pro](https://vanilla-calendar.pro) · License: MIT · `npm i vanilla-calendar-pro` · [details](https://frontatlas.com/items/vanilla-calendar-pro/)
 - [Varlet](https://varletjs.org) · License: MIT · `npm i @varlet/ui` · [details](https://frontatlas.com/items/varlet/)
+- [Vaul](https://vaul.emilkowal.ski) · License: MIT · `npm i vaul` · [details](https://frontatlas.com/items/vaul/)
 - [VCalendar](https://vcalendar.io/) · License: MIT · `npm i v-calendar` · [details](https://frontatlas.com/items/v-calendar/)
 - [Vectorstudio UI](https://github.com/vectorstudio-ir/ui) · License: MIT · [details](https://frontatlas.com/items/vectorstudio-ui/)
 - [Vega-Lite](https://vega.github.io/vega-lite/) · License: BSD-3-Clause · `npm i vega-lite` · [details](https://frontatlas.com/items/vega-lite/)
@@ -2807,6 +2815,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Magdeleine](https://magdeleine.co/) · [details](https://frontatlas.com/items/magdeleine/)
 - [Magnific アイコン](https://www.magnific.com/icons) · [details](https://frontatlas.com/items/magnific-icons/)
 - [Magnific モックアップ](https://www.magnific.com/mockups) · [details](https://frontatlas.com/items/magnific-mockups/)
+- [ManyPixels Gallery](https://gallery.manypixels.co/) · [details](https://frontatlas.com/items/manypixels-gallery/)
 - [Material Icons Library for Figma](https://www.pixsellz.io/material-icons-library) · [details](https://frontatlas.com/items/pixsellz-material-icons/)
 - [Mixkit](https://mixkit.co/) · [details](https://frontatlas.com/items/mixkit/)
 - [Mockup World](https://www.mockupworld.co/) · [details](https://frontatlas.com/items/mockup-world/)
@@ -2832,6 +2841,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Startup Stock Photos](https://startupstockphotos.com/) · [details](https://frontatlas.com/items/startup-stock-photos/)
 - [StockSnap](https://stocksnap.io/) · [details](https://frontatlas.com/items/stocksnap/)
 - [Storyset](https://storyset.com/) · [details](https://frontatlas.com/items/storyset/)
+- [Streamline Emojis](https://www.streamlinehq.com/emojis) · [details](https://frontatlas.com/items/streamline-emojis/)
 - [Styled Stock](https://styledstock.co/) · [details](https://frontatlas.com/items/styled-stock/)
 - [SVG Repo](https://www.svgrepo.com/) · [details](https://frontatlas.com/items/svg-repo/)
 - [Tabler Icons](https://tabler.io/icons) · License: MIT · [details](https://frontatlas.com/items/tabler-icons/)
