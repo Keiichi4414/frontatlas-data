@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3553 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3552 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,7 +34,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (18)
 - [AI services & models](#ai-services--models) (40)
 - [CLI tools](#cli-tools) (15)
-- [UI components](#ui-components) (1822)
+- [UI components](#ui-components) (1821)
 - [Libraries](#libraries) (535)
 - [GitHub repositories](#github-repositories) (227)
 - [Motion & animation](#motion--animation) (50)
@@ -1671,7 +1671,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Tailwind Builder](https://tailwindbuilder.ai/) · [details](https://frontatlas.com/items/tailwind-builder/)
 - [Tailwind Components](https://www.creative-tim.com/twcomponents/) · [details](https://frontatlas.com/items/twcomponents/)
 - [Tailwind Landing Page Template](https://cruip.com) · License: GPL-3.0 · `git clone https://github.com/cruip/tailwind-landing-page-template` · [details](https://frontatlas.com/items/tailwind-landing-page-template/)
-- [Tailwind Plus（旧 Tailwind UI）](https://tailwindcss.com/plus) · [details](https://frontatlas.com/items/tailwind-plus/)
 - [tailwind-bootstrap-grid](https://tailwind-bootstrap-grid.netlify.app) · License: MIT · `npm i tailwind-bootstrap-grid` · [details](https://frontatlas.com/items/tailwind-bootstrap-grid/)
 - [tailwind-merge](https://github.com/dcastil/tailwind-merge) · License: MIT · `npm i tailwind-merge` · [details](https://frontatlas.com/items/tailwind-merge/)
 - [TailwindFlex](https://tailwindflex.com/) · [details](https://frontatlas.com/items/tailwind-flex/)

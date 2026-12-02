@@ -1,7 +1,7 @@
 {
  "name": "FRONT ATLAS",
  "url": "https://frontatlas.com/",
- "count": 3553,
+ "count": 3552,
  "checked_on": "2026-12-02",
  "data_license": "CC-BY-4.0",
  "data_license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -81520,38 +81520,6 @@
    ],
    "price": [
     "free"
-   ],
-   "ai": [],
-   "works_with": [],
-   "license": "",
-   "install": "",
-   "repo": "",
-   "npm": "",
-   "checked_at": "2026-12-01T18:27:52.805Z"
-  },
-  {
-   "id": "tailwind-plus",
-   "name": "Tailwind Plus（旧 Tailwind UI）",
-   "url": "https://tailwindcss.com/plus",
-   "page": "https://frontatlas.com/items/tailwind-plus/",
-   "what": "Tailwind 公式の有料部品・テンプレ・Catalyst",
-   "note": "Tailwind CSS 公式の有料の部品・テンプレート集。2026-09-09 に新しい申し込みを終え、今の会員だけが使える。",
-   "kind": [
-    "ui-components"
-   ],
-   "use": [
-    "hero",
-    "parts",
-    "components"
-   ],
-   "tech": [
-    "react",
-    "vue",
-    "tailwind",
-    "html-css"
-   ],
-   "price": [
-    "paid"
    ],
    "ai": [],
    "works_with": [],
