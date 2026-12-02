@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3552 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-02** (3550 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,14 +34,14 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (18)
 - [AI services & models](#ai-services--models) (40)
 - [CLI tools](#cli-tools) (15)
-- [UI components](#ui-components) (1821)
+- [UI components](#ui-components) (1820)
 - [Libraries](#libraries) (535)
 - [GitHub repositories](#github-repositories) (227)
 - [Motion & animation](#motion--animation) (50)
 - [3D & shaders](#3d--shaders) (23)
 - [Color](#color) (93)
 - [Fonts](#fonts) (52)
-- [Icons & assets](#icons--assets) (172)
+- [Icons & assets](#icons--assets) (171)
 - [Generators](#generators) (165)
 - [Galleries](#galleries) (166)
 - [Trend sources](#trend-sources) (46)
@@ -1047,7 +1047,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Pajamas Design System](https://design.gitlab.com/) · [details](https://frontatlas.com/items/gitlab-pajamas/)
 - [Palette/UI](https://paletteui.xyz) · [details](https://frontatlas.com/items/paletteui/)
 - [Palmglow](https://palmglow.dev/) · [details](https://frontatlas.com/items/palmglow/)
-- [Pane](https://pane.theui.company) · License: MIT · [details](https://frontatlas.com/items/pane/)
 - [Panelo UI](https://www.paneloui.com) · License: MIT · [details](https://frontatlas.com/items/panelo/)
 - [PanelUI](https://panelui.dev/docs/web) · License: MIT · [details](https://frontatlas.com/items/panelui/)
 - [Pannellum](https://pannellum.org/) · License: MIT · `npm i pannellum` · [details](https://frontatlas.com/items/pannellum/)
@@ -3215,7 +3214,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Zoommy](https://zoommyapp.com/) · [details](https://frontatlas.com/items/zoommy/)
 - [Zwicon](https://zwicon.com/) · [details](https://frontatlas.com/items/zwicon/)
 - [イラストAC](https://www.ac-illust.com/) · [details](https://frontatlas.com/items/illust-ac/)
-- [いらすとや](https://www.irasutoya.com/) · [details](https://frontatlas.com/items/irasutoya/)
 - [ソコスト](https://soco-st.com/) · [details](https://frontatlas.com/items/soco-st/)
 - [ちょうどいいイラスト](https://tyoudoii-illust.com/) · [details](https://frontatlas.com/items/tyoudoii-illust/)
 - [ぱくたそ](https://www.pakutaso.com/) · [details](https://frontatlas.com/items/pakutaso/)
