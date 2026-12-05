@@ -97037,7 +97037,7 @@
    "url": "https://github.com/wobsoriano/vuemoji-picker",
    "page": "https://frontatlas.com/items/vuemoji-picker/",
    "what": "emoji-picker-element を Vue 2 と 3 で使えるようにした絵文字選びの部品。",
-   "note": "クリックしたときの情報を受け取れる。軽い作りで、Vue 2 と Vue 3 のどちらでも動く。",
+   "note": "2024年12月から更新がない。クリックしたときの情報を受け取れる。軽い作りで、Vue 2 と Vue 3 のどちらでも動く。",
    "kind": [
     "ui-components",
     "library",
