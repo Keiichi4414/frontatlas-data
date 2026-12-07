@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-05** (3549 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-07** (3548 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,12 +34,12 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (18)
 - [AI services & models](#ai-services--models) (40)
 - [CLI tools](#cli-tools) (15)
-- [UI components](#ui-components) (1822)
+- [UI components](#ui-components) (1819)
 - [Libraries](#libraries) (535)
 - [GitHub repositories](#github-repositories) (227)
 - [Motion & animation](#motion--animation) (50)
 - [3D & shaders](#3d--shaders) (23)
-- [Color](#color) (92)
+- [Color](#color) (94)
 - [Fonts](#fonts) (52)
 - [Icons & assets](#icons--assets) (170)
 - [Generators](#generators) (164)
@@ -331,7 +331,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [AwwwardWinning UI](https://awwwardedui.vercel.app) · [details](https://frontatlas.com/items/awwwardedui/)
 - [Babelize](https://elements.babelize.co) · License: MIT · [details](https://frontatlas.com/items/babelize/)
 - [Baklava](https://baklava.design/) · License: MIT · `git clone https://github.com/Trendyol/baklava` · [details](https://frontatlas.com/items/baklava/)
-- [Balick UI](https://ui.balick.me) · License: MIT · [details](https://frontatlas.com/items/balick/)
 - [Ballmac UI](https://ui.ballmac.com) · License: MIT · [details](https://frontatlas.com/items/ballmac/)
 - [BalmUI](https://material.balmjs.com) · License: MIT · `npm i balm-ui` · [details](https://frontatlas.com/items/balm-ui/)
 - [Base UI](https://base-ui.com) · License: MIT · `npm i @base-ui/react` · [details](https://frontatlas.com/items/base-ui/)
@@ -634,7 +633,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Flowrift](https://flowrift.com/) · [details](https://frontatlas.com/items/flowrift/)
 - [FlowUI](https://flowui-registry.vercel.app) · License: MIT · [details](https://frontatlas.com/items/flowui/)
 - [Fluent 2](https://fluent2.microsoft.design/) · [details](https://frontatlas.com/items/fluent-2-design-system/)
-- [Fluent 2 React Kit](https://fluent2-react-kit.graund.io) · [details](https://frontatlas.com/items/fluent2-react-kit/)
 - [Fluent UI](https://storybooks.fluentui.dev/react/) · License: MIT · `npm i @fluentui/react-components` · [details](https://frontatlas.com/items/fluentui/)
 - [Fluent UI Blazor](https://www.fluentui-blazor.net) · License: MIT · `dotnet add package Microsoft.FluentUI.AspNetCore.Components` · [details](https://frontatlas.com/items/fluentui-blazor/)
 - [Fluid Functionalism](https://www.fluidfunctionalism.com) · [details](https://frontatlas.com/items/fluid/)
@@ -1793,7 +1791,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [VeloBits UI](https://ui.velobits.dev) · [details](https://frontatlas.com/items/velobits/)
 - [Velora UI](https://velora.colorlib.com) · License: MIT · [details](https://frontatlas.com/items/velora/)
 - [Vengeance UI](https://www.vengenceui.com) · License: MIT · [details](https://frontatlas.com/items/vengeance-ui/)
-- [VenusUI](https://venusui.com) · License: MIT · [details](https://frontatlas.com/items/venusui/)
 - [Vercel AI Elements](https://elements.ai-sdk.dev) · License: Apache-2.0 · [details](https://frontatlas.com/items/vercel-ai-elements/)
 - [Vercel Labs UI](https://ui-sdk.dev) · License: Apache-2.0 · `npm i @ui-sdk/react` · [details](https://frontatlas.com/items/vercel-labs-ui/)
 - [Verno Studio](https://verno-studio.vercel.app/components) · License: MIT · [details](https://frontatlas.com/items/vernostudio/)
@@ -2942,10 +2939,12 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [CSS ColorVars](https://csscolorvars.github.io) · [details](https://frontatlas.com/items/css-color-vars/)
 - [CSS Variables Editor](https://cssvariables.com) · [details](https://frontatlas.com/items/css-variables-editor/)
 - [Culrs](https://culrs.com/) · [details](https://frontatlas.com/items/culrs/)
+- [Design Seeds](https://www.design-seeds.com/) · [details](https://frontatlas.com/items/design-seeds/)
 - [Easing Gradients](https://larsenwork.com/easing-gradients/) · [details](https://frontatlas.com/items/easing-gradients/)
 - [Eggradients](https://www.eggradients.com/) · [details](https://frontatlas.com/items/eggradients/)
 - [Encycolorpedia](https://encycolorpedia.com/) · [details](https://frontatlas.com/items/encycolorpedia/)
 - [Eva Colors](https://colors.eva.design/) · [details](https://frontatlas.com/items/colors-eva-design/)
+- [Flat UI Color Picker](https://www.flatuicolorpicker.com/) · [details](https://frontatlas.com/items/flatuicolorpicker/)
 - [Flat UI Colors](https://flatuicolors.com/) · [details](https://frontatlas.com/items/flat-ui-colors/)
 - [fullwindcss](https://fullwindcss.com) · [details](https://frontatlas.com/items/fullwindcss/)
 - [Grabient](https://grabient.com/) · [details](https://frontatlas.com/items/grabient/)
@@ -3214,11 +3213,11 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Zondicons](http://www.zondicons.com/) · [details](https://frontatlas.com/items/zondicons/)
 - [Zoommy](https://zoommyapp.com/) · [details](https://frontatlas.com/items/zoommy/)
 - [Zwicon](https://zwicon.com/) · [details](https://frontatlas.com/items/zwicon/)
+- [いらすとや](https://www.irasutoya.com/) · [details](https://frontatlas.com/items/irasutoya/)
 - [ソコスト](https://soco-st.com/) · [details](https://frontatlas.com/items/soco-st/)
 - [ちょうどいいイラスト](https://tyoudoii-illust.com/) · [details](https://frontatlas.com/items/tyoudoii-illust/)
 - [ぱくたそ](https://www.pakutaso.com/) · [details](https://frontatlas.com/items/pakutaso/)
 - [ヒューマンピクトグラム2.0](https://pictogram2.com/) · [details](https://frontatlas.com/items/human-pictogram-2/)
-- [写真AC](https://www.photo-ac.com/) · [details](https://frontatlas.com/items/photo-ac/)
 
 ## Generators
 
