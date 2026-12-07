@@ -2244,7 +2244,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [lucide-motion-vue](https://respeak-io.github.io/lucide-motion-vue/) · `npm i @respeak/lucide-motion-vue` · [details](https://frontatlas.com/items/lucide-motion-vue/)
 - [luma.gl](https://luma.gl) · License: MIT · `npm i @luma.gl/core` · [details](https://frontatlas.com/items/luma-gl/)
 - [Lume](https://lume.io) · License: MIT · `npm i lume` · [details](https://frontatlas.com/items/lume/)
-- [LYGIA](https://lygia.xyz) · License: Prosperity-3.0.0 · `npm i lygia` · [details](https://frontatlas.com/items/lygia/)
+- [LYGIA](https://github.com/patriciogonzalezvivo/lygia) · License: Prosperity-3.0.0 · `npm i lygia` · [details](https://frontatlas.com/items/lygia/)
 - [Macy.js](https://github.com/bigbite/macy.js) · License: MIT · `npm i macy` · [details](https://frontatlas.com/items/macy-js/)
 - [Magic](https://www.minimamente.com/project/magic/) · License: MIT · `npm i magic.css` · [details](https://frontatlas.com/items/magic-css/)
 - [Magnific Popup](https://dimsemenov.com/plugins/magnific-popup/) · License: MIT · `npm i magnific-popup` · [details](https://frontatlas.com/items/magnific-popup/)

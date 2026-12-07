@@ -40987,7 +40987,7 @@
   {
    "id": "lygia",
    "name": "LYGIA",
-   "url": "https://lygia.xyz",
+   "url": "https://github.com/patriciogonzalezvivo/lygia",
    "page": "https://frontatlas.com/items/lygia/",
    "what": "シェーダーの部品を集めた共有ライブラリ。",
    "note": "GLSL や WGSL など複数の言語で同じ部品を使える。ライセンスは個人利用向けと有償に分かれるので、仕事で使う前に確認する。",
