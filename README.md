@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-07** (3595 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-08** (3593 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,7 +34,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (19)
 - [AI services & models](#ai-services--models) (40)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1835)
+- [UI components](#ui-components) (1833)
 - [Libraries](#libraries) (546)
 - [GitHub repositories](#github-repositories) (231)
 - [Motion & animation](#motion--animation) (51)
@@ -628,7 +628,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [FiltersUI](https://filtersui.com) · License: MIT · [details](https://frontatlas.com/items/filtersui/)
 - [fit-screen](https://github.com/jp-liu/fit-screen) · License: MIT · `npm i @fit-screen/vue` · [details](https://frontatlas.com/items/fit-screen/)
 - [flagcn](https://flagcn.dev) · License: MIT · [details](https://frontatlas.com/items/flagcn/)
-- [Flatlogic React Dashboard](https://flatlogic.com/admin-dashboards/react-dashboard/demo) · `git clone https://github.com/flatlogic/react-dashboard` · [details](https://frontatlas.com/items/flatlogic-react-dashboard/)
 - [FlexLayout](https://github.com/caplin/FlexLayout) · License: MIT · `npm i flexlayout-react` · [details](https://frontatlas.com/items/flexlayout/)
 - [Flexnative](https://ui.flexnative.com) · License: AGPL-3.0 · [details](https://frontatlas.com/items/flx/)
 - [Flicking](https://naver.github.io/egjs-flicking/) · License: MIT · `npm i @egjs/react-flicking` · [details](https://frontatlas.com/items/egjs-flicking/)
@@ -648,6 +647,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Flowrift](https://flowrift.com/) · [details](https://frontatlas.com/items/flowrift/)
 - [FlowUI](https://flowui-registry.vercel.app) · License: MIT · [details](https://frontatlas.com/items/flowui/)
 - [Fluent 2](https://fluent2.microsoft.design/) · [details](https://frontatlas.com/items/fluent-2-design-system/)
+- [Fluent 2 React Kit](https://fluent2-react-kit.graund.io) · [details](https://frontatlas.com/items/fluent2-react-kit/)
 - [Fluent UI](https://storybooks.fluentui.dev/react/) · License: MIT · `npm i @fluentui/react-components` · [details](https://frontatlas.com/items/fluentui/)
 - [Fluent UI Blazor](https://www.fluentui-blazor.net) · License: MIT · `dotnet add package Microsoft.FluentUI.AspNetCore.Components` · [details](https://frontatlas.com/items/fluentui-blazor/)
 - [Fluid Functionalism](https://www.fluidfunctionalism.com) · [details](https://frontatlas.com/items/fluid/)
@@ -1855,7 +1855,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Vue Data UI](https://vue-data-ui.graphieros.com/) · License: MIT · `npm i vue-data-ui` · [details](https://frontatlas.com/items/vue-data-ui/)
 - [Vue Datepicker](https://vue3datepicker.com) · License: MIT · `npm i @vuepic/vue-datepicker` · [details](https://frontatlas.com/items/vue-datepicker/)
 - [Vue DevUI](https://vue-devui.github.io) · License: MIT · `npm i vue-devui` · [details](https://frontatlas.com/items/vue-devui/)
-- [Vue DnD Kit](https://zizigy.github.io/vue-dnd-kit/) · License: MIT · `npm i @vue-dnd-kit/core` · [details](https://frontatlas.com/items/vue-dnd-kit/)
 - [Vue ECharts](https://vue-echarts.dev) · License: MIT · `npm i echarts vue-echarts` · [details](https://frontatlas.com/items/vue-echarts/)
 - [Vue Final Modal](https://vue-final-modal.org) · License: MIT · `npm i vue-final-modal` · [details](https://frontatlas.com/items/vue-final-modal/)
 - [Vue Finder（jledentu）](https://vue-finder.netlify.app) · License: MIT · `npm i @jledentu/vue-finder` · [details](https://frontatlas.com/items/vue-finder/)
@@ -2069,7 +2068,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Zoomable Shadcn Chart](https://zoom-chart-demo.vercel.app) · License: MIT · `git clone https://github.com/shelwinsunga/zoom-chart-demo` · [details](https://frontatlas.com/items/zoom-chart-demo/)
 - [ZRender](https://ecomfe.github.io/zrender-doc/public/) · License: BSD-3-Clause · `npm i zrender` · [details](https://frontatlas.com/items/zrender/)
 - [zriz](https://zriz.dev) · License: MIT · [details](https://frontatlas.com/items/zriz/)
-- [zyx1121](https://ui.zyx.tw) · [details](https://frontatlas.com/items/zyx1121/)
 - [デジタル庁デザインシステム](https://design.digital.go.jp/dads/) · [details](https://frontatlas.com/items/digital-agency-design-system/)
 
 ## Libraries
