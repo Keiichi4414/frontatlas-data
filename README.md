@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-09** (4148 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-09** (4147 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,13 +34,13 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (20)
 - [AI services & models](#ai-services--models) (71)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1911)
+- [UI components](#ui-components) (1910)
 - [Libraries](#libraries) (568)
 - [GitHub repositories](#github-repositories) (240)
 - [Motion & animation](#motion--animation) (68)
 - [3D & shaders](#3d--shaders) (32)
 - [Color](#color) (134)
-- [Fonts](#fonts) (88)
+- [Fonts](#fonts) (89)
 - [Icons & assets](#icons--assets) (269)
 - [Generators](#generators) (240)
 - [Galleries](#galleries) (204)
@@ -48,7 +48,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (62)
+- [Lists](#lists) (61)
 
 ## AI skills
 
@@ -656,7 +656,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Eva Design System](https://eva.design/) · [details](https://frontatlas.com/items/eva-design-system/)
 - [Evergreen](https://evergreen.segment.com) · License: MIT · `npm i evergreen-ui` · [details](https://frontatlas.com/items/evergreen/)
 - [Everright-formEditor](https://github.com/Liberty-liu/Everright-formEditor) · License: MIT · `npm i everright-formeditor` · [details](https://frontatlas.com/items/everright-formeditor/)
-- [Evil Buttons](https://www.evilbuttons.com/docs) · License: Apache-2.0 · [details](https://frontatlas.com/items/evilbuttons/)
 - [EvilCharts](https://evilcharts.com) · License: MIT · [details](https://frontatlas.com/items/evilcharts/)
 - [exaBase](https://exawizards.com/exabase/design/) · [details](https://frontatlas.com/items/exabase/)
 - [Extend UI](https://ui.extend.ai) · License: MIT · [details](https://frontatlas.com/items/extend/)
@@ -1177,6 +1176,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Pixel Perfect UI](https://pixel-perfect.space/) · [details](https://frontatlas.com/items/pixel-perfect-ui/)
 - [pixel-openspace](https://pixel-openspace.vercel.app) · License: MIT · [details](https://frontatlas.com/items/pixel-openspace/)
 - [Pixelact UI](https://pixelactui.com) · [details](https://frontatlas.com/items/pixelact-ui/)
+- [PixiKit](https://pixikit.com) · License: MIT · [details](https://frontatlas.com/items/pixikit/)
 - [Planes](https://useplanes.com) · [details](https://frontatlas.com/items/planes/)
 - [Planner（uretzkyzvi）](https://github.com/UretzkyZvi/planner) · License: MIT · `git clone https://github.com/UretzkyZvi/planner` · [details](https://frontatlas.com/items/react-planner-uretzkyzvi/)
 - [Plate](https://platejs.org) · License: MIT · `npm i platejs` · [details](https://frontatlas.com/items/plate/)
@@ -2156,7 +2156,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [wxcn](https://wxcn.dev/react) · License: MIT · [details](https://frontatlas.com/items/wxcn/)
 - [X-Flowchart-Vue](https://oxoyo.co/X-Flowchart-Vue/) · License: MIT · `npm i @oxoyo/xfc` · [details](https://frontatlas.com/items/x-flowchart-vue/)
 - [x-spreadsheet](https://myliang.github.io/x-spreadsheet) · License: MIT · `npm i x-data-spreadsheet` · [details](https://frontatlas.com/items/x-spreadsheet/)
-- [XCN/UI](https://ui.radiumcoders.com) · License: Apache-2.0 · [details](https://frontatlas.com/items/xcn/)
 - [xevrion の実験室](https://lab.xevrion.dev) · License: MIT · [details](https://frontatlas.com/items/xevrion/)
 - [XGantt](https://xpyjs.github.io/gantt/) · License: MIT · `npm i @xpyjs/gantt-core` · [details](https://frontatlas.com/items/xgantt/)
 - [Xtend UI](https://xtendui.github.io/xtendui/) · License: MIT · `npm i xtendui` · [details](https://frontatlas.com/items/xtendui/)
@@ -3305,6 +3304,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Lost Type Co-op](https://losttype.com/) · [details](https://frontatlas.com/items/lost-type-co-op/)
 - [Material Symbols](https://fonts.google.com/icons) · License: Apache-2.0 · [details](https://frontatlas.com/items/material-symbols/)
 - [MaxiBestOf](https://maxibestof.one/) · [details](https://frontatlas.com/items/maxibestof/)
+- [Monotype](https://www.monotype.com/) · [details](https://frontatlas.com/items/monotype/)
 - [Morisawa Fonts](https://morisawafonts.com/) · [details](https://frontatlas.com/items/morisawa-fonts/)
 - [Noonnu](https://noonnu.cc/) · [details](https://frontatlas.com/items/noonnu/)
 - [Noto フォント](https://fonts.google.com/noto) · [details](https://frontatlas.com/items/noto-fonts/)
@@ -4248,7 +4248,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [UI Goodies](https://uigoodies.com/) · [details](https://frontatlas.com/items/uigoodies/)
 - [UI Guideline](https://www.uiguideline.com/) · [details](https://frontatlas.com/items/uiguideline/)
 - [ui.land](https://ui.land/) · [details](https://frontatlas.com/items/ui-land/)
-- [UISDC Hao](https://hao.uisdc.com/) · [details](https://frontatlas.com/items/uisdc-hao/)
 - [Undesign](https://undesign.learn.uno/) · [details](https://frontatlas.com/items/undesign/)
 - [VibePrompt](https://vibeprompts.dev/) · [details](https://frontatlas.com/items/vibeprompts/)
 - [viewports.fyi](https://viewports.fyi/) · [details](https://frontatlas.com/items/viewports-fyi/)
