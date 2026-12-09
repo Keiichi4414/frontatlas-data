@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-09** (4183 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-09** (4185 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -34,7 +34,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (20)
 - [AI services & models](#ai-services--models) (72)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1921)
+- [UI components](#ui-components) (1922)
 - [Libraries](#libraries) (571)
 - [GitHub repositories](#github-repositories) (243)
 - [Motion & animation](#motion--animation) (68)
@@ -48,7 +48,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (61)
+- [Lists](#lists) (62)
 
 ## AI skills
 
@@ -1116,6 +1116,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Odyssey UI](https://www.odysseyui.com/docs) · [details](https://frontatlas.com/items/odysseyui/)
 - [ogimagecn](https://www.ogimagecn.com) · License: MIT · [details](https://frontatlas.com/items/ogimagecn/)
 - [OIDC UI](https://ui.shadcn.com/oidc) · [details](https://frontatlas.com/items/oidc-ui/)
+- [Ombak UI](https://www.ombakui.com/) · License: MIT · [details](https://frontatlas.com/items/ombak-ui/)
 - [Onborda](https://onborda.dev) · License: MIT · `npm i onborda` · [details](https://frontatlas.com/items/onborda/)
 - [Once UI](https://once-ui.com/) · [details](https://frontatlas.com/items/once-ui/)
 - [onchain-ui](https://onchain-ui.dev) · License: MIT · [details](https://frontatlas.com/items/onchain-ui/)
@@ -4276,6 +4277,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [SocialSizes](https://socialsizes.io/) · [details](https://frontatlas.com/items/socialsizes/)
 - [Specifishity](https://specifishity.com/) · [details](https://frontatlas.com/items/specifishity/)
 - [Stockio](https://stockio.com/) · [details](https://frontatlas.com/items/stockio/)
+- [TailAwesome](https://www.tailawesome.com/) · [details](https://frontatlas.com/items/tailawesome/)
 - [The Shape of AI](https://www.shapeof.ai/) · [details](https://frontatlas.com/items/shape-of-ai/)
 - [The Stocks](https://thestocks.im/) · [details](https://frontatlas.com/items/thestocks/)
 - [Three.js Resources](https://threejsresources.com) · [details](https://frontatlas.com/items/threejs-resources/)
