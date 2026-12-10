@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-10** (4355 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-10** (4362 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -27,6 +27,14 @@ Command line: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-fi
 
 Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is sent except that request.
 
+## Badge
+
+Listed here? You can add this badge to your README:
+
+```md
+[![Listed on FRONT ATLAS](https://img.shields.io/badge/listed%20on-FRONT%20ATLAS-111)](https://frontatlas.com/)
+```
+
 ## Contents
 
 - [AI skills](#ai-skills) (80)
@@ -34,21 +42,21 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [MCP servers](#mcp-servers) (20)
 - [AI services & models](#ai-services--models) (79)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1944)
+- [UI components](#ui-components) (1949)
 - [Libraries](#libraries) (582)
 - [GitHub repositories](#github-repositories) (265)
 - [Motion & animation](#motion--animation) (76)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (156)
-- [Fonts](#fonts) (105)
+- [Fonts](#fonts) (107)
 - [Icons & assets](#icons--assets) (293)
-- [Generators](#generators) (259)
+- [Generators](#generators) (258)
 - [Galleries](#galleries) (220)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (74)
+- [Lists](#lists) (75)
 
 ## AI skills
 
@@ -224,7 +232,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [LogoAI](https://www.logoai.com/) · [details](https://frontatlas.com/items/logoai/)
 - [LogoMakr](https://logomakr.com/) · [details](https://frontatlas.com/items/logomakr/)
 - [Looka](https://looka.com/logo-maker/) · [details](https://frontatlas.com/items/looka/)
-- [Lovable](https://lovable.dev/pricing) · [details](https://frontatlas.com/items/lovable/)
+- [Lovable](https://lovable.dev/) · [details](https://frontatlas.com/items/lovable/)
 - [Lucidchart](https://lucid.co/lucidchart) · [details](https://frontatlas.com/items/lucidchart/)
 - [Luma AI](https://lumalabs.ai/) · [details](https://frontatlas.com/items/luma-ai/)
 - [Magnific（旧 Freepik）](https://www.magnific.com/) · [details](https://frontatlas.com/items/magnific/)
@@ -1162,6 +1170,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Origin UI（Angular）](https://originui-ng.com/) · [details](https://frontatlas.com/items/originui-ng/)
 - [Originkit](https://www.originkit.dev/) · [details](https://frontatlas.com/items/originkit/)
 - [Oruga](https://oruga-ui.com) · License: MIT · `npm i @oruga-ui/oruga-next` · [details](https://frontatlas.com/items/oruga/)
+- [Oui](https://oui.mw10013.workers.dev) · License: MIT · [details](https://frontatlas.com/items/oui/)
 - [Ouro UI](https://ui.ouroboros.bot) · License: MIT · [details](https://frontatlas.com/items/ouro/)
 - [OverlayScrollbars](https://kingsora.github.io/OverlayScrollbars) · License: MIT · `npm i overlayscrollbars` · [details](https://frontatlas.com/items/overlayscrollbars/)
 - [Oversight Supply](https://supply.madebyoversight.com/) · [details](https://frontatlas.com/items/oversight-supply/)
@@ -1587,6 +1596,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Shadcn Hooks](https://shadcn-hooks.com) · License: MIT · [details](https://frontatlas.com/items/shadcnhooks/)
 - [Shadcn Icon Picker](https://icon-picker.alan-courtois.fr/) · License: MIT · [details](https://frontatlas.com/items/shadcn-icon-picker/)
 - [shadcn Image Cropper](https://shadcn-image-cropper.vercel.app) · `git clone https://github.com/sujjeee/shadcn-image-cropper` · [details](https://frontatlas.com/items/shadcn-image-cropper/)
+- [Shadcn Kanban Board](https://www.shadcn-kanban-board.com/) · License: MIT · [details](https://frontatlas.com/items/shadcn-kanban-board/)
 - [Shadcn Landing Page](https://shadcn-landing-page.vercel.app) · License: MIT · `git clone https://github.com/leoMirandaa/shadcn-landing-page` · [details](https://frontatlas.com/items/shadcn-landing-page/)
 - [Shadcn Landing Page（nobruf 版）](https://shadcn-landing-page-livid.vercel.app) · License: MIT · `git clone https://github.com/nobruf/shadcn-landing-page` · [details](https://frontatlas.com/items/shadcn-landing-page-nobruf/)
 - [Shadcn Linear Combobox](https://shadcn-linear-combobox.vercel.app) · `git clone https://github.com/damianricobelli/shadcn-linear-combobox` · [details](https://frontatlas.com/items/shadcn-linear-combobox/)
@@ -1701,6 +1711,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Solid Glass](https://deeplethe.github.io/solid-glass) · License: MIT · `npx shadcn@latest add deeplethe/solid-glass/solid-glass` · [details](https://frontatlas.com/items/solid-glass/)
 - [Solid UI](https://www.solid-ui.com) · License: MIT · `npx solidui-cli@latest init` · [details](https://frontatlas.com/items/solid-ui/)
 - [Sona UI](https://sonaui.com) · [details](https://frontatlas.com/items/sona-ui/)
+- [Sonner](https://sonner.emilkowal.ski) · License: MIT · `npm i sonner` · [details](https://frontatlas.com/items/sonner/)
 - [soonish](https://soonish.rushikeshmahajan.com) · License: MIT · [details](https://frontatlas.com/items/soonish/)
 - [Sora UI](https://ui.soralabs.studio) · [details](https://frontatlas.com/items/soralabs/)
 - [Sortable（sadmann7）](https://diceui.com/docs/components/base/sortable) · License: MIT · `git clone https://github.com/sadmann7/sortable` · [details](https://frontatlas.com/items/sortable-sadmann7/)
@@ -1961,6 +1972,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Vanilla Calendar Pro](https://vanilla-calendar.pro) · License: MIT · `npm i vanilla-calendar-pro` · [details](https://frontatlas.com/items/vanilla-calendar-pro/)
 - [Vanilla Framework](https://vanillaframework.io/) · License: LGPL-3.0 · `npm install vanilla-framework` · [details](https://frontatlas.com/items/vanilla-framework/)
 - [Varlet](https://varletjs.org) · License: MIT · `npm i @varlet/ui` · [details](https://frontatlas.com/items/varlet/)
+- [Vaul](https://vaul.emilkowal.ski) · License: MIT · `npm i vaul` · [details](https://frontatlas.com/items/vaul/)
 - [VCalendar](https://vcalendar.io/) · License: MIT · `npm i v-calendar` · [details](https://frontatlas.com/items/v-calendar/)
 - [Vector UI](https://vector-ui.com) · [details](https://frontatlas.com/items/vector-ui/)
 - [Vectorstudio UI](https://github.com/vectorstudio-ir/ui) · License: MIT · [details](https://frontatlas.com/items/vectorstudio-ui/)
@@ -2227,6 +2239,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Zoomable Shadcn Chart](https://zoom-chart-demo.vercel.app) · License: MIT · `git clone https://github.com/shelwinsunga/zoom-chart-demo` · [details](https://frontatlas.com/items/zoom-chart-demo/)
 - [ZRender](https://ecomfe.github.io/zrender-doc/public/) · License: BSD-3-Clause · `npm i zrender` · [details](https://frontatlas.com/items/zrender/)
 - [zriz](https://zriz.dev) · License: MIT · [details](https://frontatlas.com/items/zriz/)
+- [zyx1121](https://ui.zyx.tw) · [details](https://frontatlas.com/items/zyx1121/)
 - [デジタル庁デザインシステム](https://design.digital.go.jp/dads/) · [details](https://frontatlas.com/items/digital-agency-design-system/)
 
 ## Libraries
@@ -3427,12 +3440,14 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Just My Type](https://justmytype.co/) · [details](https://frontatlas.com/items/just-my-type/)
 - [Lexend](https://www.lexend.com/) · License: OFL-1.1 · [details](https://frontatlas.com/items/lexend/)
 - [Lost Type Co-op](https://losttype.com/) · [details](https://frontatlas.com/items/lost-type-co-op/)
+- [Maoken](https://www.maoken.com/) · [details](https://frontatlas.com/items/maoken/)
 - [Material Symbols](https://fonts.google.com/icons) · License: Apache-2.0 · [details](https://frontatlas.com/items/material-symbols/)
 - [MaxiBestOf](https://maxibestof.one/) · [details](https://frontatlas.com/items/maxibestof/)
 - [Meshfont](https://meshfont.com/) · [details](https://frontatlas.com/items/meshfont/)
 - [Monotype](https://www.monotype.com/) · [details](https://frontatlas.com/items/monotype/)
 - [Morisawa Fonts](https://morisawafonts.com/) · [details](https://frontatlas.com/items/morisawa-fonts/)
 - [National Park Typeface](https://nationalparktypeface.com/) · [details](https://frontatlas.com/items/national-park-typeface/)
+- [NAVER Hangeul Fonts](https://hangeul.naver.com/) · [details](https://frontatlas.com/items/naver-fonts/)
 - [Noonnu](https://noonnu.cc/) · [details](https://frontatlas.com/items/noonnu/)
 - [Noto フォント](https://fonts.google.com/noto) · [details](https://frontatlas.com/items/noto-fonts/)
 - [Online Web Fonts](https://www.onlinewebfonts.com/fonts) · [details](https://frontatlas.com/items/onlinewebfonts/)
@@ -3973,7 +3988,6 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [Smartmockups（Canva のモックアップ）](https://www.canva.com/mockups/) · [details](https://frontatlas.com/items/smartmockups/)
 - [Smooth Shadows](https://smoothshadows.com/) · [details](https://frontatlas.com/items/smooth-shadows/)
 - [Specificity Calculator](https://specificity.keegan.st/) · [details](https://frontatlas.com/items/specificity-calculator/)
-- [Specify](https://specifyapp.com/) · [details](https://frontatlas.com/items/specify/)
 - [Star History](https://www.star-history.com/) · [details](https://frontatlas.com/items/star-history/)
 - [Stark](https://www.getstark.co/) · [details](https://frontatlas.com/items/stark/)
 - [Superdesigner](https://superdesigner.co/) · [details](https://frontatlas.com/items/superdesigner/)
@@ -4455,6 +4469,7 @@ Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is 
 - [UI Goodies](https://uigoodies.com/) · [details](https://frontatlas.com/items/uigoodies/)
 - [UI Guideline](https://www.uiguideline.com/) · [details](https://frontatlas.com/items/uiguideline/)
 - [ui.land](https://ui.land/) · [details](https://frontatlas.com/items/ui-land/)
+- [UISDC Hao](https://hao.uisdc.com/) · [details](https://frontatlas.com/items/uisdc-hao/)
 - [Undesign](https://undesign.learn.uno/) · [details](https://frontatlas.com/items/undesign/)
 - [VibeIndex](https://vibeindex.dev/) · [details](https://frontatlas.com/items/vibeindex/)
 - [VibePrompt](https://vibeprompts.dev/) · [details](https://frontatlas.com/items/vibeprompts/)
