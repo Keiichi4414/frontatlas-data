@@ -1,6 +1,6 @@
 {
   "name": "frontatlas-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "MCP server and CLI for FRONT ATLAS, a daily-checked list of front-end references. Search the list, or check a package.json for dead, archived or relicensed dependencies. Reads only https://frontatlas.com/data/items.json and watch.json. No dependencies.",
   "type": "module",
   "bin": { "frontatlas-mcp": "plugin/mcp.mjs", "frontatlas-find": "plugin/find.mjs", "frontatlas-check": "plugin/check.mjs" },

@@ -37,7 +37,7 @@ const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...m
 
 async function handle(req) {
   const { id, method, params } = req;
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.2.0' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.3.0' } };
   if (method === 'ping') return {};
   if (method === 'tools/list') return { tools: [TOOL, CHECK] };
   if (method === 'tools/call') {

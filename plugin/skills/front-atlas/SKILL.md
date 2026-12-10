@@ -32,6 +32,7 @@ FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. E
 3. For each row, offer its `alternatives`: name with URL, what it is, license as recorded, and `install`. `tech_fit` (`match`, `unknown`, `different`) compares tags with the project's stack; `license_fit` (`same`, `permissive`, `other`, `not recorded`) compares license names. They are candidates that opened today, not drop-in replacements.
 4. `listed` means FRONT ATLAS lists the dependency and its URL opened on the last check. `not_listed` means FRONT ATLAS has no entry and therefore no judgement. Most general-purpose packages are not listed. Never describe `not_listed` dependencies as fine, alive or healthy, and never sum the result up as "no problems" when dependencies are in `not_listed`: say how many were not covered.
 5. If the tool returns an error (network failure, unreadable or invalid `package.json`), say that nothing was checked. Do not report a clean result.
+6. For CI, add `--strict` to the command: it exits with code 2 when `dead`, `archived` or `license_changed` has a row (1 means nothing could be checked, 0 otherwise). Without `--strict` a finding never fails the command.
 
 ## Rules
 

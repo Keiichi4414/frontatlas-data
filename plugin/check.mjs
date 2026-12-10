@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // 手元の package.json を、FRONT ATLAS の公開 JSON（items.json と watch.json）に手元で当てる。依存なし・AI なし。
 // 外へ出るのは2つの JSON を取る要求だけ。package.json の中身（依存の名前も）は外へ送らない。
-// CLI: node check.mjs <package.json のパス、またはそれがあるフォルダ>
+// CLI: node check.mjs [--strict] <package.json のパス、またはそれがあるフォルダ>
+// 終了コード: 0＝確かめた / 1＝確かめられなかった / 2＝--strict を付けていて、dead・archived・license_changed のどれかがある（CI 向け）
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
@@ -82,10 +83,12 @@ export function check(pkg, data, watch, { repoOf } = {}) {
   const rank = (a) => (a.tech_fit === 'match' ? 0 : a.tech_fit === 'unknown' ? 1 : 2) * 4 + ['same', 'permissive', 'other', 'not recorded'].indexOf(a.license_fit);
   // 死んだ件の代わりは、サイトが選んだ alt（同じ節の似た件）。技術はプロジェクトの技術に合う物を先に並べる
   const altsDead = (r) => (r.alt ?? []).map((id) => byId.get(id)).filter(Boolean).map((o) => alt(o, projTech, null)).sort((a, b) => rank(a) - rank(b));
-  // 生きている件（アーカイブ・ライセンス変更）の代わりは、手元で選ぶ: 同じ用途の札・技術が合う・ライセンスが同じか寛容、の中で説明文が近い順
-  // shortcut: watch.json のこの2種類の行には alt が無いので札と説明文で選ぶ（死んだ件の alt より粗い）。サイトが alt を出すようになったらそれを使う
-  const altsAlive = (it) => {
+  // 生きている件（アーカイブ・ライセンス変更）の代わりも、行に alt があればサイトが選んだ物を使う（死んだ件と同じ選び方）
+  // 行に alt が無いとき（古い watch.json・サイトが選べなかった件）だけ、手元で選ぶ: 同じ用途の札・技術が合う・ライセンスが同じか寛容、の中で説明文が近い順
+  const altsAlive = (it, r) => {
     const want = it.tech?.length ? it.tech : projTech, g = grams(it.what);
+    const site = (r.alt ?? []).filter((id) => id !== it.id && !flagged.has(id)).map((id) => byId.get(id)).filter(Boolean).map((o) => alt(o, want, it.license)).sort((a, b) => rank(a) - rank(b));
+    if (site.length) return site;
     return data.items
       .filter((o) => o.id !== it.id && !flagged.has(o.id) && overlap(o.use, it.use) && (!want.length || !o.tech?.length || overlap(o.tech, want)) && o.license && (o.license === it.license || PERMISSIVE.has(o.license)))
       .map((o) => ({ o, s: [...grams(o.what)].filter((x) => g.has(x)).length + 2 * overlap(o.use, it.use) + 2 * overlap(o.tech, want) }))
@@ -106,10 +109,10 @@ export function check(pkg, data, watch, { repoOf } = {}) {
         alternatives: altsDead(r) });
       else if (r.what === 'archived') out.archived.push({ ...base, since: r.since ?? null, name: it?.name, frontatlas_page: it?.page, license: it?.license || 'not recorded',
         fact: `The GitHub repository is archived (${r.since ? `since ${r.since}` : 'since before FRONT ATLAS began recording'}).`,
-        alternatives: it ? altsAlive(it) : [] });
+        alternatives: it ? altsAlive(it, r) : [] });
       else if (r.what === 'license') out.license_changed.push({ ...base, since: r.since ?? null, from: r.from ?? 'not recorded', to: r.to ?? 'not recorded', name: it?.name, frontatlas_page: it?.page,
         fact: `The license name ${r.src === 'github' ? 'detected by GitHub' : 'recorded by FRONT ATLAS'} changed from ${r.from ?? 'not recorded'} to ${r.to ?? 'not recorded'} on ${r.since}. Read the project's own license file before deciding anything.`,
-        alternatives: it ? altsAlive(it) : [] });
+        alternatives: it ? altsAlive(it, r) : [] });
     }
     if (rows.size) continue;
     const k = d.keys.find((x) => listed.has(x));
@@ -139,6 +142,9 @@ const repoIn = (dir) => (name) => {
     if (d === path.dirname(d)) return '';
   }
 };
+
+// CI で落とすかどうか（--strict）: 3つの一覧のどれかに行がある。not_listed は判定なしなので数えない
+export const found = (r) => r.dead.length + r.archived.length + r.license_changed.length > 0;
 
 // ファイルを読んで当てる。package.json の問題は { error } で返し、ネットワークの失敗は投げる（どちらも「問題なし」にはしない）
 export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL } = {}) {
@@ -181,6 +187,12 @@ export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL }
   assert.equal(r.summary.dependencies, 8);
   assert.ok(readPkg('{broken').error && readPkg('[]').error && readPkg('null').error); // 壊れた package.json で落ちずに理由を返す
   assert.deepEqual(check({ dependencies: 'x', devDependencies: ['a'] }, data, watch).summary.dependencies, 0);
+  // アーカイブ・ライセンス変更の行に alt があれば、それを使う（自分・印の付いた件・items.json に無い件は出さない）。無ければ手元の選び方
+  const withAlt = { ...watch, rows: watch.rows.map((x) => (x.what === 'archived' ? { ...x, alt: ['old', 'alt-vue', 'no-such-id'] } : x)) };
+  const r2 = check(pkg, data, withAlt);
+  assert.deepEqual(r2.archived[0].alternatives.map((a) => [a.name, a.tech_fit, a.license_fit]), [['alt-vue', 'different', 'other']]);
+  assert.deepEqual(r2.license_changed[0].alternatives, r.license_changed[0].alternatives);
+  assert.deepEqual([r, check({ dependencies: { 'ok-ui': '1', unknown: '2' } }, data, watch)].map(found), [true, false]); // --strict の終了コード2は、3つの一覧のどれかに行があるときだけ
   assert.throws(() => check(pkg, data, { v: 2, rows: [] }), /unexpected shape/); // 形が変わったら、黙って「問題なし」にしない
   assert.throws(() => check(pkg, {}, watch), /unexpected shape/);
 }
@@ -188,9 +200,12 @@ export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL }
 // npx は bin をシンボリックリンクで呼ぶので、本当のパスで比べる
 if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(fileURLToPath(import.meta.url))) {
   try {
-    const r = await checkFile(process.argv[2] ?? '.');
+    const args = process.argv.slice(2);
+    const r = await checkFile(args.find((a) => !a.startsWith('--')) ?? '.');
     console.log(JSON.stringify(r, null, 1));
+    // 既定は見つかっても 0（今までの使い方を壊さない。dead は掲載 URL の話で、パッケージが消えたとは限らない）。CI で止めたい人だけ --strict
     if (r.error) process.exitCode = 1;
+    else if (args.includes('--strict') && found(r)) process.exitCode = 2;
   } catch (e) {
     console.error(String(e.message ?? e));
     process.exitCode = 1;
