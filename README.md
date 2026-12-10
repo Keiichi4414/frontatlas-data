@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-10** (4368 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-11** (4370 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -41,20 +41,20 @@ Listed here? You can add this badge to your README:
 
 ## Contents
 
-- [AI skills](#ai-skills) (81)
+- [AI skills](#ai-skills) (80)
 - [Plugins](#plugins) (21)
 - [MCP servers](#mcp-servers) (20)
 - [AI services & models](#ai-services--models) (80)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1950)
+- [UI components](#ui-components) (1951)
 - [Libraries](#libraries) (583)
 - [GitHub repositories](#github-repositories) (265)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (156)
 - [Fonts](#fonts) (107)
-- [Icons & assets](#icons--assets) (293)
-- [Generators](#generators) (258)
+- [Icons & assets](#icons--assets) (294)
+- [Generators](#generators) (259)
 - [Galleries](#galleries) (221)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
@@ -114,7 +114,6 @@ Listed here? You can add this badge to your README:
 - [Oh My Design](https://github.com/kwakseongjae/oh-my-design) · License: MIT · `npx oh-my-design-cli@latest` · [details](https://frontatlas.com/items/oh-my-design/)
 - [oil-motion](https://www.oiloil.org) · License: MIT · `npx skills add oil-oil/oil-motion` · [details](https://frontatlas.com/items/oil-motion/)
 - [oil-ui](https://ui.oiloil.org) · License: MIT · `npx skills add oil-oil/oil-ui` · [details](https://frontatlas.com/items/oil-ui/)
-- [Open Artifact](https://github.com/JimLiu/open-artifact) · License: Apache-2.0 · [details](https://frontatlas.com/items/open-artifact/)
 - [pixelfx](https://patch-gg.github.io/pixelfx/) · License: MIT · `npm i github:patch-gg/pixelfx` · [details](https://frontatlas.com/items/pixelfx/)
 - [Product Engineer Skills](https://github.com/Trystan-SA/product-engineer-skills) · License: MIT · `npx skills add Trystan-SA/product-engineer-skills` · [details](https://frontatlas.com/items/product-engineer-skills/)
 - [qiaomu-design](https://github.com/joeseesun/qiaomu-design) · License: MIT · `npx skills add joeseesun/qiaomu-design` · [details](https://frontatlas.com/items/qiaomu-design/)
@@ -579,6 +578,7 @@ Listed here? You can add this badge to your README:
 - [Cuelark](https://ui.cuelark.com) · License: MIT · [details](https://frontatlas.com/items/cuelark/)
 - [CuiCui](https://cuicui.day/) · [details](https://frontatlas.com/items/cuicui/)
 - [Cult UI](https://www.cult-ui.com) · License: MIT · [details](https://frontatlas.com/items/cult-ui/)
+- [CupertinoUI](https://www.cupertino-ui.com) · [details](https://frontatlas.com/items/cupertinoui/)
 - [Cursify](https://cursify.ui-layouts.com/) · [details](https://frontatlas.com/items/cursify/)
 - [CustomEcom Admin Dashboard](https://github.com/S5SAJID/custom-ecom) · License: MIT · `git clone https://github.com/S5SAJID/custom-ecom` · [details](https://frontatlas.com/items/custom-ecom-admin/)
 - [Cytoscape.js](https://js.cytoscape.org/) · License: MIT · `npm install cytoscape` · [details](https://frontatlas.com/items/cytoscape-js/)
@@ -1584,6 +1584,7 @@ Listed here? You can add this badge to your README:
 - [Shadcn Admin Dashboard Template](https://shadcnadmin.com/) · [details](https://frontatlas.com/items/shadcnadmin/)
 - [shadcn Admin Kit](https://marmelab.com/shadcn-admin-kit/) · License: MIT · [details](https://frontatlas.com/items/shadcn-admin-kit/)
 - [shadcn animated](https://shadcn-animated.vercel.app) · License: MIT · `npm i shadcn-animated` · [details](https://frontatlas.com/items/shadcn-animated/)
+- [Shadcn Builder](https://shadcn-builder.com/) · [details](https://frontatlas.com/items/shadcn-builder/)
 - [Shadcn Calendar Heatmap](https://shadcn-calendar-heatmap.vercel.app/) · License: MIT · [details](https://frontatlas.com/items/shadcn-calendar-heatmap/)
 - [shadcn Calendar Picker](https://shadcn-calendar-component.vercel.app) · License: MIT · `git clone https://github.com/sersavan/shadcn-calendar-component` · [details](https://frontatlas.com/items/shadcn-calendar-component/)
 - [shadcn Carousel Testimonials](https://github.com/johanguse/shadcn-carousel-testimonials) · License: MIT · `git clone https://github.com/johanguse/shadcn-carousel-testimonials` · [details](https://frontatlas.com/items/shadcn-carousel-testimonials/)
@@ -1912,7 +1913,6 @@ Listed here? You can add this badge to your README:
 - [tuiparts](https://tuiparts.sh) · License: MIT · [details](https://frontatlas.com/items/tuiparts/)
 - [Turbopills UI](https://www.turbopills.com/ui/docs) · [details](https://frontatlas.com/items/turbopills-ui/)
 - [turn](https://turnui.xyz) · License: MIT · [details](https://frontatlas.com/items/turn/)
-- [TvUi](https://ui.todovue.blog/) · License: MIT · `npm i @todovue/tv-ui` · [details](https://frontatlas.com/items/tvui/)
 - [TW Elements](https://tw-elements.com) · License: MIT · [details](https://frontatlas.com/items/tw-elements/)
 - [TWBlocks](https://github.com/tommyjepsen/twblocks) · License: MIT · `git clone https://github.com/tommyjepsen/twblocks` · [details](https://frontatlas.com/items/twblocks/)
 - [Tween UI](https://tween-ui.staticmania.com) · License: MIT · [details](https://frontatlas.com/items/tween-ui/)
@@ -3569,6 +3569,7 @@ Listed here? You can add this badge to your README:
 - [Glow UI](https://www.glowui.com/) · [details](https://frontatlas.com/items/glow-ui/)
 - [Glyphs](https://glyphs.fyi/) · [details](https://frontatlas.com/items/glyphs-fyi/)
 - [GlyphSearch](https://glyphsearch.com/) · [details](https://frontatlas.com/items/glyphsearch/)
+- [Glyphter](https://glyphter.com/) · [details](https://frontatlas.com/items/glyphter/)
 - [Good Free Photos](https://www.goodfreephotos.com/) · [details](https://frontatlas.com/items/goodfreephotos/)
 - [Good Mockups](https://goodmockups.com/) · [details](https://frontatlas.com/items/goodmockups/)
 - [Graphberry](https://www.graphberry.com/) · [details](https://frontatlas.com/items/graphberry/)
@@ -3828,6 +3829,7 @@ Listed here? You can add this badge to your README:
 - [Carbon](https://carbon.now.sh/) · License: MIT · [details](https://frontatlas.com/items/carbon/)
 - [Checklist Design](https://www.checklist.design/) · [details](https://frontatlas.com/items/checklist-design/)
 - [CleanMock](https://cleanmock.com/) · [details](https://frontatlas.com/items/cleanmock/)
+- [Codeimg.io](https://codeimg.io/) · [details](https://frontatlas.com/items/codeimg/)
 - [Codepng](https://www.codepng.app/) · [details](https://frontatlas.com/items/codepng/)
 - [Components AI](https://components.ai/) · [details](https://frontatlas.com/items/components-ai/)
 - [Compressor.io](https://compressor.io/) · [details](https://frontatlas.com/items/compressor-io/)
