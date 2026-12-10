@@ -1,11 +1,11 @@
 ---
 name: front-atlas
-description: Find front-end resources that are alive today, from the FRONT ATLAS list (checked daily). Use when the user is looking for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery for design inspiration, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and wants options with license and install command. Also when they ask "is there a library for X" or "which one should I use for Y" in front-end or web design.
+description: Find front-end resources that are alive today, from the FRONT ATLAS list (checked daily). Use when the user is looking for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery for design inspiration, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and wants options with license and install command. Also when they ask "is there a library for X" or "which one should I use for Y" in front-end or web design. Also use to check a project's package.json for dependencies that died, were archived or changed license ("are my dependencies still alive", "audit my front-end dependencies", "is this library abandoned"), with live alternatives.
 ---
 
 # FRONT ATLAS
 
-FRONT ATLAS (https://frontatlas.com/) lists about 400 front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (in Japanese), tags, the project's license as recorded, and an install command when there is one.
+FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (in Japanese), tags, the project's license as recorded, and an install command when there is one.
 
 ## How to search
 
@@ -19,6 +19,19 @@ FRONT ATLAS (https://frontatlas.com/) lists about 400 front-end references. Ever
    - `--permissive`: only entries whose recorded license is MIT, Apache-2.0, BSD, ISC, CC0, Zlib or Unlicense (MPL-2.0 and GPL are not included)
    - Words are matched in English and Japanese. If nothing comes back, drop a filter or use a broader word before saying there is none.
 3. Answer with 3 to 5 options. For each: name with its URL, one line on what it is (translate the Japanese description into the user's language), license, and the install command if there is one.
+
+## How to check a project's dependencies
+
+1. If the `check_project` MCP tool is available, call it with the absolute path to the project's `package.json` (or its folder). Otherwise run:
+   `node "<skill base directory>/../../check.mjs" <path to package.json>`
+   It reads the file locally and downloads only https://frontatlas.com/data/items.json and https://frontatlas.com/data/watch.json. No dependency name leaves the machine and no AI is called. If `node_modules` is installed, it also reads each dependency's `repository` field there, which lets it match more entries.
+2. Report the three lists, using the `fact` sentence of each row as it is:
+   - `dead`: the URL FRONT ATLAS listed for that dependency stopped opening on the daily check. Say exactly that. Do not say the package was deleted or unpublished.
+   - `archived`: the GitHub repository is archived.
+   - `license_changed`: the recorded license name changed in the last 90 days (`from`, `to`).
+3. For each row, offer its `alternatives`: name with URL, what it is, license as recorded, and `install`. `tech_fit` (`match`, `unknown`, `different`) compares tags with the project's stack; `license_fit` (`same`, `permissive`, `other`, `not recorded`) compares license names. They are candidates that opened today, not drop-in replacements.
+4. `listed` means FRONT ATLAS lists the dependency and its URL opened on the last check. `not_listed` means FRONT ATLAS has no entry and therefore no judgement. Most general-purpose packages are not listed. Never describe `not_listed` dependencies as fine, alive or healthy, and never sum the result up as "no problems" when dependencies are in `not_listed`: say how many were not covered.
+5. If the tool returns an error (network failure, unreadable or invalid `package.json`), say that nothing was checked. Do not report a clean result.
 
 ## Rules
 

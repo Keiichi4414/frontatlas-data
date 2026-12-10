@@ -7,15 +7,24 @@ import assert from 'node:assert/strict';
 
 export const DATA_URL = 'https://frontatlas.com/data/items.json';
 // Permissive open-source licenses as written in the data. MPL-2.0 is file-level copyleft, so it is not here. Not legal advice: the user checks the project's own license.
-const PERMISSIVE = new Set(['MIT', 'Apache-2.0', 'ISC', 'BSD-2-Clause', 'BSD-3-Clause', 'CC0', 'Zlib', 'Unlicense', 'MIT OR Apache-2.0']);
+export const PERMISSIVE = new Set(['MIT', 'Apache-2.0', 'ISC', 'BSD-2-Clause', 'BSD-3-Clause', 'CC0', 'Zlib', 'Unlicense', 'MIT OR Apache-2.0']);
 
-let cache = null;
+// URL ごとに1時間だけ覚える（items.json と watch.json の2つを読むため）。失敗は必ず投げる。黙って空を返さない
+const cache = new Map();
 export async function load(url = DATA_URL) {
-  if (cache && Date.now() - cache.at < 3600_000) return cache.data;
-  const res = await fetch(url, { headers: { 'user-agent': 'front-atlas-find/0.1.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
-  if (!res.ok) throw new Error(`FRONT ATLAS data: HTTP ${res.status}`);
-  cache = { at: Date.now(), data: await res.json() };
-  return cache.data;
+  const hit = cache.get(url);
+  if (hit && Date.now() - hit.at < 3600_000) return hit.data;
+  let res;
+  try {
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.2.0 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+  } catch (e) {
+    throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
+  }
+  if (!res.ok) throw new Error(`FRONT ATLAS data: HTTP ${res.status} for ${url}. Nothing was checked.`);
+  let data;
+  try { data = await res.json(); } catch { throw new Error(`FRONT ATLAS data: ${url} did not return JSON. Nothing was checked.`); }
+  cache.set(url, { at: Date.now(), data });
+  return data;
 }
 
 const norm = (s) => String(s ?? '').toLowerCase();

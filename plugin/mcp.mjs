@@ -1,8 +1,9 @@
 #!/usr/bin/env node
-// FRONT ATLAS MCP server (stdio). No dependencies. It only reads the public JSON at https://frontatlas.com/data/items.json.
+// FRONT ATLAS MCP server (stdio). No dependencies. It only reads the public JSON at https://frontatlas.com/data/items.json and /data/watch.json.
 // Minimal MCP: initialize, tools/list, tools/call, ping. Messages are newline-delimited JSON-RPC 2.0.
 import readline from 'node:readline';
 import { load, search, credit } from './find.mjs';
+import { checkFile } from './check.mjs';
 
 const TOOL = {
   name: 'find_frontend_resources',
@@ -21,16 +22,31 @@ const TOOL = {
   },
 };
 
+// 手元の package.json を読む道具。AI は呼ばず、依存の名前も外へ送らない（取るのは2つの公開 JSON だけ）
+const CHECK = {
+  name: 'check_project',
+  description: 'Check a local package.json against FRONT ATLAS (front-end references opened daily). Reports dependencies whose listed URL stopped opening, whose GitHub repository is archived, or whose recorded license name changed in the last 90 days, each with live alternatives (license as recorded, install command, tech_fit and license_fit). The file is read locally; only two public JSON files are downloaded and no dependency name is sent anywhere. Dependencies FRONT ATLAS does not list come back under not_listed, which means no judgement, not "fine". It never says a package is safe or OK for commercial use.',
+  inputSchema: {
+    type: 'object',
+    properties: { path: { type: 'string', description: 'Absolute path to a package.json, or to the folder that contains it' } },
+    required: ['path'],
+  },
+};
+
 const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...msg }) + '\n');
 
 async function handle(req) {
   const { id, method, params } = req;
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.1.1' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.2.0' } };
   if (method === 'ping') return {};
-  if (method === 'tools/list') return { tools: [TOOL] };
+  if (method === 'tools/list') return { tools: [TOOL, CHECK] };
   if (method === 'tools/call') {
-    if (params?.name !== TOOL.name) throw Object.assign(new Error(`Unknown tool: ${params?.name}`), { code: -32602 });
+    if (params?.name !== TOOL.name && params?.name !== CHECK.name) throw Object.assign(new Error(`Unknown tool: ${params?.name}`), { code: -32602 });
     try {
+      if (params.name === CHECK.name) {
+        const r = await checkFile(params.arguments?.path);
+        return { content: [{ type: 'text', text: JSON.stringify(r, null, 1) }], ...(r.error ? { isError: true } : {}) };
+      }
       const data = await load();
       const results = search(data, params.arguments ?? {});
       return { content: [{ type: 'text', text: JSON.stringify({ results, note: credit(data) }, null, 1) }] };
