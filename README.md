@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser within 7 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-10** (4368 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-10** (4368 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -25,7 +25,11 @@ Any MCP client (Cursor, VS Code, Claude Desktop, ...). Node 18 or later, no depe
 
 Command line: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-find carousel --tech react --permissive`
 
-Both read the public JSON at https://frontatlas.com/data/items.json. Nothing is sent except that request.
+Check your own project: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-check ./package.json` lists dependencies whose listed URL stopped opening, archived repositories and license changes, with alternatives that are alive today. In the MCP server this is the `check_project` tool.
+
+In CI, add `--strict`: the command exits with code 2 when it finds a dead URL, an archived repository or a license change (1 means nothing could be checked). Without it, findings never fail the command.
+
+They read the public JSON at https://frontatlas.com/data/items.json and https://frontatlas.com/data/watch.json. Nothing is sent except those requests; your package.json stays on your machine.
 
 ## Badge
 
