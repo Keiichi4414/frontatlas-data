@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-11** (4370 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-12** (4368 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -53,14 +53,14 @@ Listed here? You can add this badge to your README:
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (156)
 - [Fonts](#fonts) (107)
-- [Icons & assets](#icons--assets) (294)
+- [Icons & assets](#icons--assets) (293)
 - [Generators](#generators) (259)
 - [Galleries](#galleries) (221)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (75)
+- [Lists](#lists) (74)
 
 ## AI skills
 
@@ -3569,7 +3569,6 @@ Listed here? You can add this badge to your README:
 - [Glow UI](https://www.glowui.com/) · [details](https://frontatlas.com/items/glow-ui/)
 - [Glyphs](https://glyphs.fyi/) · [details](https://frontatlas.com/items/glyphs-fyi/)
 - [GlyphSearch](https://glyphsearch.com/) · [details](https://frontatlas.com/items/glyphsearch/)
-- [Glyphter](https://glyphter.com/) · [details](https://frontatlas.com/items/glyphter/)
 - [Good Free Photos](https://www.goodfreephotos.com/) · [details](https://frontatlas.com/items/goodfreephotos/)
 - [Good Mockups](https://goodmockups.com/) · [details](https://frontatlas.com/items/goodmockups/)
 - [Graphberry](https://www.graphberry.com/) · [details](https://frontatlas.com/items/graphberry/)
@@ -4465,7 +4464,6 @@ Listed here? You can add this badge to your README:
 - [Principles.design](https://principles.design/) · [details](https://frontatlas.com/items/principles-design/)
 - [Resource Cards](https://resourcecards.com/) · [details](https://frontatlas.com/items/resource-cards/)
 - [Screen Sizes](https://screensizes.app/) · [details](https://frontatlas.com/items/screen-sizes/)
-- [SearchSystem](https://searchsystem.co/) · [details](https://frontatlas.com/items/searchsystem/)
 - [Shadcn Templates](https://shadcntemplates.com/) · [details](https://frontatlas.com/items/shadcn-templates/)
 - [skills.sh](https://www.skills.sh/) · [details](https://frontatlas.com/items/skills-sh/)
 - [SocialSizes](https://socialsizes.io/) · [details](https://frontatlas.com/items/socialsizes/)
