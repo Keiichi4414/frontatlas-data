@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-13** (4366 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-14** (4362 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -46,14 +46,14 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (20)
 - [AI services & models](#ai-services--models) (80)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1951)
+- [UI components](#ui-components) (1948)
 - [Libraries](#libraries) (583)
 - [GitHub repositories](#github-repositories) (265)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
 - [Fonts](#fonts) (107)
-- [Icons & assets](#icons--assets) (293)
+- [Icons & assets](#icons--assets) (292)
 - [Generators](#generators) (258)
 - [Galleries](#galleries) (220)
 - [Trend sources](#trend-sources) (117)
@@ -656,7 +656,6 @@ Listed here? You can add this badge to your README:
 - [EazyChart](https://docs.eazychart.com/) · [details](https://frontatlas.com/items/eazychart/)
 - [echarts-for-react](https://git.hust.cc/echarts-for-react) · License: MIT · `npm i echarts-for-react` · [details](https://frontatlas.com/items/echarts-for-react/)
 - [EchoText](https://joelachance.github.io/text-ui/docs) · [details](https://frontatlas.com/items/text-ui/)
-- [ecomcn](https://ecomcn.vercel.app) · License: MIT · [details](https://frontatlas.com/items/ecomcn/)
 - [Ecommerce Kit](https://ecommercekit.dev/) · [details](https://frontatlas.com/items/ecommerce-kit/)
 - [editorcn](https://rtecn.space/) · License: MIT · [details](https://frontatlas.com/items/editorcn/)
 - [Edra](https://edra.tsuzat.com) · License: MIT · [details](https://frontatlas.com/items/edra/)
@@ -1141,7 +1140,6 @@ Listed here? You can add this badge to your README:
 - [Notra UI](https://ui.usenotra.com) · [details](https://frontatlas.com/items/notra/)
 - [Notus NextJS](https://www.creative-tim.com/product/notus-nextjs) · License: MIT · `git clone https://github.com/creativetimofficial/notus-nextjs` · [details](https://frontatlas.com/items/notus-nextjs/)
 - [Now UI Kit](https://www.creative-tim.com/product/now-ui-kit) · License: MIT · `git clone https://github.com/creativetimofficial/now-ui-kit` · [details](https://frontatlas.com/items/now-ui-kit/)
-- [ns-ui](https://design.helpmarq.com) · License: MIT · [details](https://frontatlas.com/items/ns-ui/)
 - [nteract elements](https://nteract-elements.vercel.app/) · License: BSD-3-Clause · [details](https://frontatlas.com/items/nteract/)
 - [Nuka Carousel](https://nearform.com/open-source/nuka-carousel) · License: MIT · `npm i nuka-carousel` · [details](https://frontatlas.com/items/nuka-carousel/)
 - [numeric-stepper](https://github.com/anatoliygatt/numeric-stepper) · License: MIT · `npm i @anatoliygatt/numeric-stepper` · [details](https://frontatlas.com/items/numeric-stepper/)
@@ -1643,7 +1641,6 @@ Listed here? You can add this badge to your README:
 - [shadcn-solid](https://shadcn-solid.netlify.app) · License: MIT · `git clone https://github.com/hngngn/shadcn-solid` · [details](https://frontatlas.com/items/shadcn-solid/)
 - [shadcn-stacked-progress-bar](https://joachimbrasier.github.io/shadcn-stacked-progress-bar/) · `npx shadcn@latest add https://raw.githubusercontent.com/JoachimBrasier/shadcn-stacked-progress-bar/main/stacked-progress-bar.json` · [details](https://frontatlas.com/items/shadcn-stacked-progress-bar/)
 - [shadcn-svelte](https://www.shadcn-svelte.com) · License: MIT · [details](https://frontatlas.com/items/shadcn-svelte/)
-- [shadcn-table](https://www.shadcn-table.com) · License: MIT · [details](https://frontatlas.com/items/shadcn-table/)
 - [shadcn-templ](https://shadcn-templ.com) · License: MIT · `git clone https://github.com/axadrn/shadcn-templ` · [details](https://frontatlas.com/items/shadcn-templ/)
 - [shadcn-tiptap](https://tiptap.niazmorshed.dev) · License: MIT · `git clone https://github.com/NiazMorshed2007/shadcn-tiptap` · [details](https://frontatlas.com/items/shadcn-tiptap/)
 - [shadcn-ui-expansions](https://shadcnui-expansions.typeart.cc/) · License: MIT · `git clone https://github.com/hsuanyi-chou/shadcn-ui-expansions` · [details](https://frontatlas.com/items/shadcn-ui-expansions/)
@@ -3592,7 +3589,6 @@ Listed here? You can add this badge to your README:
 - [Iconbuddy](https://iconbuddy.com/) · [details](https://frontatlas.com/items/iconbuddy/)
 - [Iconer](https://iconer.app/) · [details](https://frontatlas.com/items/iconer/)
 - [iconfont](https://www.iconfont.cn/) · [details](https://frontatlas.com/items/iconfont-cn/)
-- [Iconhub](https://iconhub.io/) · [details](https://frontatlas.com/items/iconhub/)
 - [Iconic](https://iconic.app/) · [details](https://frontatlas.com/items/iconic-app/)
 - [Iconify](https://iconify.design/) · [details](https://frontatlas.com/items/iconify/)
 - [IconJar](https://geticonjar.com/) · [details](https://frontatlas.com/items/iconjar/)
