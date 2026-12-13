@@ -7448,7 +7448,7 @@
    "url": "https://github.com/terkelg/awesome-creative-coding",
    "page": "https://frontatlas.com/items/awesome-creative-coding/",
    "what": "創作系コードの入口集",
-   "note": "コードで絵や動きを作る分野の道具・作品・読み物を集めた一覧。ライセンスの明記は無く、リンク集として眺める用途。3D や動きの発想の入口にする。",
+   "note": "コードで絵や動きを作る分野の道具・作品・読み物を集めた一覧。リンク集として眺める用途。3D や動きの発想の入口にする。",
    "kind": [
     "github-repo"
    ],
@@ -11111,7 +11111,7 @@
    "name": "Bootstrap",
    "url": "https://getbootstrap.com",
    "page": "https://frontatlas.com/items/bootstrap/",
-   "what": "世界で一番使われている、画面づくり用の CSS と部品の一式。",
+   "what": "広く使われている、画面づくり用の CSS と部品の一式。",
    "note": "部品が一通りそろい、資料や日本語の記事も多い。見た目が似やすいので、色や余白を自分で直して使う。",
    "kind": [
     "github-repo",
@@ -41693,7 +41693,7 @@
    "url": "https://github.com/PixelsCommander/HTML-GL",
    "page": "https://frontatlas.com/items/html-gl/",
    "what": "ページの中身を WebGL で描き替える実験的な部品。",
-   "note": "2018年3月から更新がない。文字や画像に歪みなどを掛けられる。ライセンス表記が無く、更新も止まっているので、試作の見本として見るのがよい。",
+   "note": "2018年3月から更新がない。文字や画像に歪みなどを掛けられる。更新が止まっているので、試作の見本として見るのがよい。",
    "kind": [
     "github-repo",
     "3d"
@@ -49659,7 +49659,7 @@
    "url": "https://lexical.dev",
    "page": "https://frontatlas.com/items/lexical/",
    "what": "Meta が作った、拡張しやすい文章エディタの土台。",
-   "note": "megadraft の後継。画面は自分で組む土台で、Draft.js の後継として作られた。",
+   "note": "画面は自分で組む土台で、Draft.js の後継として作られた。",
    "kind": [
     "library",
     "github-repo"
@@ -80648,7 +80648,7 @@
    "url": "https://weui.github.io/react-weui/docs/",
    "page": "https://frontatlas.com/items/react-weui/",
    "what": "WeChat 風の見た目を作る React 部品。",
-   "note": "2020年7月から更新がない。WeChat のアプリ内ページ向け。2020年から止まっていて、ライセンスも表示がない。",
+   "note": "2020年7月から更新がない。WeChat のアプリ内ページ向け。2020年から止まっている。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -92214,7 +92214,7 @@
    "url": "https://sonner.emilkowal.ski",
    "page": "https://frontatlas.com/items/sonner/",
    "what": "見た目が整った、React の通知（トースト）部品。",
-   "note": "react-notifications-component の後継。設定が少なく、shadcn/ui でも標準で使われる。",
+   "note": "設定が少なく、shadcn/ui でも標準で使われる。",
    "kind": [
     "library",
     "github-repo",
@@ -116828,7 +116828,7 @@
    "name": "Vue3 DnD",
    "url": "https://www.vue3-dnd.com",
    "page": "https://frontatlas.com/items/vue3-dnd/",
-   "what": "React Dnd の仕組みを Vue の Composition API で使えるようにした物。",
+   "what": "React DnD の仕組みを Vue の Composition API で使えるようにした物。",
    "note": "Vue 2 と Vue 3 の両方に対応する。説明は専用の文書サイトにある。",
    "kind": [
     "library",
