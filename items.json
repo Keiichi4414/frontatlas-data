@@ -30967,7 +30967,7 @@
    "name": "flagcn",
    "url": "https://flagcn.dev",
    "page": "https://frontatlas.com/items/flagcn/",
-   "what": "306か国の国旗を、複数の画像形式と縦横比でそろえた部品。",
+   "what": "306種類の国旗を、複数の画像形式と縦横比でそろえた部品。",
    "note": "国選択欄などに使う。小さな部品だが、形式の幅が広い。",
    "kind": [
     "ui-components",
@@ -46917,7 +46917,7 @@
    "url": "https://kalyx-docs-site.vercel.app/",
    "page": "https://frontatlas.com/items/kalyx/",
    "what": "見た目を持たない React の日付選択部品で、7種類を同じ書き方で扱える。",
-   "note": "単日・期間・時刻・月・年・週に対応し、値は ISO 8601 の文字列でやり取りする。CSS は付かず、16KB 未満。",
+   "note": "単日・期間・時刻・日時・月・年・週に対応し、値は ISO 8601 の文字列でやり取りする。CSS は付かず、gzip で1つ約19KB。",
    "kind": [
     "ui-components",
     "library",
@@ -88304,7 +88304,7 @@
    "name": "shadcnblocks",
    "url": "https://shadcnblocks.com",
    "page": "https://frontatlas.com/items/shadcnblocks/",
-   "what": "1,429 ブロック・1,189 部品バリアントの大型集（索引の説明文）",
+   "what": "1,429 個のブロックと 1,189 種類の部品の変種を集めた、大型の部品集。",
    "note": "shadcn/ui で作られたページのセクションを、ブロックとして集めた部品集。",
    "kind": [
     "ui-components"
