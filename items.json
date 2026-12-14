@@ -708,7 +708,7 @@
    "url": "https://github.com/21st-dev/magic-mcp",
    "page": "https://frontatlas.com/items/21st-dev-magic-mcp/",
    "what": "21st.dev の部品を、AI のエディタから探して取り込ませる MCP サーバー。",
-   "note": "21st.dev の UI 部品を、AI のエディタから探して取り込むための MCP サーバー。プロキシがすべての MCP メッセージを 21st.dev の API へ転送する（README）",
+   "note": "21st.dev の UI 部品を、AI のエディタから探して取り込むための MCP サーバー。プロキシがすべての MCP メッセージを 21st.dev の API へ転送する。（README）",
    "kind": [
     "github-repo",
     "mcp"
@@ -1424,7 +1424,7 @@
    "url": "https://github.com/priyankark/a11y-mcp",
    "page": "https://frontatlas.com/items/priyankark-a11y-mcp/",
    "what": "URL を指定すると axe-core で点検し、AI に直させる MCP サーバー。",
-   "note": "axe-core で Webページのアクセシビリティを点検させるための MCP サーバー。Node 22.12+。Chromium が要る",
+   "note": "axe-core で Webページのアクセシビリティを点検させるための MCP サーバー。Node 22.12+。Chromium が要る。",
    "kind": [
     "github-repo",
     "mcp"
@@ -2718,7 +2718,7 @@
    "url": "https://github.com/vercel-labs/agent-browser",
    "page": "https://frontatlas.com/items/vercel-labs-agent-browser/",
    "what": "AI がブラウザを操作するための、ページを木として読むコマンド。",
-   "note": "AI がブラウザを操作するためのコマンド。ページをアクセシビリティの木として読み、要素を指して操作する。作った画面を AI に確かめさせる用途に向く。使い方を教えるスキルが付いている",
+   "note": "AI がブラウザを操作するためのコマンド。ページをアクセシビリティの木として読み、要素を指して操作する。作った画面を AI に確かめさせる用途に向く。使い方を教えるスキルが付いている。",
    "kind": [
     "github-repo",
     "cli",
@@ -5050,7 +5050,7 @@
    "url": "https://github.com/anthropics/claude-plugins-official",
    "page": "https://frontatlas.com/items/anthropics-claude-plugins-official/",
    "what": "Anthropic が配る、Claude Code 向けの公式プラグインの置き場。",
-   "note": "Claude Code で使える公式のプラグインを集めて配布している所。中のプラグインごとに権限が違う",
+   "note": "Claude Code で使える公式のプラグインを集めて配布している所。中のプラグインごとに権限が違う。",
    "kind": [
     "github-repo",
     "plugin"
@@ -7795,7 +7795,7 @@
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
    "page": "https://frontatlas.com/items/hesreallyhim-awesome-claude-code/",
    "what": "スキル・フック・コマンドなど、Claude Code 向けの資源を選んで並べたリンク集。",
-   "note": "Claude Code のスキル・フック・コマンドなどを集めたリンク集。一覧の中身は個別に診断が要る",
+   "note": "Claude Code のスキル・フック・コマンドなどを集めたリンク集。一覧の中身は個別に診断が要る。",
    "kind": [
     "github-repo",
     "list"
@@ -7874,7 +7874,7 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "page": "https://frontatlas.com/items/voltagent-awesome-design-md/",
    "what": "有名サイト風の見た目を AI に伝える DESIGN.md を集めたリポジトリ。",
-   "note": "有名サイト風の見た目を AI に伝えるための DESIGN.md を集めたリポジトリ。他社ブランドの見た目を写す用途は権利に注意",
+   "note": "有名サイト風の見た目を AI に伝えるための DESIGN.md を集めたリポジトリ。他社ブランドの見た目を写す用途は権利に注意。",
    "kind": [
     "github-repo",
     "list"
@@ -12465,7 +12465,7 @@
    "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
    "page": "https://frontatlas.com/items/openai-plugins-build-web-apps/",
    "what": "画面の実装とブラウザでの確認を任せる、OpenAI 公開のプラグイン。",
-   "note": "OpenAI が公開している ChatGPT・Codex 用のプラグイン。画面の実装・ブラウザでの動作確認・React と shadcn/ui の作法のスキルが入っている。Stripe と Supabase のスキルも同じ包みに入る",
+   "note": "OpenAI が公開している ChatGPT・Codex 用のプラグイン。画面の実装・ブラウザでの動作確認・React と shadcn/ui の作法のスキルが入っている。Stripe と Supabase のスキルも同じ包みに入る。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -12500,7 +12500,7 @@
    "url": "https://github.com/openai/plugins/tree/main/plugins/build-web-data-visualization",
    "page": "https://frontatlas.com/items/openai-plugins-build-web-data-visualization/",
    "what": "グラフ・地図・ダッシュボードの作り方を教える、OpenAI 公開のプラグイン。",
-   "note": "OpenAI が公開している ChatGPT・Codex 用のプラグイン。D3・Canvas・Three.js・React でのグラフの作り方、読みやすさの確認、テストのスキルが18本入っている",
+   "note": "OpenAI が公開している ChatGPT・Codex 用のプラグイン。D3・Canvas・Three.js・React でのグラフの作り方、読みやすさの確認、テストのスキルが18本入っている。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -14942,7 +14942,7 @@
    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "page": "https://frontatlas.com/items/chromedevtools-chrome-devtools-mcp/",
    "what": "AI から Chrome の開発者ツールを動かし、性能や表示を調べさせる MCP。",
-   "note": "AI のエディタから Chrome の開発者ツールを操作し、性能や表示を調べるための MCP サーバー。利用統計がデフォルトで有効。（`--no-usage-statistics`）トレース URL を CrUX API へ送る。（`--no-performance-crux` で外す）ブラウザの中身を MCP クライアントへ見せる",
+   "note": "AI のエディタから Chrome の開発者ツールを操作し、性能や表示を調べるための MCP サーバー。利用統計がデフォルトで有効。（`--no-usage-statistics`）トレース URL を CrUX API へ送る。（`--no-performance-crux` で外す）ブラウザの中身を MCP クライアントへ見せる。",
    "kind": [
     "github-repo",
     "plugin",
@@ -22996,7 +22996,7 @@
    "url": "https://github.com/dembrandt/dembrandt-skills",
    "page": "https://frontatlas.com/items/dembrandt-dembrandt-skills/",
    "what": "モーダルかドロワーかといった UX の判断を、AI に持たせるスキル集。",
-   "note": "AI が部品を書くときに抜けがちな、UX の判断を持たせるスキル集。何をすべきかと、守らないと何が壊れるかを組にして教える",
+   "note": "AI が部品を書くときに抜けがちな、UX の判断を持たせるスキル集。何をすべきかと、守らないと何が壊れるかを組にして教える。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -25600,7 +25600,7 @@
    "url": "https://github.com/patchorbit/domscribe",
    "page": "https://frontatlas.com/items/patchorbit-domscribe/",
    "what": "画面の要素から、それを書いたコードの場所を AI にたどらせる道具。",
-   "note": "動いている画面の要素から、それを書いたコードの場所を AI がたどれるようにする道具。「このボタンを直して」を、どのファイルのどこかまで伝えられる。ビルドの道具に組み込んで使う",
+   "note": "動いている画面の要素から、それを書いたコードの場所を AI がたどれるようにする道具。「このボタンを直して」を、どのファイルのどこかまで伝えられる。ビルドの道具に組み込んで使う。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -30581,7 +30581,7 @@
    "url": "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
    "page": "https://frontatlas.com/items/figma-mcp/",
    "what": "Figma のデザイン情報を AI のコーディング道具に渡す、Figma 公式の MCP。",
-   "note": "Figma のデザイン情報を、Claude Code などの AI のコーディング道具へ渡す Figma 公式の MCP サーバー。導入: `claude plugin install figma@claude-plugins-official`。Figma 側へ認証が要る。フォーラムに get_design_context の不具合報告あり（個人の報告）",
+   "note": "Figma のデザイン情報を、Claude Code などの AI のコーディング道具へ渡す Figma 公式の MCP サーバー。導入: `claude plugin install figma@claude-plugins-official`。Figma 側へ認証が要る。フォーラムに get_design_context の不具合報告あり。（個人の報告）",
    "kind": [
     "plugin",
     "mcp"
@@ -30844,7 +30844,7 @@
    "url": "https://github.com/mozilla/firefox-mcp",
    "page": "https://frontatlas.com/items/mozilla-firefox-mcp/",
    "what": "AI から Firefox を動かし、開発者ツールで調べさせる Mozilla の MCP。",
-   "note": "Mozilla が出している、AI から Firefox を動かすための MCP サーバー。作っているページを開いて、開発者ツールで調べさせられる。以前の名前は firefox-devtools-mcp。ブラウザの中身を AI の道具へ見せる",
+   "note": "Mozilla が出している、AI から Firefox を動かすための MCP サーバー。作っているページを開いて、開発者ツールで調べさせられる。以前の名前は firefox-devtools-mcp。ブラウザの中身を AI の道具へ見せる。",
    "kind": [
     "github-repo",
     "plugin",
@@ -34122,7 +34122,7 @@
    "url": "https://github.com/GLips/Figma-Context-MCP",
    "page": "https://frontatlas.com/items/glips-figma-context-mcp/",
    "what": "Figma のレイアウトとスタイルを軽くして、AI のコーディング道具に渡す MCP サーバー。",
-   "note": "Figma のレイアウトやスタイルを軽くまとめて、AI のコーディング道具へ渡す MCP サーバー。公式 Figma MCP があるので、Dev席が無い人向けの代替",
+   "note": "Figma のレイアウトやスタイルを軽くまとめて、AI のコーディング道具へ渡す MCP サーバー。公式 Figma MCP があるので、Dev席が無い人向けの代替。",
    "kind": [
     "github-repo",
     "mcp"
@@ -34174,7 +34174,7 @@
    "url": "https://www.framer.com/",
    "page": "https://frontatlas.com/items/framer-ai/",
    "what": "文章で頼むとサイトを作り、公開まで行う Web サイト制作サービス。",
-   "note": "AI でサイトを作り、そのまま公開まで行える Web サイト制作サービス。カスタムドメインは有料。生成物は Framer 上でホスト",
+   "note": "AI でサイトを作り、そのまま公開まで行える Web サイト制作サービス。カスタムドメインは有料。生成物は Framer 上でホスト。",
    "kind": [
     "ai-service"
    ],
@@ -35382,7 +35382,7 @@
    "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
    "page": "https://frontatlas.com/items/anthropics-skills-frontend-design/",
    "what": "見た目の方向を、ありがちな型に流さず決めさせるスキル。",
-   "note": "Anthropic が公開しているスキル。書体・配色・構成を、ありがちな型に流さず選ばせるための指示が入っている。Claude Code では公式のプラグインとして入る。中身は SKILL.md が1つ",
+   "note": "Anthropic が公開しているスキル。書体・配色・構成を、ありがちな型に流さず選ばせるための指示が入っている。Claude Code では公式のプラグインとして入る。中身は SKILL.md が1つ。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -35457,7 +35457,7 @@
    "url": "https://github.com/github/awesome-copilot/tree/main/plugins/frontend-web-dev",
    "page": "https://frontatlas.com/items/github-awesome-copilot-frontend-web-dev/",
    "what": "React の実装と Playwright のテスト作りを、GitHub Copilot に任せるプラグイン。",
-   "note": "GitHub の awesome-copilot にあるプラグイン。React 向けのエージェントと、Playwright でサイトを調べてテストを書くコマンドが入っている",
+   "note": "GitHub の awesome-copilot にあるプラグイン。React 向けのエージェントと、Playwright でサイトを調べてテストを書くコマンドが入っている。",
    "kind": [
     "github-repo",
     "plugin"
@@ -49381,7 +49381,7 @@
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
    "page": "https://frontatlas.com/items/lemomo-ai-lemo-opuscar/",
    "what": "コードだけで映像を作る、99種の映像の型を持つ Claude Code のプラグイン。",
-   "note": "コードで映像を作る Claude Code のプラグイン。Node・ffmpeg・Python が要る。デザイン用ではなく映像用",
+   "note": "コードで映像を作る Claude Code のプラグイン。Node・ffmpeg・Python が要る。デザイン用ではなく映像用。",
    "kind": [
     "github-repo",
     "plugin"
@@ -50017,7 +50017,7 @@
    "url": "https://github.com/GoogleChrome/lighthouse",
    "page": "https://frontatlas.com/items/googlechrome-lighthouse/",
    "what": "ページの性能・アクセシビリティ・SEO を採点する、Google の検査コマンド。",
-   "note": "Web ページの性能・アクセシビリティ・SEO を自動で検査して点数を出す、Google の検査ツール。Chrome DevTools MCP の性能分析と一部重なる",
+   "note": "Web ページの性能・アクセシビリティ・SEO を自動で検査して点数を出す、Google の検査ツール。Chrome DevTools MCP の性能分析と一部重なる。",
    "kind": [
     "github-repo",
     "cli"
@@ -57425,7 +57425,7 @@
    "url": "https://github.com/GoogleChrome/modern-web-guidance",
    "page": "https://frontatlas.com/items/googlechrome-modern-web-guidance/",
    "what": "新しい CSS や API の書き方を AI に持たせる、Chrome チームのスキル。",
-   "note": "Chrome のチームが出している、今の Web の標準的な書き方を AI に持たせるスキル。古い書き方で作られがちな所を、新しい CSS や API に寄せる。主な AI の道具それぞれの入れ方が用意されている",
+   "note": "Chrome のチームが出している、今の Web の標準的な書き方を AI に持たせるスキル。古い書き方で作られがちな所を、新しい CSS や API に寄せる。主な AI の道具それぞれの入れ方が用意されている。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -59246,7 +59246,7 @@
    "url": "https://github.com/gemini-cli-extensions/nanobanana",
    "page": "https://frontatlas.com/items/gemini-cli-extensions-nanobanana/",
    "what": "Gemini の画像モデルで、画像の生成と編集を行う Gemini CLI の拡張。",
-   "note": "Gemini の画像モデルで、画像の生成と編集を Gemini CLI から行う拡張。拡張は無料。画像を作るには Gemini API のキーが要り、使った分の料金は Gemini API の側で決まる",
+   "note": "Gemini の画像モデルで、画像の生成と編集を Gemini CLI から行う拡張。拡張は無料。画像を作るには Gemini API のキーが要り、使った分の料金は Gemini API の側で決まる。",
    "kind": [
     "github-repo",
     "plugin",
@@ -62971,7 +62971,7 @@
    "url": "https://github.com/onlook-dev/onlook",
    "page": "https://frontatlas.com/items/onlook-dev-onlook/",
    "what": "デスクトップアプリ（OSS）",
-   "note": "自分のコードの画面をキャンバス上で直接編集し、その変更を AI に渡すデスクトップアプリ。オープンソースで公開されている。公式ダウンロード版の利用統計はデフォルトで有効。（`STUDIO_TELEMETRY=0`）コードは手元に残る（README）",
+   "note": "自分のコードの画面をキャンバス上で直接編集し、その変更を AI に渡すデスクトップアプリ。オープンソースで公開されている。公式ダウンロード版の利用統計はデフォルトで有効。（`STUDIO_TELEMETRY=0`）コードは手元に残る。（README）",
    "kind": [
     "github-repo",
     "ai-service"
@@ -67965,7 +67965,7 @@
    "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/playground",
    "page": "https://frontatlas.com/items/anthropics-claude-plugins-playground/",
    "what": "つまみで見た目を動かして決める、1ファイルの HTML を作らせるプラグイン。",
-   "note": "Anthropic の公式の置き場にあるプラグイン。左に操作、右に見た目が出る1ファイルの HTML を作り、決めた内容を指示文として写して Claude に戻す。デザインのほか、データや文章の確認の型も入っている",
+   "note": "Anthropic の公式の置き場にあるプラグイン。左に操作、右に見た目が出る1ファイルの HTML を作り、決めた内容を指示文として写して Claude に戻す。デザインのほか、データや文章の確認の型も入っている。",
    "kind": [
     "github-repo",
     "plugin"
@@ -67996,7 +67996,7 @@
    "url": "https://github.com/microsoft/playwright-mcp",
    "page": "https://frontatlas.com/items/microsoft-playwright-mcp/",
    "what": "AI にブラウザを操作させ、ページの確認や撮影をさせる Microsoft の MCP。",
-   "note": "AI にブラウザを操作させ、ページの確認や撮影をさせるための MCP サーバー。ブラウザを操作できる",
+   "note": "AI にブラウザを操作させ、ページの確認や撮影をさせるための MCP サーバー。ブラウザを操作できる。",
    "kind": [
     "github-repo",
     "plugin",
@@ -82017,7 +82017,7 @@
    "url": "https://www.relume.ai/",
    "page": "https://frontatlas.com/items/relume/",
    "what": "サイトの構成図とワイヤーフレームを AI で作り、Figma や Webflow へ出すサービス。",
-   "note": "サイトマップやワイヤーフレームを AI で作り、Figma や Webflow に書き出せる Web サービス。Free は公開サイトに Relume のバッジが出る",
+   "note": "サイトマップやワイヤーフレームを AI で作り、Figma や Webflow に書き出せる Web サービス。Free は公開サイトに Relume のバッジが出る。",
    "kind": [
     "ai-service"
    ],
@@ -82269,7 +82269,7 @@
    "url": "https://github.com/Jakeschincariol/replica-skill",
    "page": "https://frontatlas.com/items/jakeschincariol-replica-skill/",
    "what": "既存のアプリを調べて作り直し、検査まで行う Claude のスキル11本の集まり。",
-   "note": "既存のサイトやアプリを見て、似た構成のものを作り直す Claude Code のプラグイン。権利に注意",
+   "note": "既存のサイトやアプリを見て、似た構成のものを作り直す Claude Code のプラグイン。権利に注意。",
    "kind": [
     "github-repo",
     "plugin"
@@ -83561,7 +83561,7 @@
    "url": "https://github.com/ruvnet/ruflo",
    "page": "https://frontatlas.com/items/ruvnet-ruflo/",
    "what": "CLI＋MCP＋プラグイン",
-   "note": "複数の AI エージェントを組み合わせて動かすためのコマンドの道具と MCP サーバー。権限が強い。デザイン用ではない",
+   "note": "複数の AI エージェントを組み合わせて動かすためのコマンドの道具と MCP サーバー。権限が強い。デザイン用ではない。",
    "kind": [
     "github-repo",
     "plugin",
@@ -86689,7 +86689,7 @@
    "url": "https://ui.shadcn.com/docs/mcp",
    "page": "https://frontatlas.com/items/shadcn-mcp/",
    "what": "shadcn の部品レジストリを、AI の道具から検索して入れさせる公式の MCP。",
-   "note": "AI の道具から shadcn の部品レジストリを検索し、部品をプロジェクトに入れられる MCP サーバー。非公開レジストリのトークンは .env.local に置く",
+   "note": "AI の道具から shadcn の部品レジストリを検索し、部品をプロジェクトに入れられる MCP サーバー。非公開レジストリのトークンは .env.local に置く。",
    "kind": [
     "mcp"
    ],
@@ -91005,7 +91005,7 @@
    "url": "https://github.com/NVIDIA/SkillSpector",
    "page": "https://frontatlas.com/items/nvidia-skillspector/",
    "what": "他人が作った AI のスキルに危険な中身がないかを調べる、NVIDIA のコマンド。",
-   "note": "他の人が作った AI エージェント用スキルに危険な中身がないかを調べるコマンドの道具。`--no-llm` は文字の並びだけで判定するので赤が出やすい",
+   "note": "他の人が作った AI エージェント用スキルに危険な中身がないかを調べるコマンドの道具。`--no-llm` は文字の並びだけで判定するので赤が出やすい。",
    "kind": [
     "github-repo",
     "cli"
@@ -94245,7 +94245,7 @@
    "url": "https://github.com/gemini-cli-extensions/stitch",
    "page": "https://frontatlas.com/items/gemini-cli-extensions-stitch/",
    "what": "Google の UI デザイン道具 Stitch を、Gemini CLI から操る拡張。",
-   "note": "Google の UI デザインの道具 Stitch を、Gemini CLI から言葉で操作するための拡張。中身は Stitch の MCP サーバーへのつなぎ。Stitch の API キーか Google Cloud の認証が要る",
+   "note": "Google の UI デザインの道具 Stitch を、Gemini CLI から言葉で操作するための拡張。中身は Stitch の MCP サーバーへのつなぎ。Stitch の API キーか Google Cloud の認証が要る。",
    "kind": [
     "github-repo",
     "plugin",
@@ -94893,7 +94893,7 @@
    "url": "https://www.subframe.com/",
    "page": "https://frontatlas.com/items/subframe/",
    "what": "キャンバスで画面を作り、React のコードと同期するデザインサービス。",
-   "note": "キャンバスで画面をデザインし、React のコードと同期できる Web サービス。キャンバスはクラウド、コードは手元。React 前提で最適",
+   "note": "キャンバスで画面をデザインし、React のコードと同期できる Web サービス。キャンバスはクラウド、コードは手元。React 前提で最適。",
    "kind": [
     "ai-service"
    ],
@@ -95961,7 +95961,7 @@
    "url": "https://github.com/sveltejs/ai-tools",
    "page": "https://frontatlas.com/items/sveltejs-ai-tools/",
    "what": "Svelte の公式ドキュメントを引かせ、書いたコードを点検する公式の MCP。",
-   "note": "Svelte のチームが出している公式の MCP サーバー。AI が Svelte 5 の今の書き方で書けるように、ドキュメントを引かせる。Claude Code と Cursor 向けの包みがある",
+   "note": "Svelte のチームが出している公式の MCP サーバー。AI が Svelte 5 の今の書き方で書けるように、ドキュメントを引かせる。Claude Code と Cursor 向けの包みがある。",
    "kind": [
     "github-repo",
     "plugin",
@@ -100250,7 +100250,7 @@
    "url": "https://github.com/Leonxlnx/taste-skill",
    "page": "https://frontatlas.com/items/leonxlnx-taste-skill/",
    "what": "配色・書体・ヒーローの決め方を AI に与え、仕上がりを検査するスキル集。",
-   "note": "配色・フォント・ヒーローの決め方を AI に与え、仕上がりを検査するフロントエンド用のスキル集。Stop フックで動く仕上げ検査。（gate.mjs）写真・フォント取得時に外部通信。Node22+ と Chrome が要る",
+   "note": "配色・フォント・ヒーローの決め方を AI に与え、仕上がりを検査するフロントエンド用のスキル集。Stop フックで動く仕上げ検査。（gate.mjs）写真・フォント取得時に外部通信。Node22+ と Chrome が要る。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -101652,7 +101652,7 @@
    "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
    "page": "https://frontatlas.com/items/anthropics-skills-theme-factory/",
    "what": "配色と書体を決めた10個のテーマを、資料や HTML に当てるスキル。",
-   "note": "Anthropic が公開しているスキル。配色と書体を決めた10個のテーマが入っていて、作った HTML や資料に当てる。新しいテーマをその場で作らせることもできる。Claude Code では example-skills のプラグインに入っている",
+   "note": "Anthropic が公開しているスキル。配色と書体を決めた10個のテーマが入っていて、作った HTML や資料に当てる。新しいテーマをその場で作らせることもできる。Claude Code では example-skills のプラグインに入っている。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -109302,7 +109302,7 @@
    "url": "https://v0.app/",
    "page": "https://frontatlas.com/items/v0/",
    "what": "文章から React と Tailwind の画面を作る、Vercel の生成サービス。",
-   "note": "文章で指示すると React と Tailwind の UI を作る、Vercel の Web サービス。生成物は Vercel 側の画面で作る",
+   "note": "文章で指示すると React と Tailwind の UI を作る、Vercel の Web サービス。生成物は Vercel 側の画面で作る。",
    "kind": [
     "ai-service"
    ],
@@ -110332,7 +110332,7 @@
    "url": "https://github.com/vercel-labs/agent-skills",
    "page": "https://frontatlas.com/items/vercel-labs-agent-skills/",
    "what": "UI の点検や React の書き方を AI に教える、Vercel のスキル集。",
-   "note": "AI の道具に UI の点検や React の書き方を教える、Vercel のスキル集。`npx skills add`。deploy-to-vercel は Vercel への通信を伴う",
+   "note": "AI の道具に UI の点検や React の書き方を教える、Vercel のスキル集。`npx skills add`。deploy-to-vercel は Vercel への通信を伴う。",
    "kind": [
     "github-repo",
     "ai-skill"
@@ -112090,7 +112090,7 @@
    "url": "https://vue-bits.dev",
    "page": "https://frontatlas.com/items/vue-bits/",
    "what": "React Bits と同じ作者による、その Vue 版。",
-   "note": "動きのある部品を Vue で使える、React Bits の Vue 版の部品集。",
+   "note": "",
    "kind": [
     "ui-components"
    ],
@@ -119039,7 +119039,7 @@
    "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
    "page": "https://frontatlas.com/items/anthropics-skills-web-artifacts-builder/",
    "what": "React と shadcn/ui で作った画面を、1つの HTML にまとめるスキル。",
-   "note": "Anthropic が公開しているスキル。状態の管理や画面の切り替えがある HTML のアーティファクトを、1つのファイルにまとめる道具が入っている。Claude Code では example-skills のプラグインに入っている",
+   "note": "Anthropic が公開しているスキル。状態の管理や画面の切り替えがある HTML のアーティファクトを、1つのファイルにまとめる道具が入っている。Claude Code では example-skills のプラグインに入っている。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -119112,7 +119112,7 @@
    "url": "https://github.com/addyosmani/web-quality-skills",
    "page": "https://frontatlas.com/items/addyosmani-web-quality-skills/",
    "what": "Lighthouse と Core Web Vitals の考え方で、ページの質を AI に直させるスキル集。",
-   "note": "Lighthouse と Core Web Vitals の考え方をもとに、ページの質を AI に点検・改善させるスキル集。フレームワークを問わない",
+   "note": "Lighthouse と Core Web Vitals の考え方をもとに、ページの質を AI に点検・改善させるスキル集。フレームワークを問わない。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -119178,7 +119178,7 @@
    "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
    "page": "https://frontatlas.com/items/anthropics-skills-webapp-testing/",
    "what": "手元の Web アプリを Playwright で開き、動きを確かめさせるスキル。",
-   "note": "Anthropic が公開しているスキル。画面の動きの確認・画面写真・ブラウザのログの確認を、Playwright の Python スクリプトで行う。Claude Code では example-skills のプラグインに入っている",
+   "note": "Anthropic が公開しているスキル。画面の動きの確認・画面写真・ブラウザのログの確認を、Playwright の Python スクリプトで行う。Claude Code では example-skills のプラグインに入っている。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -121627,7 +121627,7 @@
    "url": "https://zenn.dev/topics/css",
    "page": "https://frontatlas.com/items/zenn-css/",
    "what": "Zenn の CSS の話題に集まる、日本語の技術記事のページ。",
-   "note": "CSS について書かれた日本語の技術記事が集まる、Zenn の話題別のページ。",
+   "note": "",
    "kind": [
     "trend-source",
     "gallery"
