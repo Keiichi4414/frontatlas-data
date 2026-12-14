@@ -5,7 +5,7 @@ description: Find front-end resources that are alive today, from the FRONT ATLAS
 
 # FRONT ATLAS
 
-FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (in Japanese), tags, the project's license as recorded, and an install command when there is one.
+FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (`what` in Japanese, `what_en` in English), tags, the project's license as recorded, and an install command when there is one.
 
 ## How to search
 
@@ -18,7 +18,7 @@ FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. E
    - `--ai`: claude, chatgpt, gemini, cursor, copilot, grok, agent-skills
    - `--permissive`: only entries whose recorded license is MIT, Apache-2.0, BSD, ISC, CC0, Zlib or Unlicense (MPL-2.0 and GPL are not included)
    - Words are matched in English and Japanese. If nothing comes back, drop a filter or use a broader word before saying there is none.
-3. Answer with 3 to 5 options. For each: name with its URL, one line on what it is (translate the Japanese description into the user's language), license, and the install command if there is one.
+3. Answer with 3 to 5 options. For each: name with its URL, one line on what it is (use `what` for a Japanese-speaking user and `what_en` otherwise; translate only when `what_en` is missing or the user speaks another language), license, and the install command if there is one.
 
 ## How to check a project's dependencies
 

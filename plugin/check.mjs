@@ -75,7 +75,7 @@ export function check(pkg, data, watch, { repoOf } = {}) {
 
   const projTech = [...new Set(deps.map((d) => TECH[d.name]).filter(Boolean))];
   const alt = (o, want, refLicense) => ({
-    name: o.name, url: o.url, frontatlas_page: o.page, what: o.what, tech: o.tech,
+    name: o.name, url: o.url, frontatlas_page: o.page, what: o.what, ...(o.what_en ? { what_en: o.what_en } : {}), tech: o.tech,
     license: o.license || 'not recorded', install: o.install || (o.npm ? `npm install ${o.npm}` : ''),
     tech_fit: !want.length || !o.tech?.length ? 'unknown' : overlap(o.tech, want) ? 'match' : 'different',
     license_fit: !o.license ? 'not recorded' : o.license === refLicense ? 'same' : PERMISSIVE.has(o.license) ? 'permissive' : 'other',
@@ -168,7 +168,7 @@ export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL }
   assert.deepEqual(['^1.2.3', '>=1 <2 || 3.x', 'latest', './local', 'npm:@scope/name@^1', 'catalog:', 'https://gitlab.com/a/b', 'gitlab:a/b'].map(ghOf).filter(Boolean), []);
   assert.equal(ghOf('vuejs/core'), 'vuejs/core');
   const it = (id, o = {}) => ({ id, name: id, url: `https://${id}.example/`, page: `p/${id}`, what: `${id} の説明`, kind: ['library'], use: ['components'], tech: ['react'], license: 'MIT', install: '', ...o });
-  const data = { url: 'u', checked_on: '2026-12-10', items: [it('ok', { npm: 'ok-ui' }), it('old', { repo: 'O/Old', npm: 'old-ui' }), it('alt-a', { npm: 'alt-a' }), it('alt-vue', { tech: ['vue'], license: 'GPL-3.0' }), it('repo-only', { repo: 'x/repo-only' })] };
+  const data = { url: 'u', checked_on: '2026-12-10', items: [it('ok', { npm: 'ok-ui' }), it('old', { repo: 'O/Old', npm: 'old-ui' }), it('alt-a', { npm: 'alt-a', what_en: 'An alt.' }), it('alt-vue', { tech: ['vue'], license: 'GPL-3.0' }), it('repo-only', { repo: 'x/repo-only' })] };
   const watch = { v: 1, checked_on: '2026-12-10', rows: [
     { k: [hashKey('npm:gone-ui'), hashKey('gh:owner/gone'), hashKey('id:gone')], what: 'dead', since: '2026-12-03', alt: ['alt-vue', 'alt-a', 'no-such-id'] },
     { k: [hashKey('npm:old-ui'), hashKey('gh:o/old')], what: 'archived', since: null, id: 'old' },
@@ -178,6 +178,7 @@ export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL }
   const r = check(pkg, data, watch, { repoOf: (n) => (n === 'viaRepo' ? { url: 'https://github.com/X/Repo-Only.git' } : '') });
   assert.deepEqual(r.dead.map((x) => x.dependency), ['gone-ui', 'fork']); // npm の名前でも、github: の指定でも当たる。id だけが同じ「gone」は当てない
   assert.deepEqual(r.dead[0].alternatives.map((a) => [a.name, a.tech_fit, a.license_fit]), [['alt-a', 'match', 'permissive'], ['alt-vue', 'different', 'other']]); // 技術が合う物が先。items.json に無い alt は出さない
+  assert.deepEqual(r.dead[0].alternatives.map((a) => a.what_en), ['An alt.', undefined]); // 英語の欄はある件だけ出す
   assert.equal(r.dead[0].alternatives[0].install, 'npm install alt-a');
   assert.deepEqual([r.archived[0].dependency, r.archived[0].since, r.license_changed[0].from, r.license_changed[0].to], ['renamed', null, 'MIT', 'Apache-2.0']); // 別名（npm:）の本当の名前で当たる
   assert.ok(r.archived[0].alternatives.length && r.archived[0].alternatives.every((a) => a.name !== 'old' && a.license_fit !== 'other'));

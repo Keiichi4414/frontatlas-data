@@ -7,7 +7,7 @@ import { checkFile } from './check.mjs';
 
 const TOOL = {
   name: 'find_frontend_resources',
-  description: 'Search FRONT ATLAS, a list of front-end references checked daily for liveness: AI skills, plugins, MCP servers, UI components, libraries, motion, 3D, galleries, fonts, colors. Only items that opened on the last daily check are listed. Returns name, URL, license, install command and the FRONT ATLAS page. Descriptions are in Japanese.',
+  description: 'Search FRONT ATLAS, a list of front-end references checked daily for liveness: AI skills, plugins, MCP servers, UI components, libraries, motion, 3D, galleries, fonts, colors. Only items that opened on the last daily check are listed. Returns name, URL, license, install command and the FRONT ATLAS page. Descriptions (what) are in Japanese; what_en is the English version.',
   inputSchema: {
     type: 'object',
     properties: {
@@ -37,7 +37,7 @@ const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...m
 
 async function handle(req) {
   const { id, method, params } = req;
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.3.0' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.4.0' } };
   if (method === 'ping') return {};
   if (method === 'tools/list') return { tools: [TOOL, CHECK] };
   if (method === 'tools/call') {
