@@ -4153,7 +4153,7 @@
    "url": "https://mgechev.github.io/angular-seed",
    "page": "https://frontatlas.com/items/angular-seed/",
    "what": "Angular の出だしに使う、設定済みのひな形。",
-   "note": "2019年3月から更新がない。2019年3月から更新が止まり、作者が非推奨としている。古い Angular 向けなので、今は公式の CLI で始めるほうがよい。",
+   "note": "2019年3月から更新がない。作者が非推奨としている。古い Angular 向けなので、今は公式の CLI で始めるほうがよい。",
    "kind": [
     "github-repo"
    ],
@@ -4218,7 +4218,7 @@
    "url": "https://anijs.github.io/",
    "page": "https://frontatlas.com/items/anijs/",
    "what": "コードを書かずに、HTML の属性だけで動きを付ける部品。",
-   "note": "2020年10月から更新がない。2020年を最後に更新が止まっている。",
+   "note": "2020年10月から更新がない。",
    "kind": [
     "library",
     "motion",
@@ -7258,7 +7258,7 @@
    "url": "https://getavataaars.com/",
    "page": "https://frontatlas.com/items/avataaars-generator/",
    "what": "髪型や服、表情を選んで似顔絵のアバターを作り、画像で受け取れる",
-   "note": "2021年9月から更新がない。2021年9月からコードの更新がない。個人・商用とも無料で使える。元の絵は Pablo Stanley の Sketch ライブラリ。React の部品として組み込む方法もある。",
+   "note": "2021年9月から更新がない。個人・商用とも無料で使える。元の絵は Pablo Stanley の Sketch ライブラリ。React の部品として組み込む方法もある。",
    "kind": [
     "generator",
     "asset"
@@ -7461,7 +7461,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "CC0-1.0",
+   "license": "",
    "install": "",
    "repo": "terkelg/awesome-creative-coding",
    "npm": "",
@@ -13454,7 +13454,7 @@
    "url": "https://pmndrs.github.io/cannon-es/",
    "page": "https://frontatlas.com/items/cannon-es/",
    "what": "3D の世界に重さや衝突を足す物理エンジン。",
-   "note": "2024年1月から更新がない。更新は 2024 年 1 月で止まりぎみ。ただし react-three-fiber の物理で今も広く使われ、軽くて素直。重い物理が要るなら別の選択肢も見る。",
+   "note": "2024年1月から更新がない。react-three-fiber の物理で今も広く使われ、軽くて素直。重い物理が要るなら別の選択肢も見る。",
    "kind": [
     "3d",
     "library",
@@ -20906,7 +20906,7 @@
    "url": "https://projects.verou.me/css3patterns/",
    "page": "https://frontatlas.com/items/css3-patterns/",
    "what": "CSS のグラデーションだけで描いた背景の模様を、写せる形で並べたギャラリー。",
-   "note": "2022年8月から更新がない。新しい更新は止まっている。",
+   "note": "2022年8月から更新がない。",
    "kind": [
     "gallery",
     "github-repo"
@@ -28802,7 +28802,7 @@
    "url": "https://epic-spinners.vuestic.dev/",
    "page": "https://frontatlas.com/items/epic-spinners/",
    "what": "読み込み中の回転表示を集めた CSS 集。",
-   "note": "2024年9月から更新がない。CSS だけで動く読み込み表示が数十種類ある。Vue 向けの包みが付く。更新は止まりぎみ。",
+   "note": "2024年9月から更新がない。CSS だけで動く読み込み表示が数十種類ある。Vue 向けの包みが付く。",
    "kind": [
     "github-repo",
     "library",
@@ -39443,8 +39443,8 @@
    "name": "Groot Studio",
    "url": "https://grootstudio.dev",
    "page": "https://frontatlas.com/items/grootstudio/",
-   "what": "検索に強く高速な React 向けの部品と雛形。",
-   "note": "公式の説明では検索に強い作りを売りにしている。",
+   "what": "shadcn の形で配る、Next.js 向けの部品の目録。",
+   "note": "",
    "kind": [
     "ui-components",
     "github-repo"
@@ -40990,7 +40990,7 @@
    "url": "https://github.com/Jannchie/Historical-ranking-data-visualization-based-on-d3.js",
    "page": "https://frontatlas.com/items/historical-ranking-data-visualization/",
    "what": "順位の移り変わりを動く横棒グラフにする D3 の作例。",
-   "note": "2020年10月から更新がない。2020年10月から更新が止まり、作者が非推奨としている。GPL-3.0 なので、製品に混ぜる前に条件を確かめる。見本として眺めるのが向く。",
+   "note": "2020年10月から更新がない。作者が非推奨としている。GPL-3.0 なので、製品に混ぜる前に条件を確かめる。見本として眺めるのが向く。",
    "kind": [
     "github-repo"
    ],
@@ -41662,7 +41662,7 @@
    "url": "https://github.com/PixelsCommander/HTML-GL",
    "page": "https://frontatlas.com/items/html-gl/",
    "what": "ページの中身を WebGL で描き替える実験的な部品。",
-   "note": "2018年3月から更新がない。文字や画像に歪みなどを掛けられる。更新が止まっているので、試作の見本として見るのがよい。",
+   "note": "2018年3月から更新がない。文字や画像に歪みなどを掛けられる。試作の見本として見るのがよい。",
    "kind": [
     "github-repo",
     "3d"
@@ -43283,7 +43283,7 @@
    "url": "https://iconpark.oceanengine.com/",
    "page": "https://frontatlas.com/items/iconpark/",
    "what": "ByteDance が公開している2,000を超えるアイコン集",
-   "note": "アーカイブ済みで、読み取り専用。線の太さや塗りの型を画面で変えてから取り出せる。リポジトリは更新が止まり、保管の扱いになっている。",
+   "note": "アーカイブ済みで、読み取り専用。線の太さや塗りの型を画面で変えてから取り出せる。",
    "kind": [
     "asset",
     "github-repo"
@@ -43675,7 +43675,7 @@
    "url": "https://yyhsong.github.io/iDataV",
    "page": "https://frontatlas.com/items/idatav/",
    "what": "データを大きな画面に並べる、可視化のデモ。",
-   "note": "2021年7月から更新がない。大きな画面に見せるデータの見本。2021年から更新が止まっていて、中国語の説明が中心。",
+   "note": "2021年7月から更新がない。大きな画面に見せるデータの見本。説明は中国語が中心。",
    "kind": [
     "github-repo",
     "ui-components"
@@ -47304,7 +47304,7 @@
    "url": "https://josephuspaye.github.io/Keen-UI/",
    "page": "https://frontatlas.com/items/keen-ui/",
    "what": "Material Design 風の軽い Vue 部品集。",
-   "note": "2023年4月から更新がない。2023年4月から更新が止まっていて、Vue 2 向け。Vue 3 なら Vuestic UI などを見る。",
+   "note": "2023年4月から更新がない。Vue 2 向け。Vue 3 なら Vuestic UI などを見る。",
    "kind": [
     "github-repo",
     "library"
@@ -47658,7 +47658,7 @@
    "url": "https://www.keyshapeapp.com/",
    "page": "https://frontatlas.com/items/keyshape/",
    "what": "SVG のアニメーションを作る Mac 用アプリで、作ったものを Web でそのまま使える形で書き出せる。",
-   "note": "作った動きを Web でそのまま使える形で書き出せる。",
+   "note": "",
    "kind": [
     "generator",
     "motion"
@@ -48585,7 +48585,7 @@
    "url": "https://kutty.netlify.app/",
    "page": "https://frontatlas.com/items/kutty/",
    "what": "Web の画面でよく使う部品を足す、Tailwind のプラグイン。",
-   "note": "2023年9月から更新がない。2023年を最後に更新が止まっている。",
+   "note": "2023年9月から更新がない。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -61379,8 +61379,8 @@
    "name": "Noto フォント",
    "url": "https://fonts.google.com/noto",
    "page": "https://frontatlas.com/items/noto-fonts/",
-   "what": "多言語（日本語）の Noto",
-   "note": "Google が公開している、日本語を含む多言語の無料フォント。",
+   "what": "日本語を含む多言語の Noto フォント。",
+   "note": "Google が公開している無料のフォント。",
    "kind": [
     "font"
    ],
@@ -62370,7 +62370,7 @@
    "url": "https://github.com/oframe/ogl",
    "page": "https://frontatlas.com/items/oframe-ogl/",
    "what": "小さな WebGL ライブラリ",
-   "note": "小さく軽い WebGL のライブラリ。",
+   "note": "",
    "kind": [
     "github-repo",
     "3d"
@@ -64301,7 +64301,7 @@
    "url": "https://owlcarousel2.github.io/OwlCarousel2/",
    "page": "https://frontatlas.com/items/owl-carousel-2/",
    "what": "指でも動かせる、jQuery のスライダー。",
-   "note": "2019年7月から更新がない。jQuery が要る。新しい更新は止まっている。",
+   "note": "2019年7月から更新がない。jQuery が要る。",
    "kind": [
     "library",
     "github-repo"
@@ -65916,7 +65916,7 @@
    "url": "https://pele.run",
    "page": "https://frontatlas.com/items/obsidian-pele/",
    "what": "Mermaid の図を速く描く、Obsidian 系の道具。",
-   "note": "Mermaid の描画を高速にする。",
+   "note": "",
    "kind": [
     "github-repo",
     "ui-components"
@@ -68274,7 +68274,7 @@
    "url": "https://sciactive.com/pnotify/",
    "page": "https://frontatlas.com/items/pnotify/",
    "what": "画面の隅に出る通知（トースト）の部品。",
-   "note": "2022年11月から更新がない。いろいろな枠組みの上で動く。更新が止まっているので、新規なら代わりを先に見る。",
+   "note": "2022年11月から更新がない。いろいろな枠組みの上で動く。新規なら代わりを先に見る。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -71310,7 +71310,7 @@
    "name": "Radix / Base UI",
    "url": "https://radix-shadcn.dev/#create",
    "page": "https://frontatlas.com/items/radix-shadcn/",
-   "what": "Radix Themes の見た目と色を、shadcn の新しい土台の上に作り直した物。",
+   "what": "Radix Themes の見た目と色を、shadcn の Base UI 版の土台の上に作り直した物。",
    "note": "Radix 系の部品に依存しない作り。見た目だけ Radix に寄せたいときに向く。",
    "kind": [
     "ui-components"
@@ -75025,7 +75025,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "npm i @table-library/react-table-library",
    "repo": "table-library/react-table-library",
    "npm": "@table-library/react-table-library",
@@ -75628,7 +75628,7 @@
    "url": "http://davidtheclark.github.io/react-aria-modal/demo/",
    "page": "https://frontatlas.com/items/react-aria-modal/",
    "what": "読み上げ対応に配慮した React のモーダル（重ね表示）部品。",
-   "note": "2023年10月から更新がない。2023年10月から更新が止まり、作者が引き継ぎ手を探している。今は HTML 標準の dialog が代わりになる。",
+   "note": "2023年10月から更新がない。作者が引き継ぎ手を探している。今は HTML 標準の dialog が代わりになる。",
    "kind": [
     "library",
     "github-repo",
@@ -76132,7 +76132,7 @@
    "url": "https://github.com/nkbt/react-collapse",
    "page": "https://frontatlas.com/items/react-collapse/",
    "what": "高さが変わる要素を滑らかに開閉する React 部品。",
-   "note": "2022年10月から更新がない。中身の高さが変わっても、滑らかに開閉できる。2022年10月で更新は止まっているが、React 19 の指定にも合う。",
+   "note": "2022年10月から更新がない。中身の高さが変わっても、滑らかに開閉できる。React 19 の指定にも合う。",
    "kind": [
     "library",
     "motion",
@@ -77327,7 +77327,7 @@
    "url": "https://react-hotkeys-hook.vercel.app/",
    "page": "https://frontatlas.com/items/react-hotkeys-hook/",
    "what": "キーボードのショートカットを付ける React のフック。",
-   "note": "React HotKeys の後継。フック1つでキーの組み合わせを登録でき、更新が続いている。",
+   "note": "フック1つでキーの組み合わせを登録できる。",
    "kind": [
     "github-repo",
     "library"
@@ -77533,7 +77533,7 @@
    "url": "http://clauderic.github.io/react-infinite-calendar/",
    "page": "https://frontatlas.com/items/react-infinite-calendar/",
    "what": "縦に無限に続く、日付選択のカレンダー。",
-   "note": "2019年3月から更新がない。スクロールで月が続く見た目が特徴。更新が止まっているので、新しい React では動作を確かめてから使う。",
+   "note": "2019年3月から更新がない。スクロールで月が続く見た目が特徴。新しい React では動作を確かめてから使う。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -78253,7 +78253,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "npm i react-mobile-picker",
    "repo": "adcentury/react-mobile-picker",
    "npm": "react-mobile-picker",
@@ -78551,7 +78551,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "npm i react-multi-email",
    "repo": "axisj/react-multi-email",
    "npm": "react-multi-email",
@@ -79427,7 +79427,7 @@
    "url": "https://github.com/borisyankov/react-sparklines",
    "page": "https://frontatlas.com/items/react-sparklines/",
    "what": "文中に置ける小さな折れ線グラフ（React）",
-   "note": "2024年9月から更新がない。軸や目盛りの無い、傾向だけを見せる小さな線グラフ。更新は2024年9月で止まりぎみだが、代わりになる物が少ない。",
+   "note": "2024年9月から更新がない。軸や目盛りの無い、傾向だけを見せる小さな線グラフ。代わりになる物が少ない。",
    "kind": [
     "library",
     "ui-components",
@@ -80560,7 +80560,7 @@
    "url": "https://weui.github.io/react-weui/docs/",
    "page": "https://frontatlas.com/items/react-weui/",
    "what": "WeChat 風の見た目を作る React 部品。",
-   "note": "2020年7月から更新がない。WeChat のアプリ内ページ向け。2020年から止まっている。",
+   "note": "2020年7月から更新がない。WeChat のアプリ内ページ向け。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -80858,7 +80858,7 @@
    "url": "https://reacthive.dev/components",
    "page": "https://frontatlas.com/items/reacthive/",
    "what": "布のような WebGL の表現、スクロールで見せる画廊、スライダー、カーソルの動きの部品。",
-   "note": "見せ場を作る系の部品が中心。無料の MIT。",
+   "note": "見せ場を作る系の部品が中心。部品は無料で、有料の雛形もある。",
    "kind": [
     "ui-components",
     "motion"
@@ -81009,7 +81009,7 @@
    "url": "https://reactstrap.github.io/",
    "page": "https://frontatlas.com/items/reactstrap/",
    "what": "Bootstrap の見た目を React の部品にした UI ライブラリ。",
-   "note": "2024年9月から更新がない。2024年9月を最後に更新が止まっている。",
+   "note": "2024年9月から更新がない。",
    "kind": [
     "library",
     "ui-components",
@@ -81255,7 +81255,7 @@
    "url": "https://louisbarranqueiro.github.io/reapop",
    "page": "https://frontatlas.com/items/reapop/",
    "what": "画面の隅に出る通知を扱う部品。",
-   "note": "通知の出し方と見た目を分けた作りで、見た目を自由に替えられる。更新は活発。",
+   "note": "通知の出し方と見た目を分けた作りで、見た目を自由に替えられる。",
    "kind": [
     "ui-components",
     "library",
@@ -84515,7 +84515,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "",
    "repo": "",
    "npm": "",
@@ -85580,7 +85580,7 @@
    "url": "https://sevenui.dev",
    "page": "https://frontatlas.com/items/sevenui/",
    "what": "Base UI をもとにした部品を配る集まり。",
-   "note": "Base UI を土台にした部品を使いたい時の選択肢。",
+   "note": "",
    "kind": [
     "ui-components"
    ],
@@ -87004,7 +87004,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT",
    "install": "",
    "repo": "shadcnstudio/shadcn-studio",
    "npm": "",
@@ -87471,7 +87471,7 @@
    "url": "https://shadcn-dropzone.vercel.app/docs",
    "page": "https://frontatlas.com/items/shadcn-dropzone/",
    "what": "ファイルをドラッグして置ける欄を、shadcn の形で作った部品。",
-   "note": "react-dropzone の仕組みの上に作られ、使いやすさへの配慮がある。React Hook Form との連携はこれから。",
+   "note": "react-dropzone の仕組みの上に作られ、使いやすさへの配慮がある。React Hook Form との連携はまだ入っていない。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -90375,7 +90375,7 @@
    "url": "https://github.com/ManrajGrover/SingleDivProject",
    "page": "https://frontatlas.com/items/singledivproject/",
    "what": "div 1 つだけで描いた CSS の絵と動きの見本集。",
-   "note": "2018年8月から更新がない。CSS だけでどこまで描けるかを見る遊び心のある見本。2018年8月で止まっているが、書き方の参考として読める。",
+   "note": "2018年8月から更新がない。CSS だけでどこまで描けるかを見る遊び心のある見本。書き方の参考として読める。",
    "kind": [
     "gallery",
     "github-repo"
@@ -91979,7 +91979,7 @@
    "url": "https://www.buzzfeed.com/static-assets/solid-docs/index.html",
    "page": "https://frontatlas.com/items/buzzfeed-solid/",
    "what": "BuzzFeed の CSS の型集で、ボタン・カード・モーダルなどの部品がある。",
-   "note": "2019年9月から更新がない。説明書は残るが、保守は止まっている。",
+   "note": "2019年9月から更新がない。説明書は今も読める。",
    "kind": [
     "library"
    ],
@@ -92732,7 +92732,7 @@
    "url": "https://picturepan2.github.io/spectre/",
    "page": "https://frontatlas.com/items/spectre-css/",
    "what": "軽くて今風の見た目の、CSS の枠組み。",
-   "note": "2020年7月から更新がない。軽さと今風の見た目が売りの枠組み。",
+   "note": "2020年7月から更新がない。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -92904,7 +92904,7 @@
    "url": "https://tobiasahlin.com/spinkit/",
    "page": "https://frontatlas.com/items/spinkit/",
    "what": "CSS だけで動く読み込み中の印を、その場で見てソースを写せる",
-   "note": "2020年2月から更新がない。2020年2月からコードの更新がない。四角が回るもの、点が弾むものなどがある。色と大きさは CSS の変数で変える。",
+   "note": "2020年2月から更新がない。四角が回るもの、点が弾むものなどがある。色と大きさは CSS の変数で変える。",
    "kind": [
     "motion",
     "library",
@@ -94276,8 +94276,8 @@
    "name": "stitch-skills",
    "url": "https://github.com/google-labs-code/stitch-skills",
    "page": "https://frontatlas.com/items/google-labs-code-stitch-skills/",
-   "what": "スキル集（3プラグイン）",
-   "note": "Google Stitch と組み合わせて使う、Claude Code などのスキル集。「Google の公式サポート製品ではない」と README に明記",
+   "what": "Google Stitch と使う、3つのプラグインに分かれたエージェント向けのスキル集。",
+   "note": "Google Stitch と組み合わせて使う、Claude Code などのスキル集。「Google の公式サポート製品ではない」と README に明記している。",
    "kind": [
     "github-repo",
     "ai-skill",
@@ -99236,7 +99236,7 @@
    "url": "https://www.creative-tim.com/twcomponents/",
    "page": "https://frontatlas.com/items/twcomponents/",
    "what": "Tailwind で書かれた部品とテンプレートを 600 以上集めた置き場",
-   "note": "旧ドメイン tailwindcomponents.com は Creative Tim の twcomponents に移っている。同じ会社の別の件（creative-tim-ui）とは別のページ。",
+   "note": "旧ドメイン tailwindcomponents.com は Creative Tim の twcomponents に移っている。",
    "kind": [
     "ui-components"
    ],
@@ -103619,7 +103619,7 @@
    "url": "https://github.com/topcoat/topcoat",
    "page": "https://frontatlas.com/items/topcoat/",
    "what": "速く、きれいな Web アプリ向けの CSS。",
-   "note": "2016年9月から更新がない。2016年9月から更新が止まっていて、考え方を見る程度が現実的。",
+   "note": "2016年9月から更新がない。考え方を見る程度が現実的。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -103740,7 +103740,7 @@
    "url": "https://tvjsx.github.io/trading-vue-demo/",
    "page": "https://frontatlas.com/items/trading-vue-js/",
    "what": "ローソク足の上に自由に図形を重ねられる、Vue のチャート。",
-   "note": "2022年10月から更新がない。2022年から更新が止まっていて、保守もされていない。",
+   "note": "2022年10月から更新がない。",
    "kind": [
     "ui-components",
     "library",
@@ -104707,7 +104707,7 @@
    "url": "https://tween-ui.staticmania.com",
    "page": "https://frontatlas.com/items/tween-ui/",
    "what": "GSAP と CSS で動く React 部品とページ区画を集めた部品集。",
-   "note": "部品32個、区画37個。1部品が1ファイルで完結し、動きを減らす設定にも対応している。料金表の切り替え区画なども入っているが、これは見本。",
+   "note": "部品32個、区画37個。1部品が1ファイルで完結し、動きを減らす設定にも対応している。",
    "kind": [
     "ui-components",
     "motion",
@@ -107733,7 +107733,7 @@
    "url": "https://uniquel.io",
    "page": "https://frontatlas.com/items/uniquel/",
    "what": "動く背景、写真の並べ方、バッジ、申し込みへ誘導する区画などを揃えた、SaaS サイト向けの部品集。",
-   "note": "無料の部品と有料の物がある。公式サイトの入り口の置き場所が変わっていて、サイトが開けない時期がありうる。",
+   "note": "無料の部品と有料の物がある。",
    "kind": [
     "ui-components"
    ],
@@ -108441,7 +108441,7 @@
    "url": "https://usecontrast.com/",
    "page": "https://frontatlas.com/items/use-contrast/",
    "what": "色の組み合わせが読みやすい基準を満たすかを調べる、Figma と Mac 用の道具。",
-   "note": "2022年8月から更新がない。2022年からコードの更新がない。WCAG の比率を素早く出して合否を確認できる。",
+   "note": "2022年8月から更新がない。WCAG の比率を素早く出して合否を確認できる。",
    "kind": [
     "generator",
     "github-repo"
@@ -108557,7 +108557,7 @@
    "url": "https://usva.build",
    "page": "https://frontatlas.com/items/usva/",
    "what": "暗い雰囲気、速く詰まった画面、明るい下地の3つの見た目を持つ React 部品79個。",
-   "note": "光の背景演出も付く。3つの見た目を切り替えて使う設計思想がはっきりしている。ソース公開型で、自由に使えるとは限らないので条件を確かめたい。",
+   "note": "光の背景演出も付く。MIT に Commons Clause の条件が付き、部品そのものを売ったり、そのまま配り直したりはできない。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -108576,7 +108576,7 @@
    ],
    "ai": [],
    "works_with": [],
-   "license": "",
+   "license": "MIT + Commons Clause",
    "install": "",
    "repo": "matt-pasek/usva",
    "npm": "",
@@ -108588,7 +108588,7 @@
    "url": "https://utilcn.dev",
    "page": "https://frontatlas.com/items/utilcn/",
    "what": "ファイル送信と受信（進み具合つき）、環境変数の型付けなど、画面ではなく裏側の道具を入れる関数の集まり。",
-   "note": "見た目の部品集ではない。ChatGPT 用アプリの雛形も入っている。公式サイトからは詳細が読み取りにくい。",
+   "note": "見た目の部品集ではない。ChatGPT 用アプリの雛形も入っている。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -110126,7 +110126,7 @@
    "url": "http://velocityjs.org/",
    "page": "https://frontatlas.com/items/velocity-js/",
    "what": "jQuery の animate と同じ書き方で速く動かす部品。",
-   "note": "2020年8月から更新がない。2020年を最後に更新が止まっている。",
+   "note": "2020年8月から更新がない。",
    "kind": [
     "library",
     "motion",
@@ -110702,7 +110702,7 @@
    "url": "https://videojs.org",
    "page": "https://frontatlas.com/items/video-js/",
    "what": "動画・音声の再生画面を作る定番のプレーヤー部品。",
-   "note": "Vidstack の後継。バージョン10で作り直され、React でも使える。",
+   "note": "バージョン10で Vidstack と合わさって作り直され、React でも使える。",
    "kind": [
     "ui-components",
     "library",
@@ -110786,7 +110786,7 @@
    "url": "https://vidstack.io",
    "page": "https://frontatlas.com/items/vidstack/",
    "what": "動画・音声の再生画面を作る部品集。",
-   "note": "非推奨。Video.js 10 へ引き継がれ、セキュリティの修正だけが 2028年1月まで続く。後継は Video.js。",
+   "note": "非推奨。Video.js 10 へ引き継がれ、セキュリティの修正だけが 2028年1月まで続く。",
    "kind": [
     "ui-components",
     "library",
@@ -111535,7 +111535,7 @@
    "url": "https://github.com/Netflix/vizceral",
    "page": "https://frontatlas.com/items/vizceral/",
    "what": "通信の流れを動く図にする WebGL の部品。",
-   "note": "2023年11月から更新がない。Netflix が自社の監視画面に使った図の部品。保守は止まっているので、新規に選ぶなら代わりも見ておく。",
+   "note": "2023年11月から更新がない。Netflix が自社の監視画面に使った図の部品。新規に選ぶなら代わりも見ておく。",
    "kind": [
     "github-repo",
     "library"
@@ -112089,7 +112089,7 @@
    "name": "Vue Bits",
    "url": "https://vue-bits.dev",
    "page": "https://frontatlas.com/items/vue-bits/",
-   "what": "React Bits の Vue 版（同じ作者）",
+   "what": "React Bits と同じ作者による、その Vue 版。",
    "note": "動きのある部品を Vue で使える、React Bits の Vue 版の部品集。",
    "kind": [
     "ui-components"
@@ -112563,7 +112563,7 @@
    "url": "https://jbaysolutions.github.io/vue-grid-layout/",
    "page": "https://frontatlas.com/items/vue-grid-layout/",
    "what": "ドラッグと大きさ変更ができる、Vue 向けの格子の配置。",
-   "note": "2023年6月から更新が止まっていて、Vue 3 には対応していない。後継は Grid Layout Plus。Vue 2 の案件向け。",
+   "note": "Vue 3 には対応していない。Vue 2 の案件向けで、Vue 3 なら Grid Layout Plus がある。",
    "kind": [
     "github-repo",
     "library"
@@ -113774,7 +113774,7 @@
    "url": "https://elemefe.github.io/vue-amap/",
    "page": "https://frontatlas.com/items/vue-amap/",
    "what": "中国の高徳地図を Vue で使う部品。",
-   "note": "2019年7月から更新がない。Vue 2 時代の物で、更新が止まっている。中国の地図を使う案件でなければ縁が薄い。",
+   "note": "2019年7月から更新がない。Vue 2 時代の物。中国の地図を使う案件でなければ縁が薄い。",
    "kind": [
     "github-repo",
     "ui-components",
@@ -114336,7 +114336,7 @@
    "name": "vue-draggable-plus",
    "url": "https://vue-draggable-plus.pages.dev/en/",
    "page": "https://frontatlas.com/items/vue-draggable-plus/",
-   "what": "ドラッグで並べ替える Vue 3 部品。",
+   "what": "ドラッグで並べ替える Vue 部品。",
    "note": "Vue 2 と 3 に対応。Sortable.js を土台にし、部品としても使える。",
    "kind": [
     "github-repo",
@@ -115108,7 +115108,7 @@
    "url": "http://vma.isocked.com/#/dashboard",
    "page": "https://frontatlas.com/items/vue-material-admin/",
    "what": "Material 風の Vue 管理画面テンプレート",
-   "note": "Vuetify を使った管理画面のひな形。ライセンスの記載が無いので、使う前に作者へ確かめたい。",
+   "note": "Vuetify を使った管理画面のひな形。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -118455,7 +118455,7 @@
    "url": "https://wds-shadcn-registry.netlify.app/",
    "page": "https://frontatlas.com/items/wds/",
    "what": "誰でも使いやすい作りの部品を集めた shadcn 用の目録。",
-   "note": "ボタンなどの基本部品が並ぶ。特色が薄く、基本の部品を使いやすさ重視で揃えたもの。",
+   "note": "ボタンなどの基本部品を、使いやすさ重視で揃えたもの。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -118485,7 +118485,7 @@
    "url": "https://we.inc/components",
    "page": "https://frontatlas.com/items/weinc/",
    "what": "ランディングページや SaaS、小さな会社のサイト向けの React 部品とページ区画746個。",
-   "note": "React と素の HTML の両方のコードがある。件数が多く、登録なしで見て写せる。料金表の見本は凝った絵作りの物が多いが、見本として並ぶだけ。",
+   "note": "React と素の HTML の両方のコードがある。件数が多く、登録なしで見て写せる。",
    "kind": [
     "ui-components"
    ],
@@ -118548,7 +118548,7 @@
    "url": "https://erikflowers.github.io/weather-icons/",
    "page": "https://frontatlas.com/items/weather-icons/",
    "what": "天気・海・気象のアイコンを222点そろえたアイコンフォント。",
-   "note": "2021年12月から更新がない。新しい更新は止まっている。",
+   "note": "2021年12月から更新がない。",
    "kind": [
     "asset",
     "github-repo"
@@ -120018,7 +120018,7 @@
    "url": "https://wideset.co",
    "page": "https://frontatlas.com/items/wideset/",
    "what": "Figma で作った設計図と、React の部品・色の決めごと・スタイル一式を持つ有料のデザインシステム。",
-   "note": "2種類の見た目がある。買い切りで、個人用が99ドルから。無料の物は見当たらない。",
+   "note": "2種類の見た目がある。買い切りで、個人用が99ドルから。",
    "kind": [
     "ui-components"
    ],
@@ -120187,7 +120187,7 @@
    "url": "https://windmillui.com/",
    "page": "https://frontatlas.com/items/windmill-ui/",
    "what": "管理画面のひな形と、Tailwind の React 部品。",
-   "note": "2021年5月から更新がない。2024年を最後に更新が止まっている。",
+   "note": "2021年5月から更新がない。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -120805,7 +120805,7 @@
    "url": "https://myliang.github.io/x-spreadsheet",
    "page": "https://frontatlas.com/items/x-spreadsheet/",
    "what": "ブラウザで動く表計算風の表を、描画で作る部品。",
-   "note": "2023年8月から更新がない。2023年8月から更新が止まり、作者が @wolf-table/table へ移している。後継は wolf-table。",
+   "note": "2023年8月から更新がない。作者が @wolf-table/table へ移している。後継は wolf-table。",
    "kind": [
     "library",
     "github-repo",
@@ -121249,7 +121249,7 @@
    "url": "https://yiui.dev",
    "page": "https://frontatlas.com/items/yiui/",
    "what": "線と方眼の見た目を持つ、中国語向けの React 部品。",
-   "note": "棒状の操作部品、図形の動き、グラフ、AI の相談欄、アプリの枠組みなど。文面と文字組みが中国語中心。日本語でも使えるが、説明は読めない前提で選ぶ。",
+   "note": "棒状の操作部品、図形の動き、グラフ、AI の相談欄、アプリの枠組みなど。文面と文字組みが中国語中心。",
    "kind": [
     "ui-components",
     "github-repo"
