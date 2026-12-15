@@ -90,8 +90,10 @@ function reason(data, it, hit, role, dropped, text = []) {
   const parts = ORDER.filter((a) => hit[a].length).map((a) => [a, hit[a].map((t) => label(data, a, t))]);
   const ja = parts.length ? `${parts.map(([a, ls]) => `${AXIS_NAME[a][0]}「${ls.map((l) => l.label).join('・')}」`).join('・')}に当たる${role[2]}です。` : `${role[2]}です。`;
   const en = parts.length ? `A ${role[3]} matching ${parts.map(([a, ls]) => `${AXIS_NAME[a][1]} "${ls.map((l) => l.label_en).join(', ')}"`).join(', ')}.` : `A ${role[3]}.`;
-  const dj = dropped.map((a) => `${AXIS_NAME[a][0]}では絞れていません。`).join('');
-  const de = dropped.map((a) => ` Not narrowed by ${AXIS_NAME[a][1]}.`).join('');
+  // 外した軸は1つの文にまとめる（3つ外れると同じ文が3回続いたため）
+  const dn = ORDER.filter((a) => dropped.includes(a));
+  const dj = dn.length ? `${dn.map((a) => AXIS_NAME[a][0]).join('・')}では絞れていません。` : '';
+  const de = dn.length ? ` Not narrowed by ${dn.map((a) => AXIS_NAME[a][1]).join(', ')}.` : '';
   const tj = text.length ? `説明に「${text.slice(0, 2).join('」「')}」とあります。` : '';
   const te = text.length ? ` Its description mentions "${text.slice(0, 2).join('", "')}".` : '';
   return { reason: ja + dj + tj, reason_en: en + de + te };
@@ -188,6 +190,7 @@ export function consult(data, { answers = [], project_path } = {}) {
     assert.deepEqual(x.dropped, ['use']);
     assert.equal(x.options[0].id, 'zzz');
     assert.equal(x.options[0].reason, '部品です。場面では絞れていません。説明に「前後の比較」とあります。');
+    assert.equal(reason({ vocab: {} }, {}, { industry: [], use: [], mood: [] }, ['parts', '', '部品', 'part'], ['mood', 'industry', 'use']).reason, '部品です。業種・場面・印象では絞れていません。');
   }
   // 割れる言い方は選んでもらう。「どれでも」は飛ばす
   r = consult(d, { answers: [{ axis: 'industry', value: 'any' }, { axis: 'mood', free_text: 'プロっぽい' }] });
