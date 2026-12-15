@@ -123086,7 +123086,7 @@
    "url": "https://tiagolr.github.io/vnodes/",
    "page": "https://frontatlas.com/items/vnodes/",
    "what": "ノードをつないだグラフや図を SVG で描く Vue の部品。",
-   "note": "2.0 で描き方が変わっている。ノードを動かせる対話型の図になる。",
+   "note": "2024年12月から更新がない。2.0 で描き方が変わっている。ノードを動かせる対話型の図になる。",
    "kind": [
     "ui-components",
     "github-repo"
@@ -123108,7 +123108,7 @@
    "npm": "vnodes",
    "checked_at": "2026-12-14T17:28:56.859Z",
    "what_en": "A Vue component for drawing node-based graphs and diagrams in SVG.",
-   "note_en": "The rendering approach changed in 2.0. Produces interactive diagrams where nodes can be moved.",
+   "note_en": "No updates since December 2024. The rendering approach changed in 2.0. Produces interactive diagrams where nodes can be moved.",
    "cost_en": "Free (MIT, confirmed on GitHub)"
   },
   {
