@@ -16,7 +16,7 @@ export async function load(url = DATA_URL) {
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
   let res;
   try {
-    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.5.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.5.2 (+https://github.com/Keiichi4414/frontatlas-data)' } });
   } catch (e) {
     throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
   }

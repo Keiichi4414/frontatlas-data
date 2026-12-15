@@ -99,30 +99,36 @@ function reason(data, it, hit, role, dropped, text = []) {
   return { reason: ja + dj + tj, reason_en: en + de + te };
 }
 
+// 深いリンク: 当たった札で絞った入口のページ（D-147）。トップより先にこちらを開いてもらう。生きている物だけが items.json に出る
+const startHere = (data, it, hit) => (it.deeplinks || []).filter((d) => { const [a, t] = d.tag.split(':'); return (hit[a] || []).includes(t); })
+  .map((d) => { const [a, t] = d.tag.split(':'); const l = label(data, a, t); return { tag: d.tag, label: l.label, label_en: l.label_en, url: d.url }; });
+
 // 選択肢: 札で絞り、0件なら外す札をなるべく少なくして引き直す（1つなら 印象 → 業種 → 場面 の順）。外したことは dropped と理由の文で必ず言う
 const DROP_SETS = [[], ...DROP.map((a) => [a]), ['mood', 'industry'], ['mood', 'use'], ['industry', 'use'], DROP];
 function pickOptions(data, chosen, words) {
   const match = (it, off) => ORDER.every((a) => off.includes(a) || !chosen[a].length || chosen[a].some((t) => (it[a] || []).includes(t)))
     && (!chosen.kind.length || chosen.kind.some((t) => it.kind.includes(t))) && (!chosen.tech.length || chosen.tech.some((t) => it.tech.includes(t)));
-  let pool = [], dropped = [];
-  for (const off of DROP_SETS.filter((s) => s.every((a) => chosen[a].length))) {
-    pool = data.items.filter((it) => match(it, off));
-    dropped = off;
-    if (pool.length) break;
-  }
-  const want = chosen;
-  // 外した札は、言い方が説明文にある件を先に並べる（札付けが済むまでの弱い当たり。理由の文でそう言う）
-  const loose = [...new Set([...words, ...dropped.flatMap((a) => chosen[a].flatMap((t) => { const l = label(data, a, t); return [l.label, ...(l.synonyms ?? [])]; }))])]
-    .map((w) => w.toLowerCase()).filter((w) => w.length > 1);
-  const textHits = (it) => { const s = [it.name, it.what, it.what_en].join(' ').toLowerCase(); return loose.filter((w) => s.includes(w)); };
-  const options = [];
+  const options = [], dropped = {};
+  // 役割ごとに絞る。札は役割で偏る（業種・印象は見本、場面は部品）ので、まとめて絞ると毎回全部外れる
   for (const role of ROLE) {
-    const ranked = pool.filter((it) => it.kind.some((k) => role[1].includes(k)))
-      .map((it) => { const hit = Object.fromEntries(ORDER.map((a) => [a, want[a].filter((t) => (it[a] || []).includes(t))])); return { it, hit, n: ORDER.reduce((s, a) => s + hit[a].length, 0), text: textHits(it) }; })
-      .sort((x, y) => y.n - x.n || y.text.length - x.text.length || x.it.name.localeCompare(y.it.name))
+    const mine = data.items.filter((it) => it.kind.some((k) => role[1].includes(k)));
+    let pool = [], off = [];
+    for (off of DROP_SETS.filter((s) => s.every((a) => chosen[a].length))) {
+      pool = mine.filter((it) => match(it, off));
+      if (pool.length) break;
+    }
+    if (!pool.length) continue; // その役割に当たる件が無い（kind・tech で絞った等）。外したとも言わない
+    if (off.length) dropped[role[0]] = off;
+    // 外した札は、言い方が説明文にある件を先に並べる（札付けが済むまでの弱い当たり。理由の文でそう言う）
+    const loose = [...new Set([...words, ...off.flatMap((a) => chosen[a].flatMap((t) => { const l = label(data, a, t); return [l.label, ...(l.synonyms ?? [])]; }))])]
+      .map((w) => w.toLowerCase()).filter((w) => w.length > 1);
+    const textHits = (it) => { const s = [it.name, it.what, it.what_en].join(' ').toLowerCase(); return loose.filter((w) => s.includes(w)); };
+    const ranked = pool
+      .map((it) => { const hit = Object.fromEntries(ORDER.map((a) => [a, chosen[a].filter((t) => (it[a] || []).includes(t))])); return { it, hit, n: ORDER.reduce((s, a) => s + hit[a].length, 0), text: textHits(it), deep: startHere(data, it, hit) }; })
+      .sort((x, y) => y.n - x.n || y.deep.length - x.deep.length || y.text.length - x.text.length || x.it.name.localeCompare(y.it.name))
       .slice(0, PER_ROLE);
-    for (const { it, hit, text } of ranked) {
-      options.push({ id: it.id, label: it.name, role: role[0], ...reason(data, it, hit, role, dropped, text), url: it.url, frontatlas_page: it.page, what: it.what, ...(it.what_en ? { what_en: it.what_en } : {}), license: it.license || 'not recorded', install: it.install || '', ...(it.pr ? { pr: 'PR (affiliate or paid link)' } : {}) });
+    for (const { it, hit, text, deep } of ranked) {
+      options.push({ id: it.id, label: it.name, role: role[0], ...reason(data, it, hit, role, off, text), url: it.url, ...(deep.length ? { start_here: deep } : {}), frontatlas_page: it.page, what: it.what, ...(it.what_en ? { what_en: it.what_en } : {}), license: it.license || 'not recorded', install: it.install || '', ...(it.pr ? { pr: 'PR (affiliate or paid link)' } : {}) });
     }
   }
   return { options, dropped };
@@ -143,7 +149,7 @@ export function consult(data, { answers = [], project_path } = {}) {
     understood: Object.fromEntries(Object.entries(chosen).filter(([, v]) => v.length)),
     next_question: nextQuestion(data, chosen, skipped, project && !project.error ? project : null),
     options,
-    ...(dropped.length ? { dropped } : {}),
+    ...(Object.keys(dropped).length ? { dropped } : {}),
     ...(split.length ? { ask_user_to_choose: split } : {}),
     unmatched_words: unmatched,
     ...(project ? { project } : {}),
@@ -161,7 +167,7 @@ export function consult(data, { answers = [], project_path } = {}) {
     use: { tags: { 'before-after': T('前後の比較', 'Before/after', ['施工前']), works: T('事例', 'Works', ['施工事例', 'works']), hero: T('ヒーロー', 'Hero', ['hero']), 'site-whole': T('全体', 'Whole site'), landing: T('LP', 'Landing') } },
     mood: { ambiguous: { プロっぽい: ['trust', 'minimal'] }, tags: { bright: T('明るい', 'Bright', ['明るい']), trust: T('信頼', 'Trust'), minimal: T('ミニマル', 'Minimal') } },
   }, items: [
-    it('sankou', ['gallery'], { industry: ['home'] }),
+    it('sankou', ['gallery'], { industry: ['home'], deeplinks: [{ tag: 'industry:home', url: 'https://sankou/home' }, { tag: 'industry:food', url: 'https://sankou/food' }] }),
     it('cocoen', ['library'], { use: ['before-after'] }),
     it('beer', ['library'], { use: ['before-after'], mood: ['bright'] }),
     it('skill', ['ai-skill']),
@@ -180,14 +186,21 @@ export function consult(data, { answers = [], project_path } = {}) {
   // 業種＋場面＋印象: 場面の札だけ当たる件しか無いと、業種を外して引き直し、外したと言う
   r = consult(d, { answers: [{ axis: 'industry', value: 'home' }, { axis: 'use', value: 'before-after' }, { axis: 'mood', value: 'bright' }] });
   assert.equal(r.next_question, null);
-  assert.deepEqual(r.dropped, ['industry']); // 印象は外さずに済む
-  assert.equal(r.options[0].id, 'beer');
-  assert.match(r.options[0].reason, /場面「前後の比較」・印象「明るい」に当たる部品です。業種では絞れていません。/);
+  // t001 の答え（住まい・前後の比較・明るい）: 役割ごとに外す。見本は業種の札の付いたギャラリー、部品は前後の比較の札の付いた件
+  assert.deepEqual(r.dropped, { gallery: ['mood', 'use'], parts: ['industry'], skill: ['mood', 'industry', 'use'] }); // 部品の印象は外さずに済む
+  const g = r.options.find((o) => o.role === 'gallery'), pt = r.options.find((o) => o.role === 'parts');
+  assert.equal(g.id, 'sankou');
+  assert.deepEqual(g.start_here.map((x) => x.url), ['https://sankou/home']); // 当たった札の入口だけ
+  assert.equal(pt.start_here, undefined);
+  assert.equal(g.start_here[0].label, "住まい");
+  assert.equal(g.reason, '業種「住まい」に当たる見本です。場面・印象では絞れていません。');
+  assert.equal(pt.id, 'beer');
+  assert.match(pt.reason, /場面「前後の比較」・印象「明るい」に当たる部品です。業種では絞れていません。/);
   // 札が無くても、外した札の言い方が説明文にある件を先に出し、理由で言う
   { // 札の付いた件が無いと場面を外す。外した札の言い方（前後の比較）が説明文にある件を先に出し、理由で言う
     const e = { ...d, items: [it('aaa', ['library']), it('zzz', ['library'], { what: '前後の比較ができるスライダー' })] };
     const x = consult(e, { answers: [{ axis: 'use', value: 'before-after' }] });
-    assert.deepEqual(x.dropped, ['use']);
+    assert.deepEqual(x.dropped, { parts: ['use'] });
     assert.equal(x.options[0].id, 'zzz');
     assert.equal(x.options[0].reason, '部品です。場面では絞れていません。説明に「前後の比較」とあります。');
     assert.equal(reason({ vocab: {} }, {}, { industry: [], use: [], mood: [] }, ['parts', '', '部品', 'part'], ['mood', 'industry', 'use']).reason, '部品です。業種・場面・印象では絞れていません。');

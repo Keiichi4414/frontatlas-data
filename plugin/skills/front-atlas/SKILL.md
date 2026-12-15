@@ -15,8 +15,9 @@ FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. E
 3. Show `options` together with the question: name with `url`, and `reason` exactly as given (`reason_en` for an English-speaking user). They are picked by FRONT ATLAS from the answers so far.
 4. Call the tool again with every answer so far: `{axis, value}` for a chosen id (`"any"` to skip), or `{axis, free_text}` with the user's own words. Repeat until `next_question` is null.
 5. If `ask_user_to_choose` is present, ask the user which of the two directions they mean. If `unmatched_words` is not empty, those words did not map to FRONT ATLAS tags: rephrase them yourself, or search them with `find_frontend_resources`.
-6. If `dropped` is present, say that the options are not narrowed by those axes (the reason already says so). Never claim an option fits the industry or look when the reason does not say it.
-7. When you show references, galleries and building blocks next to each other, the user decides faster. If you can, apply the chosen direction to a copy of the page and show before and after.
+6. If `dropped` is present (per role: gallery, parts, skill), say that those options are not narrowed by those axes (each reason already says so). Never claim an option fits the industry or look when the reason does not say it.
+7. If an option has `start_here`, give that URL first: it is the gallery's own page already filtered to the chosen industry, look or section (checked to open each day). Give the top `url` only as a fallback.
+8. When you show references, galleries and building blocks next to each other, the user decides faster. If you can, apply the chosen direction to a copy of the page and show before and after.
 
 ## How to search
 
