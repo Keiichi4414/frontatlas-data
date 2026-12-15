@@ -12451,7 +12451,8 @@
    ],
    "use": [
     "components",
-    "library"
+    "library",
+    "before-after"
    ],
    "tech": [
     "html-css"
@@ -15728,9 +15729,42 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "home",
+    "food",
+    "professional"
+   ],
+   "mood": [
+    "natural",
+    "minimal",
+    "japanese"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://brik.co.jp/gallery?category_id=9"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://brik.co.jp/gallery?category_id=11"
+    },
+    {
+     "tag": "industry:professional",
+     "url": "https://brik.co.jp/gallery?category_id=3"
+    },
+    {
+     "tag": "mood:natural",
+     "url": "https://brik.co.jp/gallery?category_id=55"
+    },
+    {
+     "tag": "mood:minimal",
+     "url": "https://brik.co.jp/gallery?category_id=49"
+    },
+    {
+     "tag": "mood:japanese",
+     "url": "https://brik.co.jp/gallery?category_id=59"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -17170,7 +17204,8 @@
    "use": [
     "parts",
     "landing",
-    "components"
+    "components",
+    "testimonial"
    ],
    "tech": [
     "shadcn",
@@ -20372,7 +20407,9 @@
    "use": [
     "parts",
     "landing",
-    "hero"
+    "hero",
+    "faq",
+    "testimonial"
    ],
    "tech": [
     "shadcn",
@@ -20478,7 +20515,8 @@
    ],
    "use": [
     "components",
-    "library"
+    "library",
+    "before-after"
    ],
    "tech": [
     "web-components",
@@ -34305,7 +34343,9 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "retail"
+   ],
    "mood": [],
    "deeplinks": [],
    "works_with": [],
@@ -37159,7 +37199,8 @@
    "use": [
     "landing",
     "hero",
-    "parts"
+    "parts",
+    "faq"
    ],
    "tech": [
     "shadcn",
@@ -52533,9 +52574,31 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "health",
+    "beauty",
+    "education",
+    "travel"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:health",
+     "url": "https://io3000.com/category/bm/health/"
+    },
+    {
+     "tag": "industry:beauty",
+     "url": "https://io3000.com/category/bm/beauty/"
+    },
+    {
+     "tag": "industry:education",
+     "url": "https://io3000.com/category/bm/education/"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://io3000.com/category/bm/travel/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -54760,7 +54823,8 @@
    ],
    "use": [
     "components",
-    "library"
+    "library",
+    "before-after"
    ],
    "tech": [
     "web-components",
@@ -59289,7 +59353,9 @@
    "use": [
     "landing",
     "hero",
-    "parts"
+    "parts",
+    "faq",
+    "testimonial"
    ],
    "tech": [
     "shadcn",
@@ -60065,9 +60131,49 @@
     "freemium"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "food",
+    "home",
+    "health",
+    "education",
+    "travel",
+    "saas"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:food",
+     "url": "https://landdding.com/c/food-drinks"
+    },
+    {
+     "tag": "industry:home",
+     "url": "https://landdding.com/c/real-estate"
+    },
+    {
+     "tag": "industry:home",
+     "url": "https://landdding.com/c/furniture-interiors"
+    },
+    {
+     "tag": "industry:health",
+     "url": "https://landdding.com/c/health-wellness"
+    },
+    {
+     "tag": "industry:health",
+     "url": "https://landdding.com/c/medical"
+    },
+    {
+     "tag": "industry:education",
+     "url": "https://landdding.com/c/education"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://landdding.com/c/travel"
+    },
+    {
+     "tag": "industry:saas",
+     "url": "https://landdding.com/c/saas"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -64120,9 +64226,52 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "home",
+    "beauty",
+    "education",
+    "recruit"
+   ],
+   "mood": [
+    "premium",
+    "trust",
+    "japanese",
+    "friendly"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://rdlp.jp/lp-archive/search?lp_cat=85"
+    },
+    {
+     "tag": "industry:beauty",
+     "url": "https://rdlp.jp/lp-archive/search?lp_cat=49"
+    },
+    {
+     "tag": "industry:education",
+     "url": "https://rdlp.jp/lp-archive/search?lp_cat=111"
+    },
+    {
+     "tag": "industry:recruit",
+     "url": "https://rdlp.jp/lp-archive/search?lp_cat=146"
+    },
+    {
+     "tag": "mood:premium",
+     "url": "https://rdlp.jp/lp-archive/search?lp_image=30"
+    },
+    {
+     "tag": "mood:trust",
+     "url": "https://rdlp.jp/lp-archive/search?lp_image=23"
+    },
+    {
+     "tag": "mood:japanese",
+     "url": "https://rdlp.jp/lp-archive/search?lp_image=16"
+    },
+    {
+     "tag": "mood:friendly",
+     "url": "https://rdlp.jp/lp-archive/search?lp_image=18"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -72506,9 +72655,42 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "home",
+    "food",
+    "beauty",
+    "recruit"
+   ],
+   "mood": [
+    "japanese",
+    "minimal"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://muuuuu.org/category/industry/building"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://muuuuu.org/category/industry/restaurant"
+    },
+    {
+     "tag": "industry:beauty",
+     "url": "https://muuuuu.org/category/industry/beauty"
+    },
+    {
+     "tag": "industry:recruit",
+     "url": "https://muuuuu.org/category/sitetype/recruit"
+    },
+    {
+     "tag": "mood:japanese",
+     "url": "https://muuuuu.org/category/taglist/japan"
+    },
+    {
+     "tag": "mood:minimal",
+     "url": "https://muuuuu.org/category/taglist/min"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -75945,7 +76127,8 @@
    "use": [
     "landing",
     "hero",
-    "parts"
+    "parts",
+    "faq"
    ],
    "tech": [
     "shadcn",
@@ -89020,7 +89203,8 @@
    ],
    "use": [
     "components",
-    "library"
+    "library",
+    "before-after"
    ],
    "tech": [
     "react"
@@ -100781,7 +100965,8 @@
    "use": [
     "landing",
     "hero",
-    "components"
+    "components",
+    "testimonial"
    ],
    "tech": [
     "shadcn",
@@ -102467,9 +102652,26 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "recruit",
+    "b2b",
+    "portfolio"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:recruit",
+     "url": "https://www.s5-style.com/all/type/recruit/"
+    },
+    {
+     "tag": "industry:b2b",
+     "url": "https://www.s5-style.com/all/type/b2b-corporate/"
+    },
+    {
+     "tag": "industry:portfolio",
+     "url": "https://www.s5-style.com/all/type/portfolio/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -102638,7 +102840,9 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "saas"
+   ],
    "mood": [],
    "deeplinks": [],
    "works_with": [],
@@ -103235,9 +103439,21 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "home",
+    "food"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://sankoudesign.com/category/architecture-construction-realestate-home-garden/"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://sankoudesign.com/category/cafe-restaurant-tavern/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -105165,7 +105381,8 @@
     "github-repo"
    ],
    "use": [
-    "components"
+    "components",
+    "testimonial"
    ],
    "tech": [
     "react",
@@ -110675,9 +110892,27 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "retail",
+    "portfolio"
+   ],
+   "mood": [
+    "minimal"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:retail",
+     "url": "https://www.siteinspire.com/websites/category/e-commerce"
+    },
+    {
+     "tag": "industry:portfolio",
+     "url": "https://www.siteinspire.com/websites/category/portfolio"
+    },
+    {
+     "tag": "mood:minimal",
+     "url": "https://www.siteinspire.com/websites/category/minimal"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -112314,7 +112549,8 @@
    ],
    "use": [
     "landing",
-    "parts"
+    "parts",
+    "testimonial"
    ],
    "tech": [],
    "price": [],
@@ -112375,7 +112611,8 @@
    "use": [
     "parts",
     "landing",
-    "components"
+    "components",
+    "testimonial"
    ],
    "tech": [
     "shadcn",
@@ -124255,7 +124492,8 @@
    "use": [
     "parts",
     "components",
-    "landing"
+    "landing",
+    "faq"
    ],
    "tech": [
     "shadcn",
@@ -127946,7 +128184,8 @@
    ],
    "use": [
     "components",
-    "library"
+    "library",
+    "before-after"
    ],
    "tech": [
     "html-css"
@@ -144616,9 +144855,42 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "home",
+    "food",
+    "beauty"
+   ],
+   "mood": [
+    "japanese",
+    "premium",
+    "natural"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://webdesignclip.com/category/estate/"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://webdesignclip.com/category/eat-drink/"
+    },
+    {
+     "tag": "industry:beauty",
+     "url": "https://webdesignclip.com/category/beauty/"
+    },
+    {
+     "tag": "mood:japanese",
+     "url": "https://webdesignclip.com/tag/japanese-style-design/"
+    },
+    {
+     "tag": "mood:premium",
+     "url": "https://webdesignclip.com/tag/luxury-design/"
+    },
+    {
+     "tag": "mood:natural",
+     "url": "https://webdesignclip.com/tag/natural-design/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -144709,9 +144981,37 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "home",
+    "food"
+   ],
+   "mood": [
+    "trust",
+    "premium",
+    "natural"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:home",
+     "url": "https://webdesigngarden.com/category/industry/real-estate/"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://webdesigngarden.com/category/industry/cafe/"
+    },
+    {
+     "tag": "mood:trust",
+     "url": "https://webdesigngarden.com/category/impression/trust/"
+    },
+    {
+     "tag": "mood:premium",
+     "url": "https://webdesigngarden.com/category/impression/luxury/"
+    },
+    {
+     "tag": "mood:natural",
+     "url": "https://webdesigngarden.com/category/impression/natural/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -144740,9 +145040,47 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "food",
+    "home",
+    "saas",
+    "travel"
+   ],
+   "mood": [
+    "premium",
+    "techy",
+    "minimal"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:food",
+     "url": "https://www.webdesign-inspiration.com/web-designs/industry/food-drinks"
+    },
+    {
+     "tag": "industry:home",
+     "url": "https://www.webdesign-inspiration.com/web-designs/industry/real-estate"
+    },
+    {
+     "tag": "industry:saas",
+     "url": "https://www.webdesign-inspiration.com/web-designs/industry/saas"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://www.webdesign-inspiration.com/web-designs/industry/travel"
+    },
+    {
+     "tag": "mood:premium",
+     "url": "https://www.webdesign-inspiration.com/web-designs/style/classy"
+    },
+    {
+     "tag": "mood:techy",
+     "url": "https://www.webdesign-inspiration.com/web-designs/style/futuristic"
+    },
+    {
+     "tag": "mood:minimal",
+     "url": "https://www.webdesign-inspiration.com/web-designs/style/minimalist"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -146970,9 +147308,42 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
-   "mood": [],
-   "deeplinks": [],
+   "industry": [
+    "food",
+    "travel",
+    "beauty",
+    "health"
+   ],
+   "mood": [
+    "premium",
+    "minimal"
+   ],
+   "deeplinks": [
+    {
+     "tag": "industry:food",
+     "url": "https://wpgallery.kachibito.net/category/type/foods"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://wpgallery.kachibito.net/category/type/travel"
+    },
+    {
+     "tag": "industry:beauty",
+     "url": "https://wpgallery.kachibito.net/category/type/health"
+    },
+    {
+     "tag": "industry:health",
+     "url": "https://wpgallery.kachibito.net/category/type/health"
+    },
+    {
+     "tag": "mood:premium",
+     "url": "https://wpgallery.kachibito.net/category/taste/elegance"
+    },
+    {
+     "tag": "mood:minimal",
+     "url": "https://wpgallery.kachibito.net/category/taste/simple"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -148970,9 +149341,36 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "health",
+    "food",
+    "education",
+    "recruit",
+    "travel"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:health",
+     "url": "https://www.ikesai.com/cat/health/"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://www.ikesai.com/cat/food/"
+    },
+    {
+     "tag": "industry:education",
+     "url": "https://www.ikesai.com/cat/education/"
+    },
+    {
+     "tag": "industry:recruit",
+     "url": "https://www.ikesai.com/cat/recruit/"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://www.ikesai.com/cat/travel/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -149163,9 +149561,16 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "food"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:food",
+     "url": "https://choooodoii.com/industry/food/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
@@ -149618,9 +150023,31 @@
     "free"
    ],
    "ai": [],
-   "industry": [],
+   "industry": [
+    "health",
+    "travel",
+    "professional",
+    "food"
+   ],
    "mood": [],
-   "deeplinks": [],
+   "deeplinks": [
+    {
+     "tag": "industry:health",
+     "url": "https://gendaidesign.com/category/medical/"
+    },
+    {
+     "tag": "industry:travel",
+     "url": "https://gendaidesign.com/category/hotel/"
+    },
+    {
+     "tag": "industry:professional",
+     "url": "https://gendaidesign.com/category/consultant/"
+    },
+    {
+     "tag": "industry:food",
+     "url": "https://gendaidesign.com/category/food/"
+    }
+   ],
    "works_with": [],
    "license": "",
    "install": "",
