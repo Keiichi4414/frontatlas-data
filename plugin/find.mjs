@@ -16,7 +16,7 @@ export async function load(url = DATA_URL) {
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
   let res;
   try {
-    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.4.0 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.4.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
   } catch (e) {
     throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
   }
@@ -29,18 +29,46 @@ export async function load(url = DATA_URL) {
 
 const norm = (s) => String(s ?? '').toLowerCase();
 const has = (list, v) => !v || (list ?? []).some((x) => norm(x) === norm(v) || norm(x).includes(norm(v)));
+export const AXES = ['kind', 'use', 'tech', 'industry', 'mood'];
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-export function search(data, { query = '', kind, use, tech, ai, permissive = false, limit = 10 } = {}) {
-  const words = norm(query).split(/[\s,、]+/).filter(Boolean);
+// 問いの言い方を札に置き換える（items.json の vocab。長い言い方から）。サイトの検索窓と同じ考え（D-102）。
+// 件が1つも無い札の言い方は使わない（言葉を吸い込んで、本文の一致に使われなくなるため）。
+// vocab が無い古いデータでは何も置き換えない
+export function toTags(data, query) {
+  const used = new Set(data.items.flatMap((it) => AXES.flatMap((a) => (it[a] || []).map((t) => `${a}:${t}`))));
+  const syns = Object.entries(data.vocab ?? {}).filter(([a]) => AXES.includes(a))
+    .flatMap(([a, v]) => Object.entries(v.tags ?? {}).filter(([t]) => used.has(`${a}:${t}`))
+      .flatMap(([t, x]) => [x.label, x.label_en, ...(x.synonyms ?? [])].filter(Boolean).map((w) => [norm(w), `${a}:${t}`])))
+    .sort((p, q) => q[0].length - p[0].length);
+  let rest = norm(query);
+  const tags = new Set();
+  for (const [w, tag] of syns) {
+    // 英字の言い方は単語の区切りで当てる（"ai" が "tailwind" に当たらないように）
+    const at = /^[\x00-\x7f]+$/.test(w) ? rest.search(new RegExp(`(?<![a-z0-9])${esc(w)}(?![a-z0-9])`)) : rest.indexOf(w);
+    if (at < 0) continue;
+    tags.add(tag);
+    rest = rest.slice(0, at) + ' ' + rest.slice(at + w.length);
+  }
+  // 印象の割れる言い方（プロっぽい など）は札にせず、2つの方向を返す。選ぶのは人
+  const split = Object.entries(data.vocab?.mood?.ambiguous ?? {}).filter(([w]) => norm(query).includes(norm(w))).map(([word, to]) => ({ word, choose_one: to }));
+  return { tags: [...tags], rest, split };
+}
+
+export function search(data, { query = '', kind, use, tech, ai, industry, mood, permissive = false, limit = 10 } = {}) {
+  const { tags, rest } = toTags(data, query);
+  const words = rest.split(/[\s,、]+/).filter(Boolean);
   return data.items
-    .filter((it) => has(it.kind, kind) && has(it.use, use) && has(it.tech, tech) && (has(it.ai, ai) || has(it.works_with, ai)))
+    .filter((it) => has(it.kind, kind) && has(it.use, use) && has(it.tech, tech) && has(it.industry, industry) && has(it.mood, mood) && (has(it.ai, ai) || has(it.works_with, ai)))
     .filter((it) => !permissive || PERMISSIVE.has(it.license))
     .map((it) => {
       const name = norm([it.name, it.name_en].join(' ')), text = norm([it.what, it.what_en, it.note, it.note_en, it.install, ...it.kind, ...it.use, ...it.tech, ...it.ai, ...it.works_with].join(' '));
-      const score = words.reduce((n, w) => n + (name.includes(w) ? 3 : 0) + (text.includes(w) ? 1 : 0), 0);
+      // 札の当たりは1つ2点（名前の当たり3点より下。名前で探す人を先に）
+      const score = words.reduce((n, w) => n + (name.includes(w) ? 3 : 0) + (text.includes(w) ? 1 : 0), 0)
+        + tags.filter((t) => { const [a, v] = t.split(':'); return (it[a] || []).includes(v); }).length * 2;
       return { it, score };
     })
-    .filter((x) => !words.length || x.score > 0)
+    .filter((x) => !(words.length || tags.length) || x.score > 0)
     .sort((a, b) => b.score - a.score || a.it.name.localeCompare(b.it.name))
     .slice(0, Math.max(1, Math.min(50, limit)))
     .map(({ it }) => ({
@@ -63,6 +91,16 @@ assert.ok(!('what_en' in search(sample, { query: 'swiper' })[0])); // 英語の�
 assert.equal(search(sample, { query: 'carousel' }).length, 2);
 assert.equal(search(sample, { query: 'carousel', permissive: true })[0].name, 'Swiper');
 assert.equal(search(sample, { query: 'carousel', tech: 'vue' })[0].name, 'X');
+{ // 同義語で札に置き換える。件の無い札の言い方は吸い込まない。割れる言い方は方向を返す
+  const v = { ...sample, vocab: { kind: { tags: { library: { label: 'ライブラリ', synonyms: ['ライブラリ'] } } }, use: { tags: { faq: { label: 'FAQ', synonyms: ['よくある質問'] } } },
+    mood: { ambiguous: { プロっぽい: ['trust', 'minimal'] }, tags: {} } } };
+  const r = toTags(v, 'ライブラリ よくある質問 プロっぽい');
+  assert.deepEqual(r.tags, ['kind:library']);
+  assert.ok(r.rest.includes('よくある質問'));
+  assert.deepEqual(r.split, [{ word: 'プロっぽい', choose_one: ['trust', 'minimal'] }]);
+  assert.equal(search(v, { query: 'ライブラリ' }).length, 3); // 札だけの問いでも当たる
+  assert.equal(toTags(sample, 'ライブラリ').tags.length, 0); // vocab の無い古いデータ
+}
 
 // npx runs bin through a symlink, so compare real paths
 if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url))) {
@@ -75,5 +113,6 @@ if (process.argv[1] && realpathSync(process.argv[1]) === realpathSync(fileURLToP
   opt.query = opt.query.join(' ');
   if (opt.limit) opt.limit = Number(opt.limit);
   const data = await load();
-  console.log(JSON.stringify({ results: search(data, opt), note: credit(data) }, null, 1));
+  const { tags, split } = toTags(data, opt.query);
+  console.log(JSON.stringify({ understood_as: tags, ...(split.length ? { ask_user_to_choose: split } : {}), results: search(data, opt), note: credit(data) }, null, 1));
 }

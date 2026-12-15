@@ -7,6 +7,7 @@ Browse with filters (license, tech, AI): https://frontatlas.com/
 
 - `items.json` — all entries. Descriptions (`what`, `note`) are in Japanese, written by FRONT ATLAS. English versions are in `what_en`, `note_en` (and `name_en`, `cost_en` where they differ).
 - The `License` of an entry is the license of the listed project, not of this data.
+- `vocab` in `items.json` — the tag vocabulary: labels (Japanese and English) and the words each tag stands for. `industry` and `mood` are FRONT ATLAS's own judgement, not facts about the project.
 
 ## Use it from your AI
 
