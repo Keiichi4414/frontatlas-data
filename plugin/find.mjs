@@ -16,7 +16,7 @@ export async function load(url = DATA_URL) {
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
   let res;
   try {
-    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.4.1 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.5.0 (+https://github.com/Keiichi4414/frontatlas-data)' } });
   } catch (e) {
     throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
   }
@@ -34,11 +34,11 @@ const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
 // 問いの言い方を札に置き換える（items.json の vocab。長い言い方から）。サイトの検索窓と同じ考え（D-102）。
 // 件が1つも無い札の言い方は使わない（言葉を吸い込んで、本文の一致に使われなくなるため）。
-// vocab が無い古いデータでは何も置き換えない
-export function toTags(data, query) {
+// vocab が無い古いデータでは何も置き換えない。all は相談の答えを読むとき（件の無い札も、答えとしては受ける）
+export function toTags(data, query, all = false) {
   const used = new Set(data.items.flatMap((it) => AXES.flatMap((a) => (it[a] || []).map((t) => `${a}:${t}`))));
   const syns = Object.entries(data.vocab ?? {}).filter(([a]) => AXES.includes(a))
-    .flatMap(([a, v]) => Object.entries(v.tags ?? {}).filter(([t]) => used.has(`${a}:${t}`))
+    .flatMap(([a, v]) => Object.entries(v.tags ?? {}).filter(([t]) => all || used.has(`${a}:${t}`))
       .flatMap(([t, x]) => [x.label, x.label_en, ...(x.synonyms ?? [])].filter(Boolean).map((w) => [norm(w), `${a}:${t}`])))
     .sort((p, q) => q[0].length - p[0].length);
   let rest = norm(query);
@@ -72,7 +72,7 @@ export function search(data, { query = '', kind, use, tech, ai, industry, mood, 
     .sort((a, b) => b.score - a.score || a.it.name.localeCompare(b.it.name))
     .slice(0, Math.max(1, Math.min(50, limit)))
     .map(({ it }) => ({
-      name: it.name, ...(it.name_en ? { name_en: it.name_en } : {}), url: it.url, frontatlas_page: it.page, what: it.what, ...(it.what_en ? { what_en: it.what_en } : {}), kind: it.kind, tech: it.tech,
+      id: it.id, name: it.name, ...(it.name_en ? { name_en: it.name_en } : {}), url: it.url, frontatlas_page: it.page, what: it.what, ...(it.what_en ? { what_en: it.what_en } : {}), kind: it.kind, tech: it.tech,
       license: it.license || 'not recorded', install: it.install || '', cost: it.cost || '', ...(it.cost_en ? { cost_en: it.cost_en } : {}), checked_at: it.checked_at,
       ...(it.pr ? { pr: 'PR (affiliate or paid link)' } : {}),
     }));

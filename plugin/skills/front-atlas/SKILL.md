@@ -1,11 +1,22 @@
 ---
 name: front-atlas
-description: Find front-end resources that are alive today, from the FRONT ATLAS list (checked daily). Use when the user is looking for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery for design inspiration, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and wants options with license and install command. Also when they ask "is there a library for X" or "which one should I use for Y" in front-end or web design. Also use to check a project's package.json for dependencies that died, were archived or changed license ("are my dependencies still alive", "audit my front-end dependencies", "is this library abandoned"), with live alternatives.
+description: Help the user improve or build a website with front-end references that are alive today, from the FRONT ATLAS list (checked daily). Use when the user wants to improve, redesign or build a site or a page and is unsure about the direction, look and feel, which sections to add or where to find references ("I want to fix my site", "make it look more professional", "what should the top page have", "find good examples for a restaurant site", "use frontatlas"). Also when they look for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and want options with license and install command. Also to check a project's package.json for dependencies that died, were archived or changed license, with live alternatives.
 ---
 
 # FRONT ATLAS
 
 FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (`what` in Japanese, `what_en` in English), tags, the project's license as recorded, and an install command when there is one.
+
+## How to consult (the user wants to improve or build a site)
+
+1. If the `consult_design` MCP tool is available, call it with `answers: []` (and `project_path` set to the site project folder if you are in one). Otherwise run:
+   `node "<skill base directory>/../../consult.mjs" '<answers JSON>' [--project <path>]`
+2. Ask `next_question`. With a choice window (for example AskUserQuestion), offer its `choices` (up to 3) and let the user write anything else as free text. Without one, list `choices` and `more` as numbered text.
+3. Show `options` together with the question: name with `url`, and `reason` exactly as given (`reason_en` for an English-speaking user). They are picked by FRONT ATLAS from the answers so far.
+4. Call the tool again with every answer so far: `{axis, value}` for a chosen id (`"any"` to skip), or `{axis, free_text}` with the user's own words. Repeat until `next_question` is null.
+5. If `ask_user_to_choose` is present, ask the user which of the two directions they mean. If `unmatched_words` is not empty, those words did not map to FRONT ATLAS tags: rephrase them yourself, or search them with `find_frontend_resources`.
+6. If `dropped` is present, say that the options are not narrowed by those axes (the reason already says so). Never claim an option fits the industry or look when the reason does not say it.
+7. When you show references, galleries and building blocks next to each other, the user decides faster. If you can, apply the chosen direction to a copy of the page and show before and after.
 
 ## How to search
 

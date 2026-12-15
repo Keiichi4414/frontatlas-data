@@ -4,6 +4,7 @@
 import readline from 'node:readline';
 import { load, search, credit, toTags } from './find.mjs';
 import { checkFile } from './check.mjs';
+import { consult } from './consult.mjs';
 
 const TOOL = {
   name: 'find_frontend_resources',
@@ -35,16 +36,33 @@ const CHECK = {
   },
 };
 
+// 相談の1往復。AI は呼ばない。問いの木と、データから選んだ選択肢（理由つき）を返す。project_path は手元で読むだけ
+const CONSULT = {
+  name: 'consult_design',
+  description: 'Run one round of a front-end design consultation with FRONT ATLAS. Use when the user wants to improve or build a website and is unsure about direction, look and feel, which sections to add, or which references to look at (not only when they name a library). Returns next_question (industry, then part of the page, then look and feel; up to 3 choices plus free text) and options: live galleries, building blocks and AI tools picked from FRONT ATLAS by the answers so far, each with a fixed-template reason. Call again with all answers so far after each reply. If project_path is given, local page files are read on this machine only to see which sections already exist; nothing is sent. No AI is called.',
+  inputSchema: {
+    type: 'object',
+    properties: {
+      answers: { type: 'array', description: 'All answers so far. Each is {axis, value} with a choice id from next_question ("any" to skip), or {axis, free_text} with the user\'s own words (Japanese or English).', items: { type: 'object', properties: { axis: { type: 'string', enum: ['industry', 'use', 'mood'] }, value: { type: 'string' }, free_text: { type: 'string' } }, required: ['axis'] } },
+      project_path: { type: 'string', description: 'Absolute path to the site project folder (optional). Read locally only.' },
+    },
+  },
+};
+
 const send = (msg) => process.stdout.write(JSON.stringify({ jsonrpc: '2.0', ...msg }) + '\n');
 
 async function handle(req) {
   const { id, method, params } = req;
-  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.4.1' } };
+  if (method === 'initialize') return { protocolVersion: params?.protocolVersion ?? '2025-06-18', capabilities: { tools: {} }, serverInfo: { name: 'front-atlas', version: '0.5.0' } };
   if (method === 'ping') return {};
-  if (method === 'tools/list') return { tools: [TOOL, CHECK] };
+  if (method === 'tools/list') return { tools: [CONSULT, TOOL, CHECK] };
   if (method === 'tools/call') {
-    if (params?.name !== TOOL.name && params?.name !== CHECK.name) throw Object.assign(new Error(`Unknown tool: ${params?.name}`), { code: -32602 });
+    if (![TOOL.name, CHECK.name, CONSULT.name].includes(params?.name)) throw Object.assign(new Error(`Unknown tool: ${params?.name}`), { code: -32602 });
     try {
+      if (params.name === CONSULT.name) {
+        const r = consult(await load(), params.arguments ?? {});
+        return { content: [{ type: 'text', text: JSON.stringify(r, null, 1) }], ...(r.error ? { isError: true } : {}) };
+      }
       if (params.name === CHECK.name) {
         const r = await checkFile(params.arguments?.path);
         return { content: [{ type: 'text', text: JSON.stringify(r, null, 1) }], ...(r.error ? { isError: true } : {}) };
