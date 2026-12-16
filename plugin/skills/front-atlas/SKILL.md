@@ -1,29 +1,11 @@
 ---
 name: front-atlas
-description: Help the user improve or build a website with front-end references that are alive today, from the FRONT ATLAS list (checked daily). Use when the user wants to improve, redesign or build a site or a page and is unsure about the direction, look and feel, which sections to add or where to find references: it drafts three rough directions from one phrase, with the materials for each ("I want to fix my site", "make it look more professional", "what should the top page have", "find good examples for a restaurant site", "use frontatlas"). Also when they look for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and want options with license and install command. Also to check a project's package.json for dependencies that died, were archived or changed license, with live alternatives.
+description: Find front-end resources that are alive today, from the FRONT ATLAS list (checked daily). Use when the user looks for a UI component library, a React/Vue/Svelte/Tailwind library, a carousel, animation or 3D library, a site gallery or design references, fonts, colors, icons, or an AI skill, Claude Code plugin or MCP server for front-end work, and wants options with license and install command ("find good examples for a restaurant site", "use frontatlas"). Also to check a project's package.json for dependencies that died, were archived or changed license, with live alternatives.
 ---
 
 # FRONT ATLAS
 
 FRONT ATLAS (https://frontatlas.com/) lists thousands of front-end references. Every link is opened once a day and only links that opened are listed. Each entry has a name, URL, a short description written by FRONT ATLAS (`what` in Japanese, `what_en` in English), tags, the project's license as recorded, and an install command when there is one.
-
-## How to draft (the user wants to improve or build a site)
-
-1. If the `draft_design` MCP tool is available, call it with `phrase` set to what the user said, in their own words (and `project_path` set to the site project folder if you are in one). Otherwise run:
-   `node "<skill base directory>/../../draft.mjs" "<phrase>" [<project folder>]`
-   No AI is called and nothing is sent. It writes `index.html`, `recipe.json` and `prompt.md` to `.frontatlas/draft/` and returns the paths.
-2. Open `index.html` in a browser for the user first. It is a wireframe of three options that differ in layout, not in color: A is the literal reading of the phrase, B is another reading, C is a direction common in that industry. The page has an A/B/C switch, a phone-width switch and a materials panel. Say that every sentence in it is a placeholder (marked 仮).
-3. Rebuild the three options for real in the user's stack, following `prompt.md` and using the same `recipe.json` (direction, section order, fonts, components, references). Do not swap in components, fonts or references that are not in the recipe; if you need another one, search with `find_frontend_resources` and add it to the recipe.
-4. Ask one line in the conversation, for example "B. More whitespace." Do not ask a list of questions.
-5. Refine the chosen option only. Then save the recipe of the chosen option next to the page (`.frontatlas/recipe.json`) so the next change starts from it.
-6. In `recipe.json`, each section's `parts` lists components to put into the page and `mechanism_only` lists entries looked at only for how they work. Keep the two apart: never copy code, images or text from a `mechanism_only` entry or from a reference site. For a reference with `start_here`, give that URL first.
-7. If `unmatched_words` is not empty, those words did not map to FRONT ATLAS tags: say so, and use them yourself when you rebuild.
-
-While drafting:
-
-- Do not invent copy or facts: no shop name, numbers, track record, prices, reviews or awards. Keep placeholders marked until the user gives the real words.
-- Do not add photos on your own. Keep the labelled placeholders until the user gives photos, or asks for stock or generated ones.
-- Keep the license notice of every component you install, with the license as recorded in the recipe. `not recorded` stays `not recorded`.
 
 ## How to search
 
