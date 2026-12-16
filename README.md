@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-16** (4385 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-17** (4381 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -47,12 +47,12 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (21)
 - [AI services & models](#ai-services--models) (80)
 - [CLI tools](#cli-tools) (18)
-- [UI components](#ui-components) (1958)
+- [UI components](#ui-components) (1956)
 - [Libraries](#libraries) (586)
 - [GitHub repositories](#github-repositories) (265)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
-- [Color](#color) (155)
+- [Color](#color) (154)
 - [Fonts](#fonts) (107)
 - [Icons & assets](#icons--assets) (294)
 - [Generators](#generators) (258)
@@ -61,7 +61,7 @@ Listed here? You can add this badge to your README:
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (76)
+- [Lists](#lists) (75)
 
 ## AI skills
 
@@ -637,7 +637,6 @@ Listed here? You can add this badge to your README:
 - [docscn](https://docscn.dev) · License: MIT · [details](https://frontatlas.com/items/docscn/)
 - [Dolphin Admin Vue](https://github.com/dolphin-admin/vue-admin) · License: MIT · `git clone https://github.com/dolphin-admin/vue-admin` · [details](https://frontatlas.com/items/dolphin-admin-vue/)
 - [dominik-ui](https://dominikkoch.dev/ui) · License: MIT · [details](https://frontatlas.com/items/dominik-ui/)
-- [Doodle Icons](https://doodle.oreoui.com) · License: MIT · [details](https://frontatlas.com/items/doodle-icons/)
 - [Doras UI](https://ui.doras.to/) · [details](https://frontatlas.com/items/doras-ui/)
 - [Dot](https://bydot.co) · [details](https://frontatlas.com/items/dot/)
 - [Dot Matrix](https://dotmatrix.zzzzshawn.cloud) · [details](https://frontatlas.com/items/dotmatrix/)
@@ -1206,7 +1205,6 @@ Listed here? You can add this badge to your README:
 - [pantoken](https://pantoken.app) · License: MIT · [details](https://frontatlas.com/items/pantoken/)
 - [Paper Dashboard (Vue)](https://www.creative-tim.com/product/paper-dashboard) · License: MIT · `git clone https://github.com/creativetimofficial/vue-paper-dashboard` · [details](https://frontatlas.com/items/vue-paper-dashboard/)
 - [PaperCSS](https://www.getpapercss.com/) · License: ISC · `npm i papercss` · [details](https://frontatlas.com/items/papercss/)
-- [Park UI](https://park-ui.com) · License: MIT · [details](https://frontatlas.com/items/park-ui/)
 - [Pasta UI](https://pastaui.com) · License: MIT · [details](https://frontatlas.com/items/pastaui/)
 - [Paste](https://paste-dsys.com/) · License: MIT · [details](https://frontatlas.com/items/twilio-paste/)
 - [pastecn](https://pastecn.com) · [details](https://frontatlas.com/items/pastecn/)
@@ -3310,7 +3308,6 @@ Listed here? You can add this badge to your README:
 - [CSS Variables Editor](https://cssvariables.com) · [details](https://frontatlas.com/items/css-variables-editor/)
 - [Culrs](https://culrs.com/) · [details](https://frontatlas.com/items/culrs/)
 - [Design Gradients](https://designgradients.com/) · [details](https://frontatlas.com/items/design-gradients/)
-- [Design Seeds](https://www.design-seeds.com/) · [details](https://frontatlas.com/items/design-seeds/)
 - [Dopely Colors](https://colors.dopely.top/) · [details](https://frontatlas.com/items/dopely-colors/)
 - [Duo](https://duo.alexpate.com/) · [details](https://frontatlas.com/items/duo-colors/)
 - [Easing Gradients](https://larsenwork.com/easing-gradients/) · [details](https://frontatlas.com/items/easing-gradients/)
@@ -4443,7 +4440,6 @@ Listed here? You can add this badge to your README:
 - [Can I email](https://www.caniemail.com/) · [details](https://frontatlas.com/items/caniemail/)
 - [Can I use](https://caniuse.com/) · [details](https://frontatlas.com/items/can-i-use/)
 - [Can I View Transition](https://caniviewtransition.com/) · [details](https://frontatlas.com/items/caniviewtransition/)
-- [Chuangzaoshi](https://www.chuangzaoshi.com/) · [details](https://frontatlas.com/items/chuangzaoshi/)
 - [CSS Peeper](https://csspeeper.com/) · [details](https://frontatlas.com/items/css-peeper/)
 - [CSS Reference](https://cssreference.io/) · [details](https://frontatlas.com/items/css-reference/)
 - [CSS Script](https://www.cssscript.com/) · [details](https://frontatlas.com/items/css-script/)
