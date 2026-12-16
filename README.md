@@ -1,7 +1,7 @@
 # FRONT ATLAS data
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-16** (4359 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-16** (4372 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -42,13 +42,13 @@ Listed here? You can add this badge to your README:
 
 ## Contents
 
-- [AI skills](#ai-skills) (81)
+- [AI skills](#ai-skills) (83)
 - [Plugins](#plugins) (21)
-- [MCP servers](#mcp-servers) (20)
+- [MCP servers](#mcp-servers) (21)
 - [AI services & models](#ai-services--models) (80)
 - [CLI tools](#cli-tools) (17)
-- [UI components](#ui-components) (1944)
-- [Libraries](#libraries) (583)
+- [UI components](#ui-components) (1949)
+- [Libraries](#libraries) (585)
 - [GitHub repositories](#github-repositories) (264)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
@@ -56,12 +56,12 @@ Listed here? You can add this badge to your README:
 - [Fonts](#fonts) (107)
 - [Icons & assets](#icons--assets) (294)
 - [Generators](#generators) (258)
-- [Galleries](#galleries) (220)
+- [Galleries](#galleries) (221)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (74)
+- [Lists](#lists) (76)
 
 ## AI skills
 
@@ -111,6 +111,7 @@ Listed here? You can add this badge to your README:
 - [Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance) · License: Apache-2.0 · `npx modern-web-guidance@latest install` · [details](https://frontatlas.com/items/googlechrome-modern-web-guidance/)
 - [Motion3D](https://motion3d.dev/) · License: MIT · [details](https://frontatlas.com/items/motion3d/)
 - [Naksha Studio](https://github.com/Adityaraj0421/naksha-studio) · License: MIT · `/plugin marketplace add https://github.com/Adityaraj0421/naksha-studio.git` · [details](https://frontatlas.com/items/naksha-studio/)
+- [No Slop UI](https://no-slop-ui.dev) · License: MIT · `npx skills add https://github.com/LeoStehlik/no-slop-ui --skill no-slop-ui` · [details](https://frontatlas.com/items/no-slop-ui/)
 - [Nothing Design Skill](https://github.com/dominikmartn/nothing-design-skill) · License: MIT · [details](https://frontatlas.com/items/nothing-design-skill/)
 - [Oh My Design](https://github.com/kwakseongjae/oh-my-design) · License: MIT · `npx oh-my-design-cli@latest` · [details](https://frontatlas.com/items/oh-my-design/)
 - [oil-motion](https://www.oiloil.org) · License: MIT · `npx skills add oil-oil/oil-motion` · [details](https://frontatlas.com/items/oil-motion/)
@@ -122,6 +123,7 @@ Listed here? You can add this badge to your README:
 - [reanimate](https://github.com/NiazMorshed2007/reanimate) · License: MIT · `npx skills add NiazMorshed2007/reanimate -g` · [details](https://frontatlas.com/items/reanimate/)
 - [Refero Skill](https://github.com/referodesign/refero_skill) · License: MIT · `npx skills add https://github.com/referodesign/refero_skill --skill refero-design` · [details](https://frontatlas.com/items/refero-skill/)
 - [scroll-craft](https://github.com/nateherkai/scroll-craft) · License: MIT · `claude plugin marketplace add nateherkai/scroll-craft && claude plugin install nateherk-design` · [details](https://frontatlas.com/items/scroll-craft/)
+- [Shader Skills](https://github.com/gokayfem/shader-skills) · License: MIT · `npx skills add gokayfem/shader-skills` · [details](https://frontatlas.com/items/shader-skills/)
 - [sketch-to-vue](https://github.com/chenboxun87/sketch-to-vue) · `git clone https://github.com/chenboxun87/sketch-to-vue` · [details](https://frontatlas.com/items/sketch-to-vue/)
 - [stitch-skills](https://github.com/google-labs-code/stitch-skills) · License: Apache-2.0 · `npx plugins add google-labs-code/stitch-skills --scope project --target claude-code` · [details](https://frontatlas.com/items/google-labs-code-stitch-skills/)
 - [StyleKit](https://www.stylekit.top/) · License: MIT · `npx skills@latest add AnxForever/stylekit-skill` · [details](https://frontatlas.com/items/stylekit-top/)
@@ -179,6 +181,7 @@ Listed here? You can add this badge to your README:
 - [Claude Talk to Figma MCP](https://github.com/arinspunk/claude-talk-to-figma-mcp) · License: MIT · `npx claude-talk-to-figma-mcp` · [details](https://frontatlas.com/items/claude-talk-to-figma-mcp/)
 - [DESIGN.md](https://designmd.ai/) · [details](https://frontatlas.com/items/designmd-ai/)
 - [Framelink（Figma-Context-MCP）](https://github.com/GLips/Figma-Context-MCP) · License: MIT · [details](https://frontatlas.com/items/glips-figma-context-mcp/)
+- [Internet Aesthetics](https://internetaesthetics.com) · License: MIT · [details](https://frontatlas.com/items/internetaesthetics/)
 - [Magic Patterns](https://www.magicpatterns.com/) · [details](https://frontatlas.com/items/magic-patterns/)
 - [Magic UI MCP](https://github.com/magicuidesign/mcp) · License: MIT · `npx @magicuidesign/cli@latest install <client>` · [details](https://frontatlas.com/items/magicuidesign-mcp/)
 - [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) · License: Apache-2.0 · [details](https://frontatlas.com/items/modelcontextprotocol-ext-apps/)
@@ -776,6 +779,7 @@ Listed here? You can add this badge to your README:
 - [Furin](https://furin.dev) · [details](https://frontatlas.com/items/furin/)
 - [Fusion Design](https://fusion.design) · License: MIT · `npm i @alifd/next` · [details](https://frontatlas.com/items/alibaba-fusion-next/)
 - [GAIA UI](https://ui.heygaia.io) · [details](https://frontatlas.com/items/gaia/)
+- [Gallium](https://galliumui.dev) · License: MIT · [details](https://frontatlas.com/items/gallium/)
 - [GameKit UI](https://gamekitui.com) · License: MIT · [details](https://frontatlas.com/items/gamekitui/)
 - [GamifyKit](https://gamifykit.com) · License: MIT · [details](https://frontatlas.com/items/gamifykit/)
 - [Gamma UI](https://www.gammaui.com) · License: MIT · [details](https://frontatlas.com/items/gammaui/)
@@ -862,6 +866,7 @@ Listed here? You can add this badge to your README:
 - [Hyperblur](https://hyperblur.dev) · License: MIT · [details](https://frontatlas.com/items/hyperblur/)
 - [Hyperiux Vault](https://vault.hyperiux.com/) · [details](https://frontatlas.com/items/hyperiux-vault/)
 - [HyperUI](https://www.hyperui.dev) · License: MIT · [details](https://frontatlas.com/items/hyperui/)
+- [hypr-tiling](https://hypr-tiling.n-uf.com) · License: PolyForm Perimeter 1.0.1 · `npm install @n-uf/hypr-tiling` · [details](https://frontatlas.com/items/hypr-tiling/)
 - [iandefined/ui](https://ui.iandefined.com) · License: MIT · [details](https://frontatlas.com/items/iandefined/)
 - [ibiUI](https://ui.ibidi.dev) · [details](https://frontatlas.com/items/ibiui/)
 - [icon-picker（noegnh）](https://github.com/noeGnh/icon-picker) · License: MIT · `git clone https://github.com/noeGnh/icon-picker` · [details](https://frontatlas.com/items/icon-picker-noegnh/)
@@ -1696,6 +1701,7 @@ Listed here? You can add this badge to your README:
 - [Skeleton](https://skeleton.dev) · License: MIT · `npm i @skeletonlabs/skeleton` · [details](https://frontatlas.com/items/skeleton/)
 - [Skeleton (CSS)](http://getskeleton.com/) · License: MIT · [details](https://frontatlas.com/items/skeleton-css/)
 - [Sketch App Sources](https://www.sketchappsources.com/) · [details](https://frontatlas.com/items/sketch-app-sources/)
+- [Skins UI](https://skinsui.dev) · License: MIT · `npx shadcn add @skins/button-chrome` · [details](https://frontatlas.com/items/skins-ui/)
 - [Skiper UI](https://skiper-ui.com) · `npx shadcn add @skiper-ui/skiper40` · [details](https://frontatlas.com/items/skiper-ui/)
 - [Skrewww](https://skrewww.com) · License: MIT · [details](https://frontatlas.com/items/skrewww/)
 - [sl-vue-tree](https://holiber.github.io/sl-vue-tree/) · License: MIT · `npm i sl-vue-tree` · [details](https://frontatlas.com/items/sl-vue-tree/)
@@ -1710,6 +1716,7 @@ Listed here? You can add this badge to your README:
 - [smui](https://smui.statico.io/) · License: Unlicense · [details](https://frontatlas.com/items/smui/)
 - [Snapblocks](https://snapblocks.site/) · [details](https://frontatlas.com/items/snapblocks/)
 - [snapcn](https://snapcn.dev) · License: MIT · [details](https://frontatlas.com/items/snapcn/)
+- [Sodium UI](https://sodium-ui.dev) · License: MIT · `npx shadcn add @sodium/copy-control` · [details](https://frontatlas.com/items/sodium-ui/)
 - [Solace UI](https://www.solaceui.com) · [details](https://frontatlas.com/items/solaceui/)
 - [SolDevelo Registry](https://registry.soldevelo.com) · License: MIT · [details](https://frontatlas.com/items/soldevelo/)
 - [Solid Glass](https://deeplethe.github.io/solid-glass) · License: MIT · `npx shadcn@latest add deeplethe/solid-glass/solid-glass` · [details](https://frontatlas.com/items/solid-glass/)
@@ -1731,6 +1738,7 @@ Listed here? You can add this badge to your README:
 - [Spectrum UI](https://ui.spectrumhq.in) · License: Apache-2.0 · `npx shadcn@latest add @spectrumui/<部品>` · [details](https://frontatlas.com/items/spectrum-ui/)
 - [Spectrum（Adobe のデザインシステム）](https://spectrum.adobe.com/) · [details](https://frontatlas.com/items/adobe-spectrum/)
 - [Spell UI](https://spell.sh) · License: MIT · [details](https://frontatlas.com/items/spell-ui/)
+- [SPIMI UI](https://ui.spimi.me) · License: MIT · `npx shadcn add @spimi/caustic-pool` · [details](https://frontatlas.com/items/spimi-ui/)
 - [Spindle](https://spindle.ameba.design/) · License: MIT · `npm install @openameba/spindle-ui` · [details](https://frontatlas.com/items/spindle/)
 - [Splitpanes](https://antoniandre.github.io/splitpanes) · License: MIT · `npm i splitpanes` · [details](https://frontatlas.com/items/splitpanes/)
 - [Spotcheck UI](https://spotcheckui.com) · [details](https://frontatlas.com/items/spotcheck/)
@@ -1751,7 +1759,6 @@ Listed here? You can add this badge to your README:
 - [STDF](https://stdf.dev) · [details](https://frontatlas.com/items/stdf/)
 - [Stealth UI](https://www.stealth.pm/ui) · [details](https://frontatlas.com/items/stealth/)
 - [Stellar UI](https://manukminasyan.github.io/stellar-ui/) · License: MIT · `npm i stellar-ui` · [details](https://frontatlas.com/items/stellar-ui/)
-- [Stepper](https://francozeta-stepper.vercel.app) · [details](https://frontatlas.com/items/stepper/)
 - [Stepperize](https://stepperize.com) · License: MIT · `npm i @stepperize/react` · [details](https://frontatlas.com/items/stepperize/)
 - [stickies.live](https://stickies.live/docs) · License: MIT · [details](https://frontatlas.com/items/stickies/)
 - [Storefront UI](https://github.com/vuestorefront/storefront-ui) · License: MIT · `npm i @storefront-ui/react` · [details](https://frontatlas.com/items/storefront-ui/)
@@ -1905,6 +1912,7 @@ Listed here? You can add this badge to your README:
 - [Tremor（npm 版）](https://npm.tremor.so) · License: Apache-2.0 · `npm i @tremor/react` · [details](https://frontatlas.com/items/tremor-npm/)
 - [Trophy UI](https://ui.trophy.so) · License: MIT · [details](https://frontatlas.com/items/trophy-ui/)
 - [Trumbowyg](https://alex-d.github.io/Trumbowyg) · License: MIT · `npm i trumbowyg` · [details](https://frontatlas.com/items/trumbowyg/)
+- [TUFFUI](https://tuffui.com) · License: MIT · `npx shadcn add @tuffui/action-button` · [details](https://frontatlas.com/items/tuffui/)
 - [tuiparts](https://tuiparts.sh) · License: MIT · [details](https://frontatlas.com/items/tuiparts/)
 - [Turbopills UI](https://www.turbopills.com/ui/docs) · [details](https://frontatlas.com/items/turbopills-ui/)
 - [turn](https://turnui.xyz) · License: MIT · [details](https://frontatlas.com/items/turn/)
@@ -2388,6 +2396,7 @@ Listed here? You can add this badge to your README:
 - [G2Plot](https://g2plot.antv.antgroup.com) · License: MIT · `npm i @antv/g2plot` · [details](https://frontatlas.com/items/g2plot/)
 - [G6](https://g6.antv.antgroup.com/) · License: MIT · `npm i @antv/g6` · [details](https://frontatlas.com/items/g6/)
 - [Galacean Engine](https://galacean.com/engine) · License: MIT · `npm i @galacean/engine` · [details](https://frontatlas.com/items/galacean-engine/)
+- [Gaussian-Splat-Lite](https://gaussian-splat-lite.vercel.app/) · License: Apache-2.0 · `npm install gaussian-splat-lite three` · [details](https://frontatlas.com/items/gaussian-splat-lite/)
 - [GeoIcons](https://geoicons.io) · License: GPL-3.0 · [details](https://frontatlas.com/items/geoicons/)
 - [GeoPattern](https://btmills.github.io/geopattern/) · License: MIT · `npm i geopattern` · [details](https://frontatlas.com/items/geopattern/)
 - [Gio.js](https://giojs.org) · License: Apache-2.0 · `npm i giojs` · [details](https://frontatlas.com/items/giojs/)
@@ -2646,6 +2655,7 @@ Listed here? You can add this badge to your README:
 - [Rellax](https://dixonandmoe.com/rellax/) · License: MIT · `npm i rellax` · [details](https://frontatlas.com/items/rellax/)
 - [rembg](https://github.com/danielgatis/rembg) · License: MIT · [details](https://frontatlas.com/items/rembg/)
 - [Reseter.css](https://ikrishg.github.io/reseter.css) · License: MIT · `npm i reseter.css` · [details](https://frontatlas.com/items/reseter-css/)
+- [Resium](https://resium.reearth.io) · License: MIT · `npm install resium cesium` · [details](https://frontatlas.com/items/resium/)
 - [Rive](https://rive.app/) · [details](https://frontatlas.com/items/rive/)
 - [Rough Notation](https://roughnotation.com/) · License: MIT · [details](https://frontatlas.com/items/rough-notation/)
 - [Rough.js](https://roughjs.com/) · License: MIT · `npm i roughjs` · [details](https://frontatlas.com/items/roughjs/)
@@ -4083,6 +4093,7 @@ Listed here? You can add this badge to your README:
 - [CodeMyUI](https://codemyui.com/) · [details](https://frontatlas.com/items/codemyui/)
 - [Cofolios](https://www.cofolios.com/) · [details](https://frontatlas.com/items/cofolios/)
 - [Collect UI](https://collectui.com/) · [details](https://frontatlas.com/items/collect-ui/)
+- [collected](https://collected.li) · [details](https://frontatlas.com/items/collected/)
 - [Cosmos](https://www.cosmos.so/) · [details](https://frontatlas.com/items/cosmos/)
 - [Crypto Design Club](https://cryptodesign.club/) · [details](https://frontatlas.com/items/crypto-design-club/)
 - [CSS Design Awards](https://www.cssdesignawards.com/) · [details](https://frontatlas.com/items/css-design-awards/)
@@ -4456,6 +4467,7 @@ Listed here? You can add this badge to your README:
 - [Principles.design](https://principles.design/) · [details](https://frontatlas.com/items/principles-design/)
 - [Resource Cards](https://resourcecards.com/) · [details](https://frontatlas.com/items/resource-cards/)
 - [Screen Sizes](https://screensizes.app/) · [details](https://frontatlas.com/items/screen-sizes/)
+- [SearchSystem](https://searchsystem.co/) · [details](https://frontatlas.com/items/searchsystem/)
 - [Shadcn Templates](https://shadcntemplates.com/) · [details](https://frontatlas.com/items/shadcn-templates/)
 - [skills.sh](https://www.skills.sh/) · [details](https://frontatlas.com/items/skills-sh/)
 - [SocialSizes](https://socialsizes.io/) · [details](https://frontatlas.com/items/socialsizes/)
@@ -4471,6 +4483,7 @@ Listed here? You can add this badge to your README:
 - [UI Goodies](https://uigoodies.com/) · [details](https://frontatlas.com/items/uigoodies/)
 - [UI Guideline](https://www.uiguideline.com/) · [details](https://frontatlas.com/items/uiguideline/)
 - [ui.land](https://ui.land/) · [details](https://frontatlas.com/items/ui-land/)
+- [UIArchives](https://uiarchives.com) · [details](https://frontatlas.com/items/uiarchives/)
 - [UISDC Hao](https://hao.uisdc.com/) · [details](https://frontatlas.com/items/uisdc-hao/)
 - [Undesign](https://undesign.learn.uno/) · [details](https://frontatlas.com/items/undesign/)
 - [VibeIndex](https://vibeindex.dev/) · [details](https://frontatlas.com/items/vibeindex/)
