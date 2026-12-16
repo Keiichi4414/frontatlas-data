@@ -1,0 +1,43 @@
+{
+  "about": "業種ごとの節の並び。kind は骨組みの描き方、use はその節の部品を探す札（公開データの use）。use の無い節・件の無い節は、部品なしで素の HTML。ヒーローの title の「|」は、折ってよい所の印（画面には出ない）。文はすべて仮で、本物は店の言葉に差し替える。数字・実績・店名は書かない。",
+  "industries": {
+    "home": {
+      "label": "家まわり",
+      "common": ["trust", "bright-white", "natural", "minimal"],
+      "sections": [
+        { "id": "hero", "kind": "hero", "title": "塗り替えで、|住まいを|もう一度|気持ちよく。", "text": "どんな店かを、ここに一言で書きます。", "photo": "施工した家の写真", "facts": ["対応エリア", "受付時間", "資格と保証"], "buttons": ["相談する", "施工事例を見る"] },
+        { "id": "before-after", "kind": "before-after", "title": "施工の前と後", "use": "before-after", "text": "同じ場所から撮った2枚を並べます。", "labels": ["施工前の写真", "施工後の写真"] },
+        { "id": "works", "kind": "gallery", "title": "施工事例", "use": "works", "items": ["事例の写真 1", "事例の写真 2", "事例の写真 3"] },
+        { "id": "reasons", "kind": "cards", "title": "選ばれる理由", "items": ["理由 1", "理由 2", "理由 3"], "text": "あなたの言葉で書きます。" },
+        { "id": "flow", "kind": "steps", "title": "施工の流れ", "use": "flow", "items": ["ご相談", "現地の確認", "お見積り", "施工", "お引き渡し"], "text": "この段ですることを書きます。" },
+        { "id": "voice", "kind": "quotes", "title": "お客様の声", "use": "testimonial", "items": ["お客様 1", "お客様 2", "お客様 3"], "text": "許可をいただいた言葉を、そのまま載せます。" },
+        { "id": "faq", "kind": "faq", "title": "よくある質問", "use": "faq", "items": ["質問 1", "質問 2", "質問 3"], "text": "答えを書きます。" },
+        { "id": "contact", "kind": "cta", "title": "お問い合わせ", "text": "相談の受け方を書きます。", "buttons": ["電話で相談する", "フォームで相談する"] }
+      ]
+    },
+    "food": {
+      "label": "飲食",
+      "common": ["natural", "premium-quiet", "japanese", "bright-color"],
+      "sections": [
+        { "id": "hero", "kind": "hero", "title": "今日の一皿と、|ゆっくりした|時間。", "text": "どんな店かを、ここに一言で書きます。", "photo": "店内か料理の写真", "facts": ["営業時間", "定休日", "最寄りの駅"], "buttons": ["予約する", "メニューを見る"] },
+        { "id": "statement", "kind": "statement", "title": "店の一言", "text": "店で大事にしていることを、短く書きます。" },
+        { "id": "menu", "kind": "menu", "title": "メニュー", "items": ["品名 1", "品名 2", "品名 3", "品名 4", "品名 5", "品名 6"], "text": "一言の説明" },
+        { "id": "about", "kind": "about", "title": "お店のこと", "text": "店の成り立ちや、作っている人のことを書きます。", "photo": "店か人の写真" },
+        { "id": "access", "kind": "access", "title": "地図と営業時間", "items": ["住所", "営業時間", "定休日", "電話"], "photo": "地図" },
+        { "id": "reserve", "kind": "cta", "title": "予約・問い合わせ", "text": "予約の受け方を書きます。", "buttons": ["電話で予約する", "予約のページへ"] }
+      ]
+    },
+    "default": {
+      "label": "そのほか",
+      "common": ["minimal", "trust", "bright-white", "natural"],
+      "sections": [
+        { "id": "hero", "kind": "hero", "title": "いちばん|伝えたい一言を、|ここに|書きます。", "text": "何をしている所かを、ここに一言で書きます。", "photo": "仕事が伝わる写真", "facts": ["できること", "受付時間", "場所"], "buttons": ["問い合わせる", "事例を見る"] },
+        { "id": "features", "kind": "cards", "title": "できること", "items": ["できること 1", "できること 2", "できること 3"], "text": "あなたの言葉で書きます。" },
+        { "id": "works", "kind": "gallery", "title": "事例", "use": "works", "items": ["事例の写真 1", "事例の写真 2", "事例の写真 3"] },
+        { "id": "voice", "kind": "quotes", "title": "お客様の声", "use": "testimonial", "items": ["お客様 1", "お客様 2", "お客様 3"], "text": "許可をいただいた言葉を、そのまま載せます。" },
+        { "id": "faq", "kind": "faq", "title": "よくある質問", "use": "faq", "items": ["質問 1", "質問 2", "質問 3"], "text": "答えを書きます。" },
+        { "id": "contact", "kind": "cta", "title": "お問い合わせ", "text": "連絡の受け方を書きます。", "buttons": ["問い合わせる", "資料を見る"] }
+      ]
+    }
+  }
+}

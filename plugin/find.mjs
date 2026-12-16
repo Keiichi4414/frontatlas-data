@@ -2,10 +2,11 @@
 // Search the FRONT ATLAS list (https://frontatlas.com/data/items.json). No dependencies, no server: it only reads the public JSON.
 // CLI: node find.mjs "carousel" --tech react --permissive --limit 5
 import { fileURLToPath } from 'node:url';
-import { realpathSync } from 'node:fs';
+import { realpathSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
-export const DATA_URL = 'https://frontatlas.com/data/items.json';
+// FRONTATLAS_DATA: データの場所を変える口（URL か手元のファイル）。試しは手元の items.json で行う
+export const DATA_URL = process.env.FRONTATLAS_DATA || 'https://frontatlas.com/data/items.json';
 // Permissive open-source licenses as written in the data. MPL-2.0 is file-level copyleft, so it is not here. Not legal advice: the user checks the project's own license.
 export const PERMISSIVE = new Set(['MIT', 'Apache-2.0', 'ISC', 'BSD-2-Clause', 'BSD-3-Clause', 'CC0', 'Zlib', 'Unlicense', 'MIT OR Apache-2.0']);
 
@@ -14,9 +15,15 @@ const cache = new Map();
 export async function load(url = DATA_URL) {
   const hit = cache.get(url);
   if (hit && Date.now() - hit.at < 3600_000) return hit.data;
+  if (!/^https?:/.test(url)) { // 手元のファイル
+    let local;
+    try { local = JSON.parse(readFileSync(url, 'utf8')); } catch (e) { throw new Error(`FRONT ATLAS data: could not read ${url} (${e.code ?? e.name}). Nothing was checked.`); }
+    cache.set(url, { at: Date.now(), data: local });
+    return local;
+  }
   let res;
   try {
-    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.5.2 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.6.0 (+https://github.com/Keiichi4414/frontatlas-data)' } });
   } catch (e) {
     throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
   }

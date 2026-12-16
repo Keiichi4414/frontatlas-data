@@ -28,7 +28,7 @@ Command line: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-fi
 
 Check your own project: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-check ./package.json` lists dependencies whose listed URL stopped opening, archived repositories and license changes, with alternatives that are alive today. In the MCP server this is the `check_project` tool.
 
-Consult while you improve a site: the MCP tool `consult_design` (or `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-consult '[]'`) asks the industry, the part of the page and the look and feel, one question per round, and returns live galleries, building blocks and AI tools from FRONT ATLAS with a fixed-template reason. No AI is called; a local project folder, if given, is read on your machine only.
+Draft three directions for a site: the MCP tool `draft_design` (or `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-draft "a cafe site with a premium feel"`) writes three wireframe options that differ in layout, with the fonts, components and references for each, to `.frontatlas/draft/` (`index.html`, `recipe.json`, `prompt.md`). Only entries that are in FRONT ATLAS today are used, with licenses as recorded. No AI is called; a local project folder, if given, is read on your machine only.
 
 In CI, add `--strict`: the command exits with code 2 when it finds a dead URL, an archived repository or a license change (1 means nothing could be checked). Without it, findings never fail the command.
 

@@ -1,10 +1,10 @@
 {
   "name": "frontatlas-mcp",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "description": "MCP server and CLI for FRONT ATLAS, a daily-checked list of front-end references. Search the list, or check a package.json for dead, archived or relicensed dependencies. Reads only https://frontatlas.com/data/items.json and watch.json. No dependencies.",
   "type": "module",
-  "bin": { "frontatlas-mcp": "plugin/mcp.mjs", "frontatlas-find": "plugin/find.mjs", "frontatlas-check": "plugin/check.mjs", "frontatlas-consult": "plugin/consult.mjs" },
-  "files": ["plugin/mcp.mjs", "plugin/find.mjs", "plugin/check.mjs", "plugin/consult.mjs"],
+  "bin": { "frontatlas-mcp": "plugin/mcp.mjs", "frontatlas-find": "plugin/find.mjs", "frontatlas-check": "plugin/check.mjs", "frontatlas-draft": "plugin/draft.mjs" },
+  "files": ["plugin/mcp.mjs", "plugin/find.mjs", "plugin/check.mjs", "plugin/consult.mjs", "plugin/draft.mjs", "plugin/draft.css", "plugin/directions.json", "plugin/sections.json"],
   "engines": { "node": ">=18" },
   "license": "MIT",
   "homepage": "https://frontatlas.com/",
