@@ -254,6 +254,10 @@
      "label": "サイト全体の参考を探している",
      "label_en": "Full-site inspiration",
      "synonyms": [
+      "トップページ",
+      "トップ画面",
+      "レイアウト",
+      "ページ構成",
       "サイト全体",
       "全体の参考",
       "リニューアル",
@@ -1007,7 +1011,8 @@
       "エレガント",
       "ラグジュアリー",
       "luxury",
-      "elegant"
+      "elegant",
+      "premium"
      ]
     },
     "friendly": {
