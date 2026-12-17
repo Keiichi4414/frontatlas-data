@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Keiichi4414/frontatlas",
+  "title": "FRONT ATLAS",
+  "description": "Find live front-end resources, and check a package.json for dead or relicensed dependencies.",
+  "websiteUrl": "https://frontatlas.com/",
+  "repository": { "url": "https://github.com/Keiichi4414/frontatlas-data", "source": "github" },
+  "version": "0.8.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "frontatlas",
+      "version": "0.8.0",
+      "packageArguments": [{ "type": "positional", "value": "mcp" }],
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

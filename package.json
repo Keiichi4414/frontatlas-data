@@ -1,14 +1,17 @@
 {
-  "name": "frontatlas-mcp",
-  "version": "0.7.0",
+  "name": "frontatlas",
+  "version": "0.8.0",
+  "mcpName": "io.github.Keiichi4414/frontatlas",
   "description": "MCP server and CLI for FRONT ATLAS, a daily-checked list of front-end references. Search the list, or check a package.json for dead, archived or relicensed dependencies. Reads only https://frontatlas.com/data/items.json and watch.json. No dependencies.",
   "type": "module",
   "bin": {
+    "frontatlas": "plugin/cli.mjs",
     "frontatlas-mcp": "plugin/mcp.mjs",
     "frontatlas-find": "plugin/find.mjs",
     "frontatlas-check": "plugin/check.mjs"
   },
   "files": [
+    "plugin/cli.mjs",
     "plugin/mcp.mjs",
     "plugin/find.mjs",
     "plugin/check.mjs"
@@ -18,5 +21,15 @@
   },
   "license": "MIT",
   "homepage": "https://frontatlas.com/",
-  "repository": "github:Keiichi4414/frontatlas-data"
+  "repository": "github:Keiichi4414/frontatlas-data",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "frontend",
+    "dependencies",
+    "package-json",
+    "license",
+    "ui-components",
+    "claude"
+  ]
 }

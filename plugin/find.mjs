@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Search the FRONT ATLAS list (https://frontatlas.com/data/items.json). No dependencies, no server: it only reads the public JSON.
 // CLI: node find.mjs "carousel" --tech react --permissive --limit 5
+export const VERSION = '0.8.0'; // package.json・plugin.json・server.json と同じ値。取得の名乗り（数えるため）にも使う
 import { fileURLToPath } from 'node:url';
 import { realpathSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
@@ -23,7 +24,7 @@ export async function load(url = DATA_URL) {
   }
   let res;
   try {
-    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': 'front-atlas-find/0.6.0 (+https://github.com/Keiichi4414/frontatlas-data)' } });
+    res = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { 'user-agent': `frontatlas/${VERSION} (+https://github.com/Keiichi4414/frontatlas-data)` } });
   } catch (e) {
     throw new Error(`FRONT ATLAS data: could not fetch ${url} (${e.cause?.code ?? e.name}). Nothing was checked.`);
   }
