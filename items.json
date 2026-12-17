@@ -123634,7 +123634,7 @@
    "url": "https://demo.tangram.city",
    "page": "https://frontatlas.com/items/tangram/",
    "what": "WebGL で地図を描く、見た目を自由に作れる地図の描画エンジン。",
-   "note": "地図の見た目をシェーダーで細かく作り込める。",
+   "note": "2024年12月から更新がない。地図の見た目をシェーダーで細かく作り込める。",
    "kind": [
     "motion",
     "library",
@@ -123659,7 +123659,7 @@
    "npm": "tangram",
    "checked_at": "2026-12-17T00:51:38.949Z",
    "what_en": "A map rendering engine that draws maps with WebGL and lets you fully customize their look.",
-   "note_en": "You can fine-tune the look of a map with shaders.",
+   "note_en": "No updates since December 2024. You can fine-tune the look of a map with shaders.",
    "cost_en": "Free (MIT, confirmed on GitHub)"
   },
   {

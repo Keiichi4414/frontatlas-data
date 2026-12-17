@@ -30,6 +30,8 @@ Claude Code (skill + MCP server):
 /plugin install front-atlas@front-atlas
 ```
 
+[![frontatlas MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/Keiichi4414/frontatlas-data/badges/score.svg)](https://glama.ai/mcp/servers/Keiichi4414/frontatlas-data)
+
 Any MCP client (Cursor, VS Code, Claude Desktop, ...). Node 18 or later, no dependencies, no account:
 
 ```json
