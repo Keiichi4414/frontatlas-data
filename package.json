@@ -1,6 +1,6 @@
 {
   "name": "frontatlas",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "mcpName": "io.github.Keiichi4414/frontatlas",
   "description": "MCP server and CLI for FRONT ATLAS, a daily-checked list of front-end references. Search the list, or check a package.json for dead, archived or relicensed dependencies. Reads only https://frontatlas.com/data/items.json and watch.json. No dependencies.",
   "type": "module",

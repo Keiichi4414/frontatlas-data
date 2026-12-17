@@ -44,6 +44,18 @@ Check your own project: `npx -y frontatlas check ./package.json` lists dependenc
 
 In CI, add `--strict`: the command exits with code 2 when it finds a dead URL, an archived repository or a license change (1 means nothing could be checked). Without it, findings never fail the command.
 
+## GitHub Action
+
+Run the same check on every push and pull request. The result goes to the job summary:
+
+```yaml
+- uses: actions/checkout@v4
+- uses: Keiichi4414/frontatlas-data@v0.9.0
+  with:
+    path: .          # a package.json, or the folder that has it
+    strict: false    # true: fail the step on a dead URL, an archived repository or a license change
+```
+
 They read the public JSON at https://frontatlas.com/data/items.json and https://frontatlas.com/data/watch.json. Nothing is sent except those requests; your package.json stays on your machine.
 
 ## Badge

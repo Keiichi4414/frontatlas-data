@@ -1,0 +1,27 @@
+name: FRONT ATLAS dependency check
+description: Finds dependencies whose listed site stopped opening, archived repositories and license changes, with alternatives that are alive today.
+author: FRONT ATLAS
+branding:
+  icon: check-circle
+  color: gray-dark
+inputs:
+  path:
+    description: Path to a package.json, or the folder that has it.
+    required: false
+    default: .
+  strict:
+    description: "true: fail the step when a dead URL, an archived repository or a license change is found."
+    required: false
+    default: "false"
+runs:
+  using: composite
+  steps:
+    # 入力は env で渡す（式を run に直接埋めると、コマンドの注入になりうる）。check はこのリポジトリの版に固定され、npm から取らない
+    - shell: bash
+      env:
+        FA_PATH: ${{ inputs.path }}
+        FA_STRICT: ${{ inputs.strict }}
+      run: |
+        set -o pipefail
+        flag=""; [ "$FA_STRICT" = "true" ] && flag="--strict"
+        node "$GITHUB_ACTION_PATH/plugin/check.mjs" --md $flag -- "$FA_PATH" | tee -a "$GITHUB_STEP_SUMMARY"

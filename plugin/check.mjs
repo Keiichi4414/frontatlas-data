@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 手元の package.json を、FRONT ATLAS の公開 JSON（items.json と watch.json）に手元で当てる。依存なし・AI なし。
 // 外へ出るのは2つの JSON を取る要求だけ。package.json の中身（依存の名前も）は外へ送らない。
-// CLI: node check.mjs [--strict] <package.json のパス、またはそれがあるフォルダ>
+// CLI: node check.mjs [--strict] [--md] <package.json のパス、またはそれがあるフォルダ>
 // 終了コード: 0＝確かめた / 1＝確かめられなかった / 2＝--strict を付けていて、dead・archived・license_changed のどれかがある（CI 向け）
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -146,6 +146,21 @@ const repoIn = (dir) => (name) => {
 // CI で落とすかどうか（--strict）: 3つの一覧のどれかに行がある。not_listed は判定なしなので数えない
 export const found = (r) => r.dead.length + r.archived.length + r.license_changed.length > 0;
 
+// 人が読む Markdown（--md。GitHub Action のジョブの要約に使う）。not_listed は「判定なし」と書き、「問題なし」とは書かない
+const cell = (s) => String(s ?? '').replace(/[|\n\r]/g, ' ');
+export function toMarkdown(r) {
+  if (r.error) return `### FRONT ATLAS check\n\nNothing was checked: ${cell(r.error)}\n`;
+  const s = r.summary, out = ['### FRONT ATLAS check', '', `Checked ${s.dependencies} dependencies against the list checked on ${r.checked_on}.`, ''];
+  const alts = (a = []) => a.map((x) => `[${cell(x.name)}](${x.frontatlas_page ?? x.url})`).join(', ') || '-';
+  const table = (title, rows, fact) => { if (rows.length) out.push(`#### ${title} (${rows.length})`, '', '| Dependency | Fact | Alive alternatives |', '|---|---|---|', ...rows.map((x) => `| \`${cell(x.dependency)}\` | ${cell(fact(x))} | ${alts(x.alternatives)} |`), ''); };
+  table('Listed URL stopped opening', r.dead, (x) => x.fact);
+  table('Archived repository', r.archived, (x) => x.fact);
+  table('License changed', r.license_changed, (x) => x.fact);
+  if (!found(r)) out.push('No dead URL, archived repository or license change was found among the listed dependencies.', '');
+  out.push(`Listed without a flag: ${s.listed_without_flag}. Not listed (no judgement, not "fine"): ${s.not_listed}. Local packages skipped: ${s.local_skipped}.`, '', `<sub>${cell(r.note)}</sub>`, '');
+  return out.join('\n');
+}
+
 // ファイルを読んで当てる。package.json の問題は { error } で返し、ネットワークの失敗は投げる（どちらも「問題なし」にはしない）
 export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL } = {}) {
   if (typeof p !== 'string' || !p) return { error: 'Give the path to a package.json (or its folder). Nothing was checked.' };
@@ -196,6 +211,11 @@ export async function checkFile(p, { itemsUrl = DATA_URL, watchUrl = WATCH_URL }
   assert.deepEqual([r, check({ dependencies: { 'ok-ui': '1', unknown: '2' } }, data, watch)].map(found), [true, false]); // --strict の終了コード2は、3つの一覧のどれかに行があるときだけ
   assert.throws(() => check(pkg, data, { v: 2, rows: [] }), /unexpected shape/); // 形が変わったら、黙って「問題なし」にしない
   assert.throws(() => check(pkg, {}, watch), /unexpected shape/);
+  const md = toMarkdown({ file: 'f', ...r });
+  assert.ok(md.includes('#### Listed URL stopped opening (2)') && md.includes('`gone-ui`') && md.includes('[alt-a](p/alt-a)') && !md.includes('No dead URL'));
+  const md2 = toMarkdown({ file: 'f', ...check({ dependencies: { unknown: '2' } }, data, watch) });
+  assert.ok(md2.includes('No dead URL') && md2.includes('Not listed (no judgement, not "fine"): 1')); // 載っていない物を「問題なし」にしない
+  assert.ok(toMarkdown({ error: 'a|b' }).includes('Nothing was checked: a b'));
 }
 
 // npx は bin をシンボリックリンクで呼ぶので、本当のパスで比べる
@@ -203,7 +223,7 @@ if (process.argv[1] && fs.realpathSync(process.argv[1]) === fs.realpathSync(file
   try {
     const args = process.argv.slice(2);
     const r = await checkFile(args.find((a) => !a.startsWith('--')) ?? '.');
-    console.log(JSON.stringify(r, null, 1));
+    console.log(args.includes('--md') ? toMarkdown(r) : JSON.stringify(r, null, 1));
     // 既定は見つかっても 0（今までの使い方を壊さない。dead は掲載 URL の話で、パッケージが消えたとは限らない）。CI で止めたい人だけ --strict
     if (r.error) process.exitCode = 1;
     else if (args.includes('--strict') && found(r)) process.exitCode = 2;
