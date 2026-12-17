@@ -50,7 +50,7 @@ Run the same check on every push and pull request. The result goes to the job su
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: Keiichi4414/frontatlas-data@v0.9.0
+- uses: Keiichi4414/frontatlas-data@v0.9.1
   with:
     path: .          # a package.json, or the folder that has it
     strict: false    # true: fail the step on a dead URL, an archived repository or a license change

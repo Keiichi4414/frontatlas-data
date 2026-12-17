@@ -1,5 +1,5 @@
 name: FRONT ATLAS dependency check
-description: Finds dependencies whose listed site stopped opening, archived repositories and license changes, with alternatives that are alive today.
+description: Finds dead sites, archived repos and license changes in your dependencies, with alternatives alive today.
 author: FRONT ATLAS
 branding:
   icon: check-circle
