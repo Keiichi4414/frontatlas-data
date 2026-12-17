@@ -1,5 +1,17 @@
 # FRONT ATLAS data
 
+Find a front-end library that is alive today, from your terminal or your AI. Node 18+, no account, no dependencies:
+
+```sh
+npx -y frontatlas find carousel --tech react --limit 1
+```
+
+```json
+{ "results": [ { "name": "carouselcn", "url": "https://carouselcn.marcellonovelli.com", "what_en": "A React carousel that you copy into your project, the same way as shadcn.", "license": "MIT", "checked_at": "2026-12-17T00:51:38.949Z" } ] }
+```
+
+Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
+
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
 Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-17** (4406 entries).
 
@@ -21,12 +33,12 @@ Claude Code (skill + MCP server):
 Any MCP client (Cursor, VS Code, Claude Desktop, ...). Node 18 or later, no dependencies, no account:
 
 ```json
-{ "mcpServers": { "front-atlas": { "command": "npx", "args": ["-y", "--package=github:Keiichi4414/frontatlas-data", "frontatlas-mcp"] } } }
+{ "mcpServers": { "front-atlas": { "command": "npx", "args": ["-y", "frontatlas", "mcp"] } } }
 ```
 
-Command line: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-find carousel --tech react --permissive`
+Command line: `npx -y frontatlas find carousel --tech react --permissive`
 
-Check your own project: `npx -y --package=github:Keiichi4414/frontatlas-data frontatlas-check ./package.json` lists dependencies whose listed URL stopped opening, archived repositories and license changes, with alternatives that are alive today. In the MCP server this is the `check_project` tool.
+Check your own project: `npx -y frontatlas check ./package.json` lists dependencies whose listed URL stopped opening, archived repositories and license changes, with alternatives that are alive today. In the MCP server this is the `check_project` tool.
 
 In CI, add `--strict`: the command exits with code 2 when it finds a dead URL, an archived repository or a license change (1 means nothing could be checked). Without it, findings never fail the command.
 
