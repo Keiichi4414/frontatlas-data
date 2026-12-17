@@ -14575,7 +14575,7 @@
    "url": "https://bolt.new/",
    "page": "https://frontatlas.com/items/bolt/",
    "what": "AI に指示して、ブラウザの中で Web アプリを作るサービス。",
-   "note": "ブラウザの中で、AI に指示して Web アプリを作れるサービス。OSS 版は bolt.diy を見る。",
+   "note": "2024年12月から更新がない。ブラウザの中で、AI に指示して Web アプリを作れるサービス。OSS 版は bolt.diy を見る。",
    "kind": [
     "ai-service"
    ],
@@ -14598,7 +14598,7 @@
    "checked_at": "2026-12-17T00:51:38.949Z",
    "name_en": "Bolt (bolt.new / bolt.diy)",
    "what_en": "A service for building web apps in the browser by giving instructions to an AI.",
-   "note_en": "For the open-source version, see bolt.diy.",
+   "note_en": "No updates since December 2024. For the open-source version, see bolt.diy.",
    "cost_en": "Free (1M tokens/month, 300K/day), Pro $25, Teams $30/month"
   },
   {
