@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-17** (4406 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-18** (4402 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -73,21 +73,21 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (21)
 - [AI services & models](#ai-services--models) (80)
 - [CLI tools](#cli-tools) (19)
-- [UI components](#ui-components) (1958)
+- [UI components](#ui-components) (1956)
 - [Libraries](#libraries) (589)
 - [GitHub repositories](#github-repositories) (268)
 - [Motion & animation](#motion--animation) (78)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
 - [Fonts](#fonts) (109)
-- [Icons & assets](#icons--assets) (298)
+- [Icons & assets](#icons--assets) (297)
 - [Generators](#generators) (261)
 - [Galleries](#galleries) (223)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (78)
+- [Lists](#lists) (77)
 
 ## AI skills
 
@@ -608,7 +608,6 @@ Listed here? You can add this badge to your README:
 - [CSSnippets](https://cssnippets.shefali.dev/) · [details](https://frontatlas.com/items/cssnippets/)
 - [CSSWAND](https://www.csswand.dev/) · [details](https://frontatlas.com/items/csswand/)
 - [CSVJetty](https://www.csvjetty.com) · [details](https://frontatlas.com/items/csvjetty/)
-- [Cubby UI](https://www.cubby-ui.dev) · License: MIT · [details](https://frontatlas.com/items/cubby-ui/)
 - [cube-ui](https://didi.github.io/cube-ui/) · License: Apache-2.0 · `npm i cube-ui` · [details](https://frontatlas.com/items/cube-ui/)
 - [Cuelark](https://ui.cuelark.com) · License: MIT · [details](https://frontatlas.com/items/cuelark/)
 - [CuiCui](https://cuicui.day/) · [details](https://frontatlas.com/items/cuicui/)
@@ -1233,7 +1232,6 @@ Listed here? You can add this badge to your README:
 - [pantoken](https://pantoken.app) · License: MIT · [details](https://frontatlas.com/items/pantoken/)
 - [Paper Dashboard (Vue)](https://www.creative-tim.com/product/paper-dashboard) · License: MIT · `git clone https://github.com/creativetimofficial/vue-paper-dashboard` · [details](https://frontatlas.com/items/vue-paper-dashboard/)
 - [PaperCSS](https://www.getpapercss.com/) · License: ISC · `npm i papercss` · [details](https://frontatlas.com/items/papercss/)
-- [Park UI](https://park-ui.com) · License: MIT · [details](https://frontatlas.com/items/park-ui/)
 - [Pasta UI](https://pastaui.com) · License: MIT · [details](https://frontatlas.com/items/pastaui/)
 - [Paste](https://paste-dsys.com/) · License: MIT · [details](https://frontatlas.com/items/twilio-paste/)
 - [pastecn](https://pastecn.com) · [details](https://frontatlas.com/items/pastecn/)
@@ -3833,7 +3831,6 @@ Listed here? You can add this badge to your README:
 - [Zondicons](http://www.zondicons.com/) · [details](https://frontatlas.com/items/zondicons/)
 - [Zoommy](https://zoommyapp.com/) · [details](https://frontatlas.com/items/zoommy/)
 - [Zwicon](https://zwicon.com/) · [details](https://frontatlas.com/items/zwicon/)
-- [いらすとや](https://www.irasutoya.com/) · [details](https://frontatlas.com/items/irasutoya/)
 - [シルエットイラスト](https://www.silhouette-illust.com/) · [details](https://frontatlas.com/items/silhouette-illust/)
 - [シルエットデザイン](https://kage-design.com/) · [details](https://frontatlas.com/items/kage-design/)
 - [ソコスト](https://soco-st.com/) · [details](https://frontatlas.com/items/soco-st/)
@@ -4212,7 +4209,6 @@ Listed here? You can add this badge to your README:
 - [Liveweave](https://liveweave.com/) · [details](https://frontatlas.com/items/liveweave/)
 - [loadmo.re](https://loadmo.re/) · [details](https://frontatlas.com/items/loadmo-re/)
 - [Logggos](https://www.logggos.club/) · [details](https://frontatlas.com/items/logggos/)
-- [Logobook](https://www.logobook.com/) · [details](https://frontatlas.com/items/logobook/)
 - [Logoinspo](https://logoinspo.com/) · [details](https://frontatlas.com/items/logoinspo/)
 - [LogoMoose](https://www.logomoose.com/) · [details](https://frontatlas.com/items/logomoose/)
 - [Logopond](https://logopond.com/) · [details](https://frontatlas.com/items/logopond/)
@@ -4328,6 +4324,7 @@ Listed here? You can add this badge to your README:
 - [バナーアーカイブ](https://rdbnr.jp/archive/) · [details](https://frontatlas.com/items/banner-archive/)
 - [バナー広場](https://banner-hiroba.com/) · [details](https://frontatlas.com/items/banner-hiroba/)
 - [マネるデザイン研究所](https://maneru-design-lab.net/) · [details](https://frontatlas.com/items/maneru-design-lab/)
+- [ランディングページ（LP）集めました。](https://lp-web.com/) · [details](https://frontatlas.com/items/lp-web/)
 - [花瓣网](https://huaban.com/) · [details](https://frontatlas.com/items/huaban/)
 - [現代デザイン](https://gendaidesign.com/) · [details](https://frontatlas.com/items/gendaidesign/)
 - [動くWebデザインアイデア帳](https://ugokuweb.coco-factory.jp/) · [details](https://frontatlas.com/items/ugokuweb/)
@@ -4488,7 +4485,6 @@ Listed here? You can add this badge to your README:
 - [Can I email](https://www.caniemail.com/) · [details](https://frontatlas.com/items/caniemail/)
 - [Can I use](https://caniuse.com/) · [details](https://frontatlas.com/items/can-i-use/)
 - [Can I View Transition](https://caniviewtransition.com/) · [details](https://frontatlas.com/items/caniviewtransition/)
-- [Chuangzaoshi](https://www.chuangzaoshi.com/) · [details](https://frontatlas.com/items/chuangzaoshi/)
 - [CSS Peeper](https://csspeeper.com/) · [details](https://frontatlas.com/items/css-peeper/)
 - [CSS Reference](https://cssreference.io/) · [details](https://frontatlas.com/items/css-reference/)
 - [CSS Script](https://www.cssscript.com/) · [details](https://frontatlas.com/items/css-script/)
