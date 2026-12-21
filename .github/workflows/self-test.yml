@@ -1,0 +1,25 @@
+# 公開した Action を、利用者と同じ書き方（uses: owner/repo@tag）で動かす試験。手動で起動する
+name: self-test
+on:
+  workflow_dispatch: # 版を上げたら、下の @v0.9.1 も上げる（uses には式を書けない）
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # archived の draft-js を混ぜ、表が出ることと --strict で落ちることを確かめる
+      - run: |
+          mkdir fixture
+          echo '{"name":"fa-self-test","private":true,"dependencies":{"react":"^19.0.0","framer-motion":"^11.0.0","gsap":"^3.12.0","draft-js":"^0.11.7"}}' > fixture/package.json
+      - uses: Keiichi4414/frontatlas-data@v0.9.1
+        with:
+          path: fixture
+      - id: strict
+        continue-on-error: true
+        uses: Keiichi4414/frontatlas-data@v0.9.1
+        with:
+          path: fixture/package.json
+          strict: "true"
+      - name: strict は落ちるはず
+        run: test "${{ steps.strict.outcome }}" = failure
