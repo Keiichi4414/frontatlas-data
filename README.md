@@ -1859,7 +1859,7 @@ Listed here? You can add this badge to your README:
 - [svelte-maplibre](https://svelte-maplibre.vercel.app) · License: MIT · `npm i svelte-maplibre` · [details](https://frontatlas.com/items/svelte-maplibre/)
 - [svelte-pivottable](https://github.com/jjagielka/svelte-pivottable) · License: MIT · `npm i svelte-pivottable` · [details](https://frontatlas.com/items/svelte-pivottable/)
 - [svelte-portal](https://github.com/romkor/svelte-portal) · License: MIT · `npm i svelte-portal` · [details](https://frontatlas.com/items/svelte-portal/)
-- [svelte-sound](https://rajaniraiyn.dev/svelte-sound/) · License: MIT · `npm i svelte-sound` · [details](https://frontatlas.com/items/svelte-sound/)
+- [svelte-sound](https://svelte-sound.rajaniraiyn.dev/) · License: MIT · `npm i svelte-sound` · [details](https://frontatlas.com/items/svelte-sound/)
 - [svelte-speedometer](https://github.com/palerdot/svelte-speedometer) · License: MIT · `npm i svelte-speedometer` · [details](https://frontatlas.com/items/svelte-speedometer/)
 - [svelte-table](https://dasdaniel.github.io/svelte-table/) · License: MIT · `npm i svelte-table` · [details](https://frontatlas.com/items/svelte-table/)
 - [svelte-teleport](https://github.com/nasso/svelte-teleport) · License: MIT · `npm i svelte-teleport` · [details](https://frontatlas.com/items/svelte-teleport/)

@@ -120274,7 +120274,7 @@
   {
    "id": "svelte-sound",
    "name": "svelte-sound",
-   "url": "https://rajaniraiyn.dev/svelte-sound/",
+   "url": "https://svelte-sound.rajaniraiyn.dev/",
    "page": "https://frontatlas.com/items/svelte-sound/",
    "what": "ボタン操作などに効果音を付ける、Svelte 向けの音の部品。",
    "note": "Svelte の反応の仕組みと部品の寿命に合わせて音を制御できる。使い方は1行のボタンから始められる。",
