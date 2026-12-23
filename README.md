@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-22** (4427 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-23** (4427 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -73,9 +73,9 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (25)
 - [AI services & models](#ai-services--models) (81)
 - [CLI tools](#cli-tools) (20)
-- [UI components](#ui-components) (1955)
+- [UI components](#ui-components) (1956)
 - [Libraries](#libraries) (595)
-- [GitHub repositories](#github-repositories) (273)
+- [GitHub repositories](#github-repositories) (272)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
@@ -618,6 +618,7 @@ Listed here? You can add this badge to your README:
 - [CSSnippets](https://cssnippets.shefali.dev/) · [details](https://frontatlas.com/items/cssnippets/)
 - [CSSWAND](https://www.csswand.dev/) · [details](https://frontatlas.com/items/csswand/)
 - [CSVJetty](https://www.csvjetty.com) · [details](https://frontatlas.com/items/csvjetty/)
+- [Cubby UI](https://www.cubby-ui.dev) · License: MIT · [details](https://frontatlas.com/items/cubby-ui/)
 - [cube-ui](https://didi.github.io/cube-ui/) · License: Apache-2.0 · `npm i cube-ui` · [details](https://frontatlas.com/items/cube-ui/)
 - [Cuelark](https://ui.cuelark.com) · License: MIT · [details](https://frontatlas.com/items/cuelark/)
 - [CuiCui](https://cuicui.day/) · [details](https://frontatlas.com/items/cuicui/)
@@ -1829,7 +1830,7 @@ Listed here? You can add this badge to your README:
 - [Svelte Bash](https://svelte-bash.netlify.app/) · License: MIT · `npm i svelte-bash` · [details](https://frontatlas.com/items/svelte-bash/)
 - [Svelte Bits](https://sveltebits.xyz) · [details](https://frontatlas.com/items/svelte-bits/)
 - [Svelte Flow](https://svelteflow.dev) · License: MIT · [details](https://frontatlas.com/items/svelte-flow/)
-- [Svelte Form Builder（pragmatic-engineering）](https://svelte-form-builder-docs.vercel.app/en/home) · License: GPL-3.0 · `npm i @pragmatic-engineering/svelte-form-builder-community` · [details](https://frontatlas.com/items/svelte-form-builder-pragmatic/)
+- [Svelte Form Builder（pragmatic-engineering）](https://svelte-form-builder-docs.vercel.app/en/home) · License: MIT · `npm i @pragmatic-engineering/svelte-form-builder-community` · [details](https://frontatlas.com/items/svelte-form-builder-pragmatic/)
 - [Svelte Google Maps](https://github.com/beyonk/svelte-googlemaps) · `git clone https://github.com/beyonk/svelte-googlemaps` · [details](https://frontatlas.com/items/svelte-googlemaps/)
 - [Svelte Grid Responsive](https://svelte-grid-responsive.netlify.app/) · License: MIT · `npm i svelte-grid-responsive` · [details](https://frontatlas.com/items/svelte-grid-responsive/)
 - [Svelte Image Uploader](https://svelte-image-uploader.vercel.app/) · [details](https://frontatlas.com/items/svelte-image-uploader/)
@@ -2031,11 +2032,11 @@ Listed here? You can add this badge to your README:
 - [Varlet](https://varletjs.org) · License: MIT · `npm i @varlet/ui` · [details](https://frontatlas.com/items/varlet/)
 - [Vaul](https://vaul.emilkowal.ski) · License: MIT · `npm i vaul` · [details](https://frontatlas.com/items/vaul/)
 - [VCalendar](https://vcalendar.io/) · License: MIT · `npm i v-calendar` · [details](https://frontatlas.com/items/v-calendar/)
-- [Vector UI](https://vector-ui.com) · [details](https://frontatlas.com/items/vector-ui/)
 - [Vectorstudio UI](https://github.com/vectorstudio-ir/ui) · License: MIT · [details](https://frontatlas.com/items/vectorstudio-ui/)
 - [Vega-Lite](https://vega.github.io/vega-lite/) · License: BSD-3-Clause · `npm i vega-lite` · [details](https://frontatlas.com/items/vega-lite/)
 - [VeloBits UI](https://ui.velobits.dev) · [details](https://frontatlas.com/items/velobits/)
 - [Velora UI](https://velora.colorlib.com) · License: MIT · [details](https://frontatlas.com/items/velora/)
+- [Vengeance UI](https://www.vengenceui.com) · License: MIT · [details](https://frontatlas.com/items/vengeance-ui/)
 - [Vercel AI Elements](https://elements.ai-sdk.dev) · License: Apache-2.0 · [details](https://frontatlas.com/items/vercel-ai-elements/)
 - [Vercel Labs UI](https://ui-sdk.dev) · License: Apache-2.0 · `npm i @ui-sdk/react` · [details](https://frontatlas.com/items/vercel-labs-ui/)
 - [Verno Studio](https://verno-studio.vercel.app/components) · License: MIT · [details](https://frontatlas.com/items/vernostudio/)
@@ -2911,7 +2912,6 @@ Listed here? You can add this badge to your README:
 - [animation.ibelick](https://animation.ibelick.com/) · [details](https://frontatlas.com/items/ibelick-animation/)
 - [Ant Motion](http://motion.ant.design) · License: MIT · `git clone https://github.com/ant-design/ant-motion` · [details](https://frontatlas.com/items/ant-motion/)
 - [Ark Pixel Font](http://ark-pixel-font.takwolf.com/) · License: MIT · `git clone https://github.com/TakWolf/ark-pixel-font` · [details](https://frontatlas.com/items/ark-pixel-font/)
-- [Astral3D](https://3d.astraljs.com) · License: Apache-2.0 · `git clone https://github.com/mlt131220/Astral3D` · [details](https://frontatlas.com/items/astral3d/)
 - [AstroWind](https://astrowind.vercel.app) · License: MIT · `npm create astro@latest -- --template arthelokyo/astrowind` · [details](https://frontatlas.com/items/astrowind/)
 - [Aura](https://auragradients.vercel.app/) · License: MIT · [details](https://frontatlas.com/items/aura-gradients/)
 - [Awesome A-Frame](https://github.com/aframevr/awesome-aframe) · `git clone https://github.com/aframevr/awesome-aframe` · [details](https://frontatlas.com/items/awesome-aframe/)
