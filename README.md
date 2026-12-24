@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-23** (4427 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-24** (4427 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -75,13 +75,13 @@ Listed here? You can add this badge to your README:
 - [CLI tools](#cli-tools) (20)
 - [UI components](#ui-components) (1956)
 - [Libraries](#libraries) (595)
-- [GitHub repositories](#github-repositories) (272)
+- [GitHub repositories](#github-repositories) (273)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
 - [Fonts](#fonts) (110)
 - [Icons & assets](#icons--assets) (298)
-- [Generators](#generators) (262)
+- [Generators](#generators) (261)
 - [Galleries](#galleries) (224)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
@@ -2912,6 +2912,7 @@ Listed here? You can add this badge to your README:
 - [animation.ibelick](https://animation.ibelick.com/) · [details](https://frontatlas.com/items/ibelick-animation/)
 - [Ant Motion](http://motion.ant.design) · License: MIT · `git clone https://github.com/ant-design/ant-motion` · [details](https://frontatlas.com/items/ant-motion/)
 - [Ark Pixel Font](http://ark-pixel-font.takwolf.com/) · License: MIT · `git clone https://github.com/TakWolf/ark-pixel-font` · [details](https://frontatlas.com/items/ark-pixel-font/)
+- [Astral3D](https://3d.astraljs.com) · License: Apache-2.0 · `git clone https://github.com/mlt131220/Astral3D` · [details](https://frontatlas.com/items/astral3d/)
 - [AstroWind](https://astrowind.vercel.app) · License: MIT · `npm create astro@latest -- --template arthelokyo/astrowind` · [details](https://frontatlas.com/items/astrowind/)
 - [Aura](https://auragradients.vercel.app/) · License: MIT · [details](https://frontatlas.com/items/aura-gradients/)
 - [Awesome A-Frame](https://github.com/aframevr/awesome-aframe) · `git clone https://github.com/aframevr/awesome-aframe` · [details](https://frontatlas.com/items/awesome-aframe/)
@@ -3969,7 +3970,6 @@ Listed here? You can add this badge to your README:
 - [Grainient](https://grainient.supply/) · [details](https://frontatlas.com/items/grainient/)
 - [Grapedrop](https://grapedrop.com/) · [details](https://frontatlas.com/items/grapedrop/)
 - [Graphtoy](https://graphtoy.com) · [details](https://frontatlas.com/items/graphtoy/)
-- [Haikei](https://haikei.app/) · [details](https://frontatlas.com/items/haikei/)
 - [Hero Generator](https://hero-generator.netlify.app/) · [details](https://frontatlas.com/items/hero-generator/)
 - [Hero Patterns](https://heropatterns.com/) · [details](https://frontatlas.com/items/hero-patterns/)
 - [Hex Naw](https://hexnaw.com/) · [details](https://frontatlas.com/items/hexnaw/)
