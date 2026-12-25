@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-24** (4427 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-25** (4425 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -81,13 +81,13 @@ Listed here? You can add this badge to your README:
 - [Color](#color) (155)
 - [Fonts](#fonts) (110)
 - [Icons & assets](#icons--assets) (298)
-- [Generators](#generators) (261)
+- [Generators](#generators) (260)
 - [Galleries](#galleries) (224)
 - [Trend sources](#trend-sources) (117)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
-- [Lists](#lists) (78)
+- [Lists](#lists) (77)
 
 ## AI skills
 
@@ -352,7 +352,6 @@ Listed here? You can add this badge to your README:
 - [1-Line Layouts](https://1linelayouts.com/) · [details](https://frontatlas.com/items/1linelayouts/)
 - [100 UI Library](https://100dailyui.webflow.io/) · License: CC BY 4.0 · [details](https://frontatlas.com/items/ui-library-100/)
 - [1st-Pouf](https://1st-pouf.worksonmy.dev) · License: MIT · [details](https://frontatlas.com/items/1st-pouf/)
-- [21st.dev](https://21st.dev) · `npx @21st-dev/cli@latest init --client claude` · [details](https://frontatlas.com/items/21st-dev/)
 - [23rd](https://23rd.dev) · [details](https://frontatlas.com/items/23rd/)
 - [3d-force-graph](https://vasturiano.github.io/3d-force-graph/example/large-graph/) · License: MIT · `npm i 3d-force-graph` · [details](https://frontatlas.com/items/3d-force-graph/)
 - [7Ovr](https://7ovr.com) · [details](https://frontatlas.com/items/7ovr/)
@@ -2032,6 +2031,7 @@ Listed here? You can add this badge to your README:
 - [Varlet](https://varletjs.org) · License: MIT · `npm i @varlet/ui` · [details](https://frontatlas.com/items/varlet/)
 - [Vaul](https://vaul.emilkowal.ski) · License: MIT · `npm i vaul` · [details](https://frontatlas.com/items/vaul/)
 - [VCalendar](https://vcalendar.io/) · License: MIT · `npm i v-calendar` · [details](https://frontatlas.com/items/v-calendar/)
+- [Vector UI](https://vector-ui.com) · [details](https://frontatlas.com/items/vector-ui/)
 - [Vectorstudio UI](https://github.com/vectorstudio-ir/ui) · License: MIT · [details](https://frontatlas.com/items/vectorstudio-ui/)
 - [Vega-Lite](https://vega.github.io/vega-lite/) · License: BSD-3-Clause · `npm i vega-lite` · [details](https://frontatlas.com/items/vega-lite/)
 - [VeloBits UI](https://ui.velobits.dev) · [details](https://frontatlas.com/items/velobits/)
@@ -3887,7 +3887,6 @@ Listed here? You can add this badge to your README:
 - [Balsamiq](https://balsamiq.cloud/) · [details](https://frontatlas.com/items/balsamiq/)
 - [BGJar](https://bgjar.com/) · [details](https://frontatlas.com/items/bgjar/)
 - [Blisk](https://blisk.io/) · [details](https://frontatlas.com/items/blisk/)
-- [Blobmaker](https://www.blobmaker.app/) · [details](https://frontatlas.com/items/blobmaker/)
 - [Blobs](https://blobs.app/) · [details](https://frontatlas.com/items/blobs-app/)
 - [Blocs](https://blocsapp.com/) · [details](https://frontatlas.com/items/blocs/)
 - [Book of Shapes](https://bookofshapes.com/) · [details](https://frontatlas.com/items/book-of-shapes/)
@@ -4549,7 +4548,6 @@ Listed here? You can add this badge to your README:
 - [Screen Sizes](https://screensizes.app/) · [details](https://frontatlas.com/items/screen-sizes/)
 - [SearchSystem](https://searchsystem.co/) · [details](https://frontatlas.com/items/searchsystem/)
 - [Shadcn Templates](https://shadcntemplates.com/) · [details](https://frontatlas.com/items/shadcn-templates/)
-- [skills.sh](https://www.skills.sh/) · [details](https://frontatlas.com/items/skills-sh/)
 - [SocialSizes](https://socialsizes.io/) · [details](https://frontatlas.com/items/socialsizes/)
 - [Specifishity](https://specifishity.com/) · [details](https://frontatlas.com/items/specifishity/)
 - [Statichunt](https://statichunt.com/) · [details](https://frontatlas.com/items/statichunt/)
