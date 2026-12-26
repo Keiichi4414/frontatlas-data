@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-25** (4425 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-26** (4424 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -80,7 +80,7 @@ Listed here? You can add this badge to your README:
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
 - [Fonts](#fonts) (110)
-- [Icons & assets](#icons--assets) (298)
+- [Icons & assets](#icons--assets) (297)
 - [Generators](#generators) (260)
 - [Galleries](#galleries) (224)
 - [Trend sources](#trend-sources) (117)
@@ -3625,7 +3625,6 @@ Listed here? You can add this badge to your README:
 - [Freebie Supply](https://freebiesupply.com/) · [details](https://frontatlas.com/items/freebie-supply/)
 - [Freebiesbug](https://freebiesbug.com/) · [details](https://frontatlas.com/items/freebiesbug/)
 - [Freedesignfile](https://freedesignfile.com/) · [details](https://frontatlas.com/items/freedesignfile/)
-- [Freeicons](https://freeicons.io/) · [details](https://frontatlas.com/items/freeicons-io/)
 - [FreePBR](https://freepbr.com/) · [details](https://frontatlas.com/items/freepbr/)
 - [FreePhotos.cc](https://freephotos.cc/) · [details](https://frontatlas.com/items/freephotos/)
 - [FreePNGImg](https://freepngimg.com/) · [details](https://frontatlas.com/items/freepngimg/)
