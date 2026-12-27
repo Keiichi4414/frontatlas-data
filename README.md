@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-26** (4424 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-27** (4424 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -73,8 +73,8 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (25)
 - [AI services & models](#ai-services--models) (81)
 - [CLI tools](#cli-tools) (20)
-- [UI components](#ui-components) (1956)
-- [Libraries](#libraries) (595)
+- [UI components](#ui-components) (1958)
+- [Libraries](#libraries) (594)
 - [GitHub repositories](#github-repositories) (273)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
@@ -83,7 +83,7 @@ Listed here? You can add this badge to your README:
 - [Icons & assets](#icons--assets) (297)
 - [Generators](#generators) (260)
 - [Galleries](#galleries) (224)
-- [Trend sources](#trend-sources) (117)
+- [Trend sources](#trend-sources) (116)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
@@ -1576,7 +1576,6 @@ Listed here? You can add this badge to your README:
 - [rich-textarea](https://github.com/inokawa/rich-textarea) · License: MIT · `npm i rich-textarea` · [details](https://frontatlas.com/items/rich-textarea/)
 - [Rickshaw](https://github.com/shutterstock/rickshaw) · License: MIT · `npm i rickshaw` · [details](https://frontatlas.com/items/rickshaw/)
 - [Riff UI](https://sarthakmishra.com/riff-ui) · [details](https://frontatlas.com/items/riff/)
-- [Ripple UI](https://ripple-ui.com) · License: MIT · [details](https://frontatlas.com/items/ripple-ui/)
 - [Rivelle UI](https://rivelle.dev) · License: MIT · `npx rivelle@latest init` · [details](https://frontatlas.com/items/rivelle-ui/)
 - [RMWC](https://rmwc.io) · License: MIT · `npm i rmwc` · [details](https://frontatlas.com/items/rmwc/)
 - [Roi UI](https://roiui.com) · [details](https://frontatlas.com/items/roiui/)
@@ -1607,6 +1606,7 @@ Listed here? You can add this badge to your README:
 - [SCIFICN/UI](https://www.scificn.dev/) · `npx shadcn@latest add https://www.scificn.dev/r/<部品>.json` · [details](https://frontatlas.com/items/scificn-ui/)
 - [Scrim UI](https://scrimui.dev) · License: MIT · [details](https://frontatlas.com/items/scrimui/)
 - [Scroll Shaders](https://scrollshaders.com/) · License: 独自（商用と依頼された仕事は可。再配布・素材としての掲載・AI の学習は不可） · [details](https://frontatlas.com/items/scrollshaders/)
+- [scrollfx](https://scrollfx-ui.vercel.app) · License: MIT · [details](https://frontatlas.com/items/scrollfx/)
 - [Scrolltide](https://www.scrolltide.co/) · License: 独自（買うと、自分の仕事と依頼された仕事で使える） · [details](https://frontatlas.com/items/scrolltide/)
 - [seamui](https://seamui.dev) · License: MIT · [details](https://frontatlas.com/items/seamui/)
 - [SearchAddress](https://github.com/UretzkyZvi/search-address) · License: MIT · `git clone https://github.com/UretzkyZvi/search-address` · [details](https://frontatlas.com/items/search-address/)
@@ -1866,6 +1866,7 @@ Listed here? You can add this badge to your README:
 - [svelte-tree-viewer](https://github.com/kpulkit29/svelte-tree-viewer) · License: MIT · `npm i svelte-tree-viewer` · [details](https://frontatlas.com/items/svelte-tree-viewer/)
 - [Sveltestrap](https://github.com/sveltestrap/sveltestrap) · License: MIT · `npm i @sveltestrap/sveltestrap` · [details](https://frontatlas.com/items/sveltestrap/)
 - [SvelteUI](https://svelteui.dev/) · License: MIT · `npm i @svelteuidev/core` · [details](https://frontatlas.com/items/svelteui/)
+- [svg-scroll-draw](https://svg-scroll-draw.vercel.app/blocks) · License: MIT · [details](https://frontatlas.com/items/svg-scroll-draw/)
 - [SweetAlert](https://sweetalert.js.org/) · [details](https://frontatlas.com/items/sweetalert/)
 - [sweetalert2-react-content](https://github.com/sweetalert2/sweetalert2-react-content) · License: MIT · `npm i sweetalert2-react-content` · [details](https://frontatlas.com/items/sweetalert2-react-content/)
 - [swiftui-flx](https://swiftui.flexnative.com) · License: AGPL-3.0 · [details](https://frontatlas.com/items/swiftui-flx/)
@@ -2240,6 +2241,7 @@ Listed here? You can add this badge to your README:
 - [Warren UI](https://warren.eduard3v.com) · License: MIT · [details](https://frontatlas.com/items/warren-ui/)
 - [washiveil](https://washiveil.alexchih.com) · License: MIT · [details](https://frontatlas.com/items/washiveil/)
 - [Water.css](https://watercss.kognise.dev) · License: MIT · `npm i water.css` · [details](https://frontatlas.com/items/water-css/)
+- [Watermelon UI](https://ui.watermelon.sh) · License: MIT · [details](https://frontatlas.com/items/watermelon/)
 - [Wave UI](https://antoniandre.github.io/wave-ui/) · License: MIT · `npm i wave-ui` · [details](https://frontatlas.com/items/wave-ui/)
 - [waves-cn](https://waves-cn.vercel.app) · License: MIT · [details](https://frontatlas.com/items/waves-cn/)
 - [WDS](https://wds-shadcn-registry.netlify.app/) · License: MIT · [details](https://frontatlas.com/items/wds/)
@@ -2436,7 +2438,6 @@ Listed here? You can add this badge to your README:
 - [Floating UI](https://floating-ui.com/) · License: MIT · `npm install @floating-ui/dom` · [details](https://frontatlas.com/items/floating-ui/)
 - [Fluent System Icons](https://aka.ms/fluentui-system-icons) · License: MIT · `npm i @fluentui/svg-icons` · [details](https://frontatlas.com/items/fluentui-system-icons/)
 - [Fluid DnD](https://fluid-dnd.netlify.app/vue/) · License: MIT · `npm i fluid-dnd` · [details](https://frontatlas.com/items/fluid-dnd/)
-- [fluid-tailwind](https://fluid.tw) · License: MIT · `npm i fluid-tailwind` · [details](https://frontatlas.com/items/fluid-tailwind/)
 - [Formik](https://formik.org) · License: Apache-2.0 · `npm install formik` · [details](https://frontatlas.com/items/formik/)
 - [Formily](https://formilyjs.org/) · License: MIT · `npm i @formily/core @formily/react` · [details](https://frontatlas.com/items/formily/)
 - [Formsy Material-UI](https://github.com/formsy/formsy-material-ui) · License: MIT · `npm i formsy-material-ui` · [details](https://frontatlas.com/items/formsy-material-ui/)
@@ -4452,7 +4453,6 @@ Listed here? You can add this badge to your README:
 - [UI Bits](https://uibits.co/) · [details](https://frontatlas.com/items/uibits/)
 - [UI Collective / UX Collective](https://uxdesign.cc/) · [details](https://frontatlas.com/items/ux-collective/)
 - [UI Things](https://uithings.com/) · [details](https://frontatlas.com/items/ui-things/)
-- [UISDC](https://www.uisdc.com/) · [details](https://frontatlas.com/items/uisdc/)
 - [Una Kravets](https://una.im/) · [details](https://frontatlas.com/items/una-kravets/)
 - [UX Crush](https://uxcrush.com/) · [details](https://frontatlas.com/items/ux-crush/)
 - [UX Design Weekly](https://uxdesignweekly.com/) · [details](https://frontatlas.com/items/ux-design-weekly/)
