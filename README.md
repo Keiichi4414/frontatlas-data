@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-29** (4422 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-30** (4419 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -73,9 +73,9 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (25)
 - [AI services & models](#ai-services--models) (81)
 - [CLI tools](#cli-tools) (20)
-- [UI components](#ui-components) (1954)
+- [UI components](#ui-components) (1950)
 - [Libraries](#libraries) (593)
-- [GitHub repositories](#github-repositories) (273)
+- [GitHub repositories](#github-repositories) (274)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
@@ -994,7 +994,6 @@ Listed here? You can add this badge to your README:
 - [Krave Docs](https://krave-docs.vercel.app) · [details](https://frontatlas.com/items/krave-docs/)
 - [KTUI](https://github.com/keenthemes/ktui) · License: MIT · `npm i @keenthemes/ktui` · [details](https://frontatlas.com/items/ktui/)
 - [kumo-shadcn](https://kumo-shadcn.thomasricci.dev) · [details](https://frontatlas.com/items/kumo-shadcn/)
-- [Kutty](https://kutty.netlify.app/) · License: MIT · [details](https://frontatlas.com/items/kutty/)
 - [LangUI](https://www.langui.dev/) · [details](https://frontatlas.com/items/langui/)
 - [Laravel Vue Pagination](https://laravel-vue-pagination.org) · License: MIT · `npm i laravel-vue-pagination` · [details](https://frontatlas.com/items/laravel-vue-pagination/)
 - [Launch UI](https://www.launchuicomponents.com) · License: MIT · [details](https://frontatlas.com/items/launch-ui/)
@@ -1119,7 +1118,6 @@ Listed here? You can add this badge to your README:
 - [morph-hero](https://github.com/othmarodev/morph-hero) · License: MIT · `git clone https://github.com/othmarodev/morph-hero` · [details](https://frontatlas.com/items/morph-hero/)
 - [Morphin](https://morphin.dev/) · License: MIT · [details](https://frontatlas.com/items/morphin/)
 - [Morphiq](https://morphiq.prathampatel.design) · [details](https://frontatlas.com/items/morphiq/)
-- [Motion Core](https://motion-core.dev/) · License: MIT · [details](https://frontatlas.com/items/motion-core/)
 - [Motion Lexicon](https://motion-lexicon.pages.dev) · [details](https://frontatlas.com/items/motion-lexicon/)
 - [Motion Primitives](https://www.motion-primitives.com) · License: MIT · [details](https://frontatlas.com/items/motion-primitives/)
 - [Motiq](https://motiq.dev) · License: MIT · [details](https://frontatlas.com/items/motiq/)
@@ -1157,7 +1155,6 @@ Listed here? You can add this badge to your README:
 - [next-shadcn-admin-dashboard](https://studio-admin.arhamkhnz.com) · License: MIT · `git clone https://github.com/arhamkhnz/next-shadcn-admin-dashboard` · [details](https://frontatlas.com/items/next-shadcn-admin-dashboard/)
 - [Next.js Multi-Image Upload](https://nextjs-multi-image-upload.vercel.app) · License: MIT · `git clone https://github.com/jacksonkasi0/nextjs-multi-image-upload` · [details](https://frontatlas.com/items/nextjs-multi-image-upload/)
 - [nextMotion](https://next-motion-five.vercel.app) · License: MIT · `git clone https://github.com/yoyocharlie/nextMotion` · [details](https://frontatlas.com/items/nextmotion/)
-- [nextui](https://nextui.dev) · License: MIT · [details](https://frontatlas.com/items/nextui/)
 - [Nexus Elements](https://widgets.availproject.org) · [details](https://frontatlas.com/items/nexus-elements/)
 - [Nexus UI](https://nexus-ui.dev) · License: MIT · [details](https://frontatlas.com/items/nexus-ui/)
 - [Nexus UI Labs](https://nexus-ui.com) · [details](https://frontatlas.com/items/nexus-labs/)
@@ -1702,7 +1699,6 @@ Listed here? You can add this badge to your README:
 - [Shadcnexamples](https://shadcnexamples.com/) · [details](https://frontatlas.com/items/shadcnexamples/)
 - [shadcnmaps](https://shadcnmaps.com) · [details](https://frontatlas.com/items/shadcnmaps/)
 - [shadcnregistry](https://shadcnregistry.com/) · [details](https://frontatlas.com/items/shadcnregistry/)
-- [ShadcnShip](https://shadcnship.com/) · License: MIT · `npx shadcn@latest add https://shadcnship.com/r/<部品>.json` · [details](https://frontatlas.com/items/shadcnship/)
 - [ShadcnSpace](https://shadcnspace.com) · License: MIT · [details](https://frontatlas.com/items/shadcn-space/)
 - [ShadcnStore](https://shadcnstore.com/) · [details](https://frontatlas.com/items/shadcnstore/)
 - [ShadcnStore Dashboard Template](https://shadcnstore.com/templates/dashboards/chronicle) · License: MIT · `git clone https://github.com/shadcnstore/shadcn-dashboard-landing-template` · [details](https://frontatlas.com/items/shadcn-dashboard-landing-template/)
@@ -3012,6 +3008,7 @@ Listed here? You can add this badge to your README:
 - [Generative Placeholders](https://generative-placeholders.stefanbohacek.com/) · License: MIT · [details](https://frontatlas.com/items/generative-placeholders/)
 - [github-globe](https://janarosmonaliev.github.io/github-globe/) · License: MIT · `git clone https://github.com/janarosmonaliev/github-globe` · [details](https://frontatlas.com/items/github-globe/)
 - [GL Transitions](https://gl-transitions.com/) · License: MIT · `npm i gl-transitions` · [details](https://frontatlas.com/items/gl-transitions/)
+- [GLSL Sandbox](https://glslsandbox.com/) · License: MIT · [details](https://frontatlas.com/items/glsl-sandbox/)
 - [glslEditor](http://editor.thebookofshaders.com) · License: MIT · `npm i glslEditor` · [details](https://frontatlas.com/items/glsleditor/)
 - [glTF Viewer](https://gltf-viewer.donmccurdy.com/) · License: MIT · [details](https://frontatlas.com/items/gltf-viewer/)
 - [Glyphr Studio](https://glyphrstudio.com) · License: GPL-3.0 · [details](https://frontatlas.com/items/glyphr-studio/)
