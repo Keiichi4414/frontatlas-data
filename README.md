@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-30** (4419 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-30** (4418 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -83,7 +83,7 @@ Listed here? You can add this badge to your README:
 - [Icons & assets](#icons--assets) (297)
 - [Generators](#generators) (263)
 - [Galleries](#galleries) (224)
-- [Trend sources](#trend-sources) (116)
+- [Trend sources](#trend-sources) (115)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
@@ -3837,7 +3837,6 @@ Listed here? You can add this badge to your README:
 - [Wannathis](https://wannathis.one/) · [details](https://frontatlas.com/items/wannathis/)
 - [Webfont](https://webfontapp.com/) · [details](https://frontatlas.com/items/webfontapp/)
 - [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) · [details](https://frontatlas.com/items/wikimedia-commons/)
-- [Woobro](https://www.woobro.design/) · [details](https://frontatlas.com/items/woobro/)
 - [Worldvectorlogo](https://worldvectorlogo.com/) · [details](https://frontatlas.com/items/worldvectorlogo/)
 - [Yesicon](https://yesicon.app/) · [details](https://frontatlas.com/items/yesicon/)
 - [ZippyPixels](https://zippypixels.com/) · [details](https://frontatlas.com/items/zippypixels/)
@@ -3854,6 +3853,7 @@ Listed here? You can add this badge to your README:
 - [ヒューマンピクトグラム2.0](https://pictogram2.com/) · [details](https://frontatlas.com/items/human-pictogram-2/)
 - [フォトック](https://photock.jp) · [details](https://frontatlas.com/items/photock/)
 - [ベクターシェルフ](https://vectorshelf.com/) · [details](https://frontatlas.com/items/vectorshelf/)
+- [写真AC](https://www.photo-ac.com/) · [details](https://frontatlas.com/items/photo-ac/)
 
 ## Generators
 
@@ -4448,7 +4448,6 @@ Listed here? You can add this badge to your README:
 - [UI Bits](https://uibits.co/) · [details](https://frontatlas.com/items/uibits/)
 - [UI Collective / UX Collective](https://uxdesign.cc/) · [details](https://frontatlas.com/items/ux-collective/)
 - [UI Things](https://uithings.com/) · [details](https://frontatlas.com/items/ui-things/)
-- [UISDC](https://www.uisdc.com/) · [details](https://frontatlas.com/items/uisdc/)
 - [Una Kravets](https://una.im/) · [details](https://frontatlas.com/items/una-kravets/)
 - [UX Crush](https://uxcrush.com/) · [details](https://frontatlas.com/items/ux-crush/)
 - [UX Design Weekly](https://uxdesignweekly.com/) · [details](https://frontatlas.com/items/ux-design-weekly/)
