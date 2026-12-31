@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-30** (4418 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-31** (4419 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -80,10 +80,10 @@ Listed here? You can add this badge to your README:
 - [3D & shaders](#3d--shaders) (35)
 - [Color](#color) (155)
 - [Fonts](#fonts) (110)
-- [Icons & assets](#icons--assets) (297)
+- [Icons & assets](#icons--assets) (298)
 - [Generators](#generators) (263)
-- [Galleries](#galleries) (224)
-- [Trend sources](#trend-sources) (115)
+- [Galleries](#galleries) (223)
+- [Trend sources](#trend-sources) (116)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
 - [People](#people) (1)
@@ -406,7 +406,6 @@ Listed here? You can add this badge to your README:
 - [Animate UI](https://animate-ui.com) · License: MIT + Commons Clause · [details](https://frontatlas.com/items/animate-ui/)
 - [Animated Header](https://animated-header-alpha.vercel.app) · `git clone https://github.com/mehrdadrafiee/animated-header` · [details](https://frontatlas.com/items/animated-header-mehrdad/)
 - [Animated Tabs（Vercel 風）](https://animated-tabs-one.vercel.app/) · `git clone https://github.com/mehrdadrafiee/animated-tabs` · [details](https://frontatlas.com/items/animated-tabs/)
-- [AnimBits](https://animbits.dev) · [details](https://frontatlas.com/items/animbits/)
 - [Animmaster Lib](https://animmasterlib.dev/) · [details](https://frontatlas.com/items/animmaster-lib/)
 - [AniUI](https://aniui.dev) · License: MIT · [details](https://frontatlas.com/items/aniui/)
 - [Annnimate](https://www.annnimate.com/) · [details](https://frontatlas.com/items/annnimate/)
@@ -1155,6 +1154,7 @@ Listed here? You can add this badge to your README:
 - [next-shadcn-admin-dashboard](https://studio-admin.arhamkhnz.com) · License: MIT · `git clone https://github.com/arhamkhnz/next-shadcn-admin-dashboard` · [details](https://frontatlas.com/items/next-shadcn-admin-dashboard/)
 - [Next.js Multi-Image Upload](https://nextjs-multi-image-upload.vercel.app) · License: MIT · `git clone https://github.com/jacksonkasi0/nextjs-multi-image-upload` · [details](https://frontatlas.com/items/nextjs-multi-image-upload/)
 - [nextMotion](https://next-motion-five.vercel.app) · License: MIT · `git clone https://github.com/yoyocharlie/nextMotion` · [details](https://frontatlas.com/items/nextmotion/)
+- [nextui](https://nextui.dev) · License: MIT · [details](https://frontatlas.com/items/nextui/)
 - [Nexus Elements](https://widgets.availproject.org) · [details](https://frontatlas.com/items/nexus-elements/)
 - [Nexus UI](https://nexus-ui.dev) · License: MIT · [details](https://frontatlas.com/items/nexus-ui/)
 - [Nexus UI Labs](https://nexus-ui.com) · [details](https://frontatlas.com/items/nexus-labs/)
@@ -3035,7 +3035,7 @@ Listed here? You can add this badge to your README:
 - [jf open 粉圓](https://justfont.com/huninn/) · License: OFL-1.1 · `git clone https://github.com/justfont/open-huninn-font` · [details](https://frontatlas.com/items/open-huninn-font/)
 - [JuliaMono](https://juliamono.netlify.app/) · License: OFL-1.1 · [details](https://frontatlas.com/items/juliamono/)
 - [Kage](https://mengto.github.io/kage/) · `git clone https://github.com/MengTo/kage` · [details](https://frontatlas.com/items/kage/)
-- [Katagami](https://katagami.kevinliu.studio/) · License: OFL-1.1 · [details](https://frontatlas.com/items/katagami/)
+- [Katagami](https://katagami.kevinliu.studio/) · License: MIT · [details](https://frontatlas.com/items/katagami/)
 - [libjxl](https://github.com/libjxl/libjxl) · License: BSD-3-Clause · [details](https://frontatlas.com/items/libjxl/)
 - [libwebp](https://developers.google.com/speed/webp) · License: BSD-3-Clause · [details](https://frontatlas.com/items/libwebp/)
 - [LINE Seed](https://seed.line.me/index_jp.html) · License: OFL-1.1 · [details](https://frontatlas.com/items/line-seed/)
@@ -3837,6 +3837,7 @@ Listed here? You can add this badge to your README:
 - [Wannathis](https://wannathis.one/) · [details](https://frontatlas.com/items/wannathis/)
 - [Webfont](https://webfontapp.com/) · [details](https://frontatlas.com/items/webfontapp/)
 - [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) · [details](https://frontatlas.com/items/wikimedia-commons/)
+- [Woobro](https://www.woobro.design/) · [details](https://frontatlas.com/items/woobro/)
 - [Worldvectorlogo](https://worldvectorlogo.com/) · [details](https://frontatlas.com/items/worldvectorlogo/)
 - [Yesicon](https://yesicon.app/) · [details](https://frontatlas.com/items/yesicon/)
 - [ZippyPixels](https://zippypixels.com/) · [details](https://frontatlas.com/items/zippypixels/)
@@ -4339,7 +4340,6 @@ Listed here? You can add this badge to your README:
 - [イケサイ](https://www.ikesai.com/) · [details](https://frontatlas.com/items/ikesai/)
 - [ちょうどいい](https://choooodoii.com/) · [details](https://frontatlas.com/items/choooodoii/)
 - [デザインのこと](https://designnokoto.com/) · [details](https://frontatlas.com/items/designnokoto/)
-- [バナーアーカイブ](https://rdbnr.jp/archive/) · [details](https://frontatlas.com/items/banner-archive/)
 - [バナー広場](https://banner-hiroba.com/) · [details](https://frontatlas.com/items/banner-hiroba/)
 - [マネるデザイン研究所](https://maneru-design-lab.net/) · [details](https://frontatlas.com/items/maneru-design-lab/)
 - [ランディングページ（LP）集めました。](https://lp-web.com/) · [details](https://frontatlas.com/items/lp-web/)
@@ -4448,6 +4448,7 @@ Listed here? You can add this badge to your README:
 - [UI Bits](https://uibits.co/) · [details](https://frontatlas.com/items/uibits/)
 - [UI Collective / UX Collective](https://uxdesign.cc/) · [details](https://frontatlas.com/items/ux-collective/)
 - [UI Things](https://uithings.com/) · [details](https://frontatlas.com/items/ui-things/)
+- [UISDC](https://www.uisdc.com/) · [details](https://frontatlas.com/items/uisdc/)
 - [Una Kravets](https://una.im/) · [details](https://frontatlas.com/items/una-kravets/)
 - [UX Crush](https://uxcrush.com/) · [details](https://frontatlas.com/items/ux-crush/)
 - [UX Design Weekly](https://uxdesignweekly.com/) · [details](https://frontatlas.com/items/ux-design-weekly/)
