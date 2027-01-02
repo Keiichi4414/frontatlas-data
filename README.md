@@ -13,7 +13,7 @@ npx -y frontatlas find carousel --tech react --limit 1
 Check your own dependencies: `npx -y frontatlas check ./package.json` (dead URLs, archived repositories, license changes, with live alternatives). MCP server: `npx -y frontatlas mcp`.
 
 A list of front-end references: AI skills & plugins (Claude Code, Cursor, ChatGPT, Gemini, Copilot), MCP servers, UI components, motion libraries and galleries.
-Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2026-12-31** (4419 entries).
+Every link is checked daily on [frontatlas.com](https://frontatlas.com/); the few sites that refuse automated checks are opened in a real browser at least every 30 days. Links found dead are removed there. This repository is a snapshot of that list as of **2027-01-02** (4414 entries).
 
 Browse with filters (license, tech, AI): https://frontatlas.com/
 
@@ -73,16 +73,16 @@ Listed here? You can add this badge to your README:
 - [MCP servers](#mcp-servers) (25)
 - [AI services & models](#ai-services--models) (81)
 - [CLI tools](#cli-tools) (20)
-- [UI components](#ui-components) (1950)
-- [Libraries](#libraries) (593)
+- [UI components](#ui-components) (1948)
+- [Libraries](#libraries) (592)
 - [GitHub repositories](#github-repositories) (274)
 - [Motion & animation](#motion--animation) (77)
 - [3D & shaders](#3d--shaders) (35)
-- [Color](#color) (155)
+- [Color](#color) (154)
 - [Fonts](#fonts) (110)
 - [Icons & assets](#icons--assets) (298)
 - [Generators](#generators) (263)
-- [Galleries](#galleries) (223)
+- [Galleries](#galleries) (222)
 - [Trend sources](#trend-sources) (116)
 - [Newsletters](#newsletters) (1)
 - [Media](#media) (10)
@@ -355,6 +355,7 @@ Listed here? You can add this badge to your README:
 - [23rd](https://23rd.dev) · [details](https://frontatlas.com/items/23rd/)
 - [3d-force-graph](https://vasturiano.github.io/3d-force-graph/example/large-graph/) · License: MIT · `npm i 3d-force-graph` · [details](https://frontatlas.com/items/3d-force-graph/)
 - [7Ovr](https://7ovr.com) · [details](https://frontatlas.com/items/7ovr/)
+- [7Ovr Landing Starter](https://landing.7ovr.com) · License: MIT · `git clone https://github.com/7ovr/shadcn-next-starter` · [details](https://frontatlas.com/items/shadcn-next-starter-7ovr/)
 - [8848 UI](https://8848.aayurtshrestha.com.np) · License: MIT · [details](https://frontatlas.com/items/aayurt/)
 - [8bitcn](https://www.8bitcn.com) · License: MIT · [details](https://frontatlas.com/items/8bitcn/)
 - [8StarLabs UI](https://ui.8starlabs.com) · License: MIT · [details](https://frontatlas.com/items/8starlabs-ui/)
@@ -476,7 +477,6 @@ Listed here? You can add this badge to your README:
 - [BeUI](https://beui.dev) · License: MIT · `npx shadcn@latest add @beui/<部品>` · [details](https://frontatlas.com/items/starc007-ui-components/)
 - [Bevel](https://bevel-ui.vercel.app) · License: MIT · [details](https://frontatlas.com/items/bevel/)
 - [Big Calendar](https://big-calendar.vercel.app) · License: MIT · `git clone https://github.com/lramos33/big-calendar` · [details](https://frontatlas.com/items/big-calendar/)
-- [bigbullui](https://ui.bigbullapp.com/) · License: MIT · `npm i bigbullui` · [details](https://frontatlas.com/items/bigbullui/)
 - [billboard.js](https://naver.github.io/billboard.js/) · License: MIT · `npm i billboard.js` · [details](https://frontatlas.com/items/billboard-js/)
 - [BillingSDK](https://billingsdk.com) · License: GPL-3.0 · [details](https://frontatlas.com/items/billingsdk/)
 - [billui](https://billui.com) · License: MIT · `git clone https://github.com/commet-labs/billui` · [details](https://frontatlas.com/items/billui/)
@@ -532,7 +532,6 @@ Listed here? You can add this badge to your README:
 - [carbon-components-svelte](https://svelte.carbondesignsystem.com) · License: Apache-2.0 · `npm i carbon-components-svelte` · [details](https://frontatlas.com/items/carbon-components-svelte/)
 - [Cardcn](https://cardcn.dev) · License: MIT · [details](https://frontatlas.com/items/cardcn/)
 - [carouselcn](https://carouselcn.marcellonovelli.com) · License: MIT · `git clone https://github.com/mnove/carouselcn` · [details](https://frontatlas.com/items/carouselcn/)
-- [Cascader-ShadCN](https://cascader-shadcn.surge.sh) · License: MIT · `npx shadcn@latest add https://cascader-shadcn.surge.sh/r/cascader.json` · [details](https://frontatlas.com/items/cascader-shadcn/)
 - [Chakra UI](https://chakra-ui.com) · License: MIT · `claude mcp add chakra-ui -- npx -y @chakra-ui/react-mcp` · [details](https://frontatlas.com/items/chakra-ui/)
 - [Chamaac UI](https://chamaac.com) · License: MIT · [details](https://frontatlas.com/items/chamaac/)
 - [chanhdai.com 部品](https://chanhdai.com/components) · License: MIT · [details](https://frontatlas.com/items/chanhdai-components/)
@@ -1912,7 +1911,6 @@ Listed here? You can add this badge to your README:
 - [TemplateMo](https://templatemo.com/) · [details](https://frontatlas.com/items/templatemo/)
 - [Tempus Dominus](https://getdatepicker.com) · License: MIT · `npm i @eonasdan/tempus-dominus` · [details](https://frontatlas.com/items/tempus-dominus/)
 - [TentUI](https://tentui.com) · [details](https://frontatlas.com/items/tentui/)
-- [tenvell](https://tenvell.space) · License: MIT · [details](https://frontatlas.com/items/tenvell/)
 - [termcn](https://www.termcn.dev) · License: MIT · [details](https://frontatlas.com/items/termcn/)
 - [terrae](https://www.terrae.dev) · License: MIT · [details](https://frontatlas.com/items/terrae/)
 - [TerriaJS](https://github.com/TerriaJS/terriajs) · License: Apache-2.0 · `git clone https://github.com/TerriaJS/terriajs` · [details](https://frontatlas.com/items/terriajs/)
@@ -2427,7 +2425,6 @@ Listed here? You can add this badge to your README:
 - [Flat Color Icons](http://icons8.com/c/flat-color-icons) · License: MIT · `npm i flat-color-icons` · [details](https://frontatlas.com/items/flat-color-icons/)
 - [flatpickr](https://flatpickr.js.org) · License: MIT · `npm i flatpickr` · [details](https://frontatlas.com/items/flatpickr/)
 - [Floating UI](https://floating-ui.com/) · License: MIT · `npm install @floating-ui/dom` · [details](https://frontatlas.com/items/floating-ui/)
-- [Fluent System Icons](https://aka.ms/fluentui-system-icons) · License: MIT · `npm i @fluentui/svg-icons` · [details](https://frontatlas.com/items/fluentui-system-icons/)
 - [Fluid DnD](https://fluid-dnd.netlify.app/vue/) · License: MIT · `npm i fluid-dnd` · [details](https://frontatlas.com/items/fluid-dnd/)
 - [Formik](https://formik.org) · License: Apache-2.0 · `npm install formik` · [details](https://frontatlas.com/items/formik/)
 - [Formily](https://formilyjs.org/) · License: MIT · `npm i @formily/core @formily/react` · [details](https://frontatlas.com/items/formily/)
@@ -3286,7 +3283,6 @@ Listed here? You can add this badge to your README:
 
 ## Color
 
-- [0to255](https://0to255.com/) · [details](https://frontatlas.com/items/0to255/)
 - [Accessible Brand Colors](https://abc.useallfive.com/) · [details](https://frontatlas.com/items/accessible-brand-colors/)
 - [Accessible Colors](https://accessible-colors.com/) · [details](https://frontatlas.com/items/accessible-colors/)
 - [Accessible Palette](https://accessiblepalette.com/) · [details](https://frontatlas.com/items/accessiblepalette/)
@@ -4258,8 +4254,6 @@ Listed here? You can add this badge to your README:
 - [PageInspo](https://www.pageinspo.com/) · [details](https://frontatlas.com/items/pageinspo/)
 - [Parts.](https://partsdesign.net/) · [details](https://frontatlas.com/items/parts/)
 - [Pfolios](https://pfolios.net/) · [details](https://frontatlas.com/items/pfolios/)
-- [Pinterest](https://www.pinterest.com/) · [details](https://frontatlas.com/items/pinterest/)
-- [Pinterest（日本版）](https://jp.pinterest.com/) · [details](https://frontatlas.com/items/pinterest-jp/)
 - [Pixel Spirit Deck](https://pixelspiritdeck.com) · [details](https://frontatlas.com/items/pixel-spirit-deck/)
 - [Pixelfika](https://pixelfika.com/) · [details](https://frontatlas.com/items/pixelfika/)
 - [Pixlpin](https://pixlpin.com/) · [details](https://frontatlas.com/items/pixlpin/)
@@ -4340,6 +4334,7 @@ Listed here? You can add this badge to your README:
 - [イケサイ](https://www.ikesai.com/) · [details](https://frontatlas.com/items/ikesai/)
 - [ちょうどいい](https://choooodoii.com/) · [details](https://frontatlas.com/items/choooodoii/)
 - [デザインのこと](https://designnokoto.com/) · [details](https://frontatlas.com/items/designnokoto/)
+- [バナーアーカイブ](https://rdbnr.jp/archive/) · [details](https://frontatlas.com/items/banner-archive/)
 - [バナー広場](https://banner-hiroba.com/) · [details](https://frontatlas.com/items/banner-hiroba/)
 - [マネるデザイン研究所](https://maneru-design-lab.net/) · [details](https://frontatlas.com/items/maneru-design-lab/)
 - [ランディングページ（LP）集めました。](https://lp-web.com/) · [details](https://frontatlas.com/items/lp-web/)
